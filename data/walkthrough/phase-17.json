@@ -1,0 +1,297 @@
+{
+  "phase": 17,
+  "title": "Postgame",
+  "lead": "El verdadero 100 % empieza tras los créditos, desde tu guardado maestro y con la nave. No es una ruta lineal, sino una lista de grandes proyectos: las 7 armas Celestiales, la Monster Arena, maximizar estadísticas, los Eones Oscuros y los superjefes (Nemesis, Omega, Penance). Aquí abajo tienes cada frente en secciones temáticas con su orden recomendado y estrategia. Debajo del todo están las 225 tareas del postgame listadas para que no se te escape ninguna.",
+  "estimatedTime": "30–100+ horas",
+  "newMechanics": [
+    "Navegación libre con la nave (coordenadas y búsquedas ocultas)",
+    "Espejo Celestial y armas definitivas",
+    "Monster Arena (creaciones de zona, especie y originales)",
+    "Auto-habilidades definitivas (Break Damage/HP Limit, Ribbon, Auto-Vida)"
+  ],
+  "gridNote": "El postgame es donde el tablero estándar se completa: limpia toda la rejilla y usa Esferas de nivel para cruzar a otras ramas. Las auto-habilidades clave (Break HP Limit, Break Damage Limit, Ribbon, Auto-Prisa, Auto-Fénix) se crean con objetos, no con el tablero: consíguelas antes de los Eones Oscuros y Penance.",
+  "sections": [
+    {
+      "id": "postgame-orientacion",
+      "area": "Cómo abordar el postgame · Orden recomendado",
+      "body": [
+        "Con la nave puedes volver a cualquier zona. Un orden sensato: (1) reúne crestas y sigilos y monta algunas armas Celestiales, (2) abre y farmea la Monster Arena, (3) maximiza estadísticas y auto-habilidades, (4) limpia Eones Oscuros de menor a mayor, (5) remata Nemesis, Omega y Penance.",
+        "No necesitas hacerlo todo en orden: usa las secciones de abajo como frentes independientes y marca en las 225 tareas del final lo que vayas cerrando."
+      ],
+      "objectives": [
+        {
+          "title": "Consigue el arma No Encounters (clave para farmear tranquilo)",
+          "kind": "get",
+          "reward": "Arma con Sin Encuentros de Geosgaeno",
+          "linkTask": "geosgaeno-no-encounters",
+          "steps": [
+            "Vuelve al templo de Baaj con la nave y derrota a Geosgaeno (ahora sí).",
+            "Consigue el arma con la auto-habilidad Sin Encuentros: hace muchísimo más cómodo moverse y buscar cofres/sigilos."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "postgame-celestiales",
+      "area": "Armas Celestiales · El Espejo y las 7 armas",
+      "body": [
+        "Cada personaje tiene un arma definitiva que se activa con DOS objetos: su CREST (el que se RECOGE en un sitio concreto) y su SIGIL (el que se GANA superando un reto). Ambos se aplican al arma usando el Espejo Celestial, así que consigue el Espejo primero.",
+        "Las armas Celestiales ignoran la Defensa y, completas, rompen el límite de daño: son imprescindibles para los superjefes.",
+        "AVISO DE NOMBRES: la versión española reparte los astros distinto a la inglesa. Aquí se usan los nombres tal y como aparecen en tus tareas (Auron=Saturn, Wakka=Mercury, Lulu=Mars, Kimahri=Jupiter, Rikku=Venus). Si consultas una guía en inglés verás otro reparto; las UBICACIONES son las mismas."
+      ],
+      "objectives": [
+        {
+          "title": "Consigue el Espejo Celestial",
+          "kind": "puzzle",
+          "reward": "Cloudy Mirror → Celestial Mirror",
+          "linkTask": "mirror-celestial",
+          "steps": [
+            "En el Bosque de Macalania, ayuda a la familia que va en chocobo (habla con ellos por el bosque y el Camino de la Calma) para conseguir el Cloudy Mirror.",
+            "Lleva el Cloudy Mirror al templo de Remiem y actívalo en el brillo del agua/reflejo para transformarlo en Celestial Mirror.",
+            "Con el Espejo Celestial ya puedes 'pulir' cada arma Celestial en su pedestal."
+          ]
+        },
+        {
+          "title": "Tidus · Caladbolg (Sun)",
+          "kind": "get",
+          "reward": "Caladbolg (arma de Tidus)",
+          "linkTask": "weapon-tidus",
+          "steps": [
+            "CREST (recoger): en la cúpula de Zanarkand, tras derrotar a Yunalesca (baja por las escaleras de arriba). Ya deberías tenerlo.",
+            "SIGIL (ganar): gana la carrera de chocobos de la Llanura de la Calma con tiempo 0:0:0 (atrapa todos los globos y esquiva los pájaros).",
+            "ARMA: en la Llanura de la Calma (zona del entrenador de chocobos).",
+            "Púlela con el Espejo Celestial y aplica Crest y Sigil para desbloquear todas las auto-habilidades."
+          ],
+          "note": "El Sigil de Tidus (carrera de chocobos) es de lo más difícil del juego: paciencia."
+        },
+        {
+          "title": "Yuna · Nirvana (Moon)",
+          "kind": "get",
+          "reward": "Nirvana (arma de Yuna)",
+          "linkTask": "weapon-yuna",
+          "steps": [
+            "CREST (recoger): en la PLAYA de Besaid (vuelve con la nave).",
+            "SIGIL (ganar): en el templo de Remiem, derrota a TODOS los eones de Belgemine.",
+            "ARMA: en el Bosque de Macalania.",
+            "Púlela con el Espejo Celestial."
+          ]
+        },
+        {
+          "title": "Auron · Masamune (Saturn)",
+          "kind": "get",
+          "reward": "Masamune (arma de Auron)",
+          "linkTask": "weapon-auron",
+          "steps": [
+            "CREST (recoger): en un cofre del CAMINO DE MI'IHEN, accesible tras derrotar al Comechocobos.",
+            "SIGIL (ganar): recompensa de la Monster Arena por capturar monstruos de 10 ZONAS distintas (conquista de zonas).",
+            "ARMA: coge el Sable oxidado de la Llanura de la Calma y colócalo en la estatua de Rocas Hongo (Mushroom Rock).",
+            "Púlela con el Espejo Celestial."
+          ],
+          "note": "El Sable oxidado y el Crest son cosas distintas: el sable da el arma, el Crest la mejora."
+        },
+        {
+          "title": "Wakka · Campeón mundial (Mercury)",
+          "kind": "get",
+          "reward": "World Champion (arma de Wakka)",
+          "linkTask": "weapon-wakka",
+          "steps": [
+            "CREST (recoger): en una de las TAQUILLAS del vestuario del estadio de Luca.",
+            "SIGIL (ganar): ganando partidos de blitzball (progreso de la liga).",
+            "ARMA: en Luca.",
+            "Púlela con el Espejo Celestial."
+          ],
+          "note": "El de Wakka es el más ligado al blitzball: si odias el minijuego, este es el que más se atraganta."
+        },
+        {
+          "title": "Lulu · Caballero Cebolla (Mars)",
+          "kind": "get",
+          "reward": "Onion Knight (arma de Lulu)",
+          "linkTask": "weapon-lulu",
+          "steps": [
+            "CREST (recoger): en el ETÉREO de Guadosalam.",
+            "SIGIL (ganar): esquiva 200 RAYOS SEGUIDOS en la Llanura de los Rayos.",
+            "ARMA: en el templo de Baaj (con la nave).",
+            "Púlela con el Espejo Celestial."
+          ],
+          "note": "Los 200 esquives seguidos son uno de los mayores retos de paciencia del juego."
+        },
+        {
+          "title": "Kimahri · Longinus (Jupiter)",
+          "kind": "get",
+          "reward": "Spirit Lance / Longinus (arma de Kimahri)",
+          "linkTask": "weapon-kimahri",
+          "steps": [
+            "CREST (recoger): en Monte Gagazet, tras el combate con Seymour Flux. Ya deberías tenerlo.",
+            "SIGIL (ganar): completa el minijuego de las MARIPOSAS del Bosque de Macalania.",
+            "ARMA: en la caverna de Monte Gagazet.",
+            "Púlela con el Espejo Celestial."
+          ]
+        },
+        {
+          "title": "Rikku · Mano de Dios (Venus)",
+          "kind": "get",
+          "reward": "Godhand (arma de Rikku)",
+          "linkTask": "weapon-rikku",
+          "steps": [
+            "CREST (recoger): en la isla de Bikanel, en la ÚLTIMA pantalla antes de entrar al Hogar Al Bhed.",
+            "SIGIL (ganar): encuentra los 10 CACTILIOS del desierto (cadena de las piedras Qactuar).",
+            "ARMA: en las ruinas del Hogar (desierto de Sanubia).",
+            "Púlela con el Espejo Celestial."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "postgame-arena",
+      "area": "Monster Arena · Capturas y creaciones",
+      "body": [
+        "La Monster Arena convierte tus capturas en jefes personalizados y en botín (esferas para estadísticas). Es la fábrica del 100 % y de las auto-habilidades."
+      ],
+      "objectives": [
+        {
+          "title": "Captura para desbloquear creaciones",
+          "kind": "story",
+          "reward": "Creaciones de zona, especie y originales",
+          "linkTask": "arena-open",
+          "steps": [
+            "Equipa armas con Captura y atrapa 10 de CADA especie por zona: desbloquea las creaciones de zona.",
+            "Captura al menos una de todas las especies del juego: desbloquea las creaciones de especie (y sigilos de Lulu/Auron).",
+            "Derrotar creaciones da esferas de estadística: es tu principal fuente para maximizar.",
+            "Las creaciones originales (Earth Eater, Greater Sphere, Catastrophe, Th'uban... hasta Nemesis) se desbloquean al vencer a las anteriores."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "postgame-stats",
+      "area": "Maximizar estadísticas y auto-habilidades",
+      "body": [
+        "Para los Eones Oscuros y Penance necesitas romper límites de daño y de vida, y llegar a ciertos umbrales de estadística. Farmea esferas en la Arena y personaliza el equipo."
+      ],
+      "objectives": [
+        {
+          "title": "Objetivos de estadística recomendados",
+          "kind": "tip",
+          "reward": "Grupo preparado para superjefes",
+          "linkTask": "grid-combat-targets",
+          "steps": [
+            "Fuerza ≈170–255; VIT ≈200–255; Defensa mágica ≈200–255.",
+            "Suerte ≈85+ ayuda muchísimo contra Eones Oscuros (mejora Puntería y Evasión de golpe).",
+            "VIT alta (hasta 9.999 con Break HP Limit) para aguantar los grandes golpes.",
+            "Usa Esferas de fortuna para activar nodos de Suerte del tablero."
+          ]
+        },
+        {
+          "title": "Auto-habilidades imprescindibles (personalización)",
+          "kind": "get",
+          "reward": "Armaduras y armas definitivas",
+          "linkTask": "grid-extreme-targets",
+          "steps": [
+            "Armadura ideal: Ribbon + Auto-Vida + Auto-Fénix + Break HP Limit (o Defensa +20 %).",
+            "Arma ideal: Break Damage Limit + Triple Overdrive + Primer Golpe/Sin Encuentros según uso.",
+            "Ribbon (inmunidad a casi todos los estados) se crea con 99 Dark Matter; farméalos de creaciones/Eones Oscuros.",
+            "Break HP Limit con 30 Wings to Discovery; Break Damage Limit con Dark Matter/Master Spheres según arma."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "postgame-dark-aeons",
+      "area": "Eones Oscuros · Orden y estrategia",
+      "body": [
+        "Los Eones Oscuros custodian zonas (por eso Besaid, Macalania, etc. tienen tantos perdibles). Son muy duros: la mayoría exige romper el límite de daño y llevar Ribbon o inmunidades. Ve de menor a mayor."
+      ],
+      "objectives": [
+        {
+          "title": "Orden sugerido y tácticas",
+          "kind": "boss",
+          "reward": "Acceso a Penance",
+          "linkTask": "dark-valefor",
+          "steps": [
+            "Orden aproximado por dificultad: Dark Valefor → Dark Ifrit → Dark Ixion → Dark Shiva → Dark Bahamut → Dark Yojimbo → Dark Anima → Hermanas Mágicas (Cindy/Sandy/Mindy).",
+            "Lleva Ribbon (o inmunidades específicas), Auto-Vida y Break HP/Damage Limit.",
+            "Muchos abren con un ataque brutal: entra con Auto-Vida activa para sobrevivir al primer turno.",
+            "Dark Yojimbo se repite 5 veces (no huyas entre intentos para que no se cure).",
+            "Zanmato de tu propio Yojimbo es el recurso de emergencia si un Eón Oscuro se te atraganta (cuida su afinidad)."
+          ],
+          "note": "Marca cada Eón Oscuro en la lista de tareas del final a medida que caigan."
+        }
+      ]
+    },
+    {
+      "id": "postgame-superjefes",
+      "area": "Superjefes · Nemesis, Omega y Penance",
+      "body": [
+        "El cierre del 100 %: los jefes más duros del juego. Requieren estadísticas y auto-habilidades al máximo."
+      ],
+      "objectives": [
+        {
+          "title": "Ultima y Omega Weapon (Ruinas de Omega)",
+          "kind": "boss",
+          "reward": "Botín de las Ruinas de Omega",
+          "linkTask": "boss-omega-weapon",
+          "steps": [
+            "Vuela a las Ruinas de Omega (búscalas con la nave).",
+            "Ultima Weapon es el guardián del camino; Omega Weapon, el jefe del fondo.",
+            "Con armas Celestiales completas y Break Damage Limit caen relativamente rápido.",
+            "Ojo: el cofre perfecto de las Ruinas de Omega es un perdible del 100 % (planifícalo)."
+          ]
+        },
+        {
+          "title": "Nemesis (Monster Arena)",
+          "kind": "boss",
+          "reward": "Última creación de la Arena",
+          "linkTask": "boss-belgemine-final",
+          "steps": [
+            "Nemesis es la creación original final: se desbloquea al derrotar a todas las anteriores.",
+            "Necesitas estadísticas máximas, Break Damage Limit y una buena estrategia de Overdrives.",
+            "Es la 'meta' de una partida de museo completa."
+          ]
+        },
+        {
+          "title": "Penance (sin Zanmato)",
+          "kind": "boss",
+          "stat": "Aparece tras vencer a TODOS los Eones Oscuros · vuela con la nave",
+          "linkTask": "penance",
+          "steps": [
+            "Penance aparece sobrevolando Spira tras derrotar a los ocho Eones Oscuros.",
+            "Tiene dos brazos que potencian y curan al cuerpo: elimínalos o contrólalos primero.",
+            "Grupo con Break Damage Limit, mucha VIT y Auto-Vida; Prisa siempre activa.",
+            "El reto de museo es vencerlo SIN usar Zanmato: pura estadística y estrategia."
+          ]
+        }
+      ]
+    }
+  ],
+  "checklistTitle": "GRANDES HITOS DEL POSTGAME",
+  "checklist": [
+    "Arma No Encounters (Geosgaeno) para farmear cómodo",
+    "Espejo Celestial conseguido",
+    "Las 7 armas Celestiales completas (cresta + sigilo + mejoras)",
+    "Monster Arena: creaciones de zona, especie y originales",
+    "Estadísticas y auto-habilidades al máximo (Ribbon, Break Damage/HP Limit)",
+    "Los 8 Eones Oscuros derrotados",
+    "Ultima y Omega Weapon derrotados",
+    "Nemesis derrotado",
+    "Penance derrotado (sin Zanmato)"
+  ],
+  "bosses": [],
+  "farming": [
+    "Farmeo de esferas: las creaciones de la Arena (Kottos, Fenrir, One-Eye para Triple Overdrive, Don Tonberry para AP masivo) son la base para maximizar.",
+    "Dark Matter (para Ribbon/Break Damage Limit): de Eones Oscuros y creaciones originales.",
+    "El truco de Don Tonberry + Overkill es la vía clásica para subir AP y esferas a gran velocidad."
+  ],
+  "altRoutes": [
+    "Puedes centrarte solo en lo que te interese (p. ej. armas Celestiales y Eones Oscuros) sin hacer el 100 % estricto.",
+    "Si vas a por Penance, prioriza Break Damage Limit + Ribbon + Auto-Vida antes que cifras redondas de estadística."
+  ],
+  "versionNotes": [
+    "Eones Oscuros y Penance son contenido International/HD presente en Switch 2 (no estaban en la versión occidental original de PS2).",
+    "El grueso de creaciones de la Arena y las armas Celestiales es idéntico entre versiones."
+  ],
+  "community": [
+    "Consejo unánime: consigue Ribbon + Break HP/Damage Limit ANTES de pelear en serio con Eones Oscuros; sin eso es un muro.",
+    "Guarda a Yojimbo con buena afinidad como 'botón de pánico' (Zanmato) para los Eones Oscuros que se te resistan; para Penance, el reto es hacerlo sin él.",
+    "Don Tonberry (Arena) es el farmeo de AP/esferas más popular para maximizar rápido."
+  ]
+}

@@ -1,0 +1,107 @@
+html[data-theme="dark"] {
+  color-scheme: dark;
+}
+
+html[data-theme="light"] {
+  color-scheme: light;
+  --ink: #061522;
+  --deep: #eef6f7;
+  --panel: #ffffff;
+  --panel-2: #e7f1f3;
+  --line: #91abb5;
+  --line-soft: #c4d5da;
+  --text: #122b38;
+  --muted: #4d6874;
+  --aqua: #176e78;
+  --aqua-deep: #0d5963;
+  --gold: #725018;
+  --red: #8b382c;
+  --green: #246b4b;
+  --violet: #51498a;
+  --shadow: 0 18px 45px #31505c24;
+}
+
+html[data-theme="light"] body {
+  background:
+    radial-gradient(circle at 80% 0, #c6ebee 0, transparent 32%), linear-gradient(180deg, #f7fbfc, #eaf3f5 65%, #f7fbfc);
+}
+
+html[data-theme="light"] .main-navigation,
+html[data-theme="light"] .progress-panel,
+html[data-theme="light"] .card,
+html[data-theme="light"] .metric,
+html[data-theme="light"] .roadmap span,
+html[data-theme="light"] .category-card,
+html[data-theme="light"] .task-card,
+html[data-theme="light"] .task-details,
+html[data-theme="light"] .subzone-group,
+html[data-theme="light"] .capture-zone,
+html[data-theme="light"] .capture-row,
+html[data-theme="light"] .filter-panel,
+html[data-theme="light"] .catalog-card,
+html[data-theme="light"] table,
+html[data-theme="light"] .source-link,
+html[data-theme="light"] .app-dialog {
+  background: #fff;
+  color: var(--text);
+}
+
+html[data-theme="light"] .progress-panel {
+  background: linear-gradient(110deg, #d7edef, #f4f8f9 62%, #f5ead8);
+}
+
+html[data-theme="light"] .card.gold,
+html[data-theme="light"] .task-card.recommended {
+  background: linear-gradient(145deg, #e1f1f2, #f8edd9);
+}
+
+html[data-theme="light"] .card.alert {
+  background: linear-gradient(145deg, #fae8df, #edf4f5);
+}
+
+html[data-theme="light"] .task-copy > p,
+html[data-theme="light"] .task-details dd,
+html[data-theme="light"] .card p,
+html[data-theme="light"] .card li,
+html[data-theme="light"] .card dd,
+html[data-theme="light"] .catalog-card p,
+html[data-theme="light"] .catalog-card li,
+html[data-theme="light"] td,
+html[data-theme="light"] .lede {
+  color: #36545f;
+}
+
+html[data-theme="light"] button,
+html[data-theme="light"] select,
+html[data-theme="light"] input,
+html[data-theme="light"] textarea {
+  background: #fff;
+  color: var(--text);
+}
+
+html[data-theme="light"] .primary {
+  background: var(--aqua-deep);
+  color: #fff;
+}
+
+html[data-theme="light"] th {
+  background: #d7eaed;
+  color: #124c55;
+}
+
+html[data-theme="light"] .progress-track,
+html[data-theme="light"] .progress-track::-webkit-progress-bar {
+  background: #cfdee2;
+}
+
+html[data-theme="light"] .progress-ring {
+  background: #d9e8eb;
+}
+
+html[data-theme="light"] .progress-ring::before {
+  background: #fff;
+}
+
+html[data-theme="light"] .ambient {
+  opacity: 0.35;
+}

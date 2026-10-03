@@ -1,0 +1,61 @@
+.sr-only {
+  position: absolute !important;
+  width: 1px !important;
+  height: 1px !important;
+  padding: 0 !important;
+  margin: -1px !important;
+  overflow: hidden !important;
+  clip: rect(0, 0, 0, 0) !important;
+  white-space: nowrap !important;
+  border: 0 !important;
+}
+.text-button {
+  border: 0;
+  background: transparent;
+  color: var(--aqua);
+  padding: 0.4rem 0;
+  min-height: auto;
+}
+.danger {
+  color: #ffd3c6;
+  border-color: #8c5043;
+  background: #39221e;
+}
+.primary {
+  background: var(--aqua);
+  color: var(--ink);
+  border-color: transparent;
+  font-weight: 850;
+}
+.tag {
+  display: inline-flex;
+  align-items: center;
+  min-height: 24px;
+  padding: 0.18rem 0.48rem;
+  border-radius: 999px;
+  background: #16384b;
+  color: #bde6e6;
+  font-size: 0.64rem;
+  font-weight: 800;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+}
+.tag.warning {
+  background: #54362a;
+  color: #ffd0b8;
+}
+.tag.done {
+  background: #17483b;
+  color: #bff0d4;
+}
+.tag.missed {
+  background: #5a2e2c;
+  color: #ffd0ca;
+}
+.empty-state {
+  padding: 3rem 1rem;
+  text-align: center;
+  border: 1px dashed var(--line);
+  border-radius: var(--radius);
+  color: var(--muted);
+}

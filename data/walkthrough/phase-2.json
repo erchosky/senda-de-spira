@@ -1,0 +1,259 @@
+{
+  "phase": 2,
+  "title": "Besaid",
+  "lead": "Besaid es el hogar de Yuna y el verdadero comienzo de la peregrinación. Aquí conoces al grupo (Wakka, Lulu, Kimahri y Yuna), completas tu primer templo de verdad y obtienes tu primer eón, Valefor. Es una fase tranquila en combate pero CRÍTICA para el 100 %: casi todo lo perdible de Besaid queda bloqueado más adelante por Dark Valefor, que custodia el templo tras conseguir la nave. Haz aquí y ahora los cofres, el cofre de destrucción y el turbo de Valefor.",
+  "estimatedTime": "50–70 min",
+  "newMechanics": [
+    "Eones: invocar y controlar a Valefor",
+    "Overdrive de eón (turbo): cargar y elegir Energy Ray / Energy Blast",
+    "Claustro de los Ritos (puzles de esferas del templo)",
+    "Cofres de destrucción (esfera de destrucción)"
+  ],
+  "gridNote": "Con tablero estándar, cada personaje empieza en su rama: Wakka hacia puntería y estados, Lulu hacia magia negra, Auron a fuerza. No cruces de rama todavía; avanza recto y guarda las Esferas de Nivel.",
+  "sections": [
+    {
+      "id": "besaid-playa-laguna",
+      "area": "Playa y laguna de Besaid",
+      "map": "besaid-route",
+      "body": [
+        "Despiertas en la playa de Besaid. Antes de subir al pueblo, barre la orilla y la laguna: todo lo de Besaid tiene riesgo de Eón Oscuro."
+      ],
+      "objectives": [
+        {
+          "title": "Cofres de la playa y bajo el agua",
+          "kind": "get",
+          "reward": "Antídoto · Cola de fénix · Ultrapoción · 2 Antídotos",
+          "linkTask": "route-besaid-water-hi-potion",
+          "steps": [
+            "En la arena de la playa, abre el cofre del Antídoto.",
+            "Bucea en la laguna y abre el cofre de la Cola de fénix.",
+            "Sigue buceando para el cofre de la Ultrapoción.",
+            "Completa la laguna con el cofre de 2 Antídotos."
+          ],
+          "note": "Los cofres submarinos son fáciles de pasar por alto: sumérgete y recórrela entera."
+        },
+        {
+          "title": "Regalos de los Aurochs",
+          "kind": "get",
+          "reward": "Guiles · Pociones · Ultrapociones",
+          "linkTask": "route-besaid-keepa-gil",
+          "steps": [
+            "Habla con Keepa en la arena para recibir guiles.",
+            "Habla con Botta para sus Pociones.",
+            "Habla con Jassu para más Pociones.",
+            "Habla con Datto para las Ultrapociones."
+          ],
+          "note": "Habla con TODOS los Aurochs: cada uno da algo distinto."
+        }
+      ],
+      "callouts": [
+        { "type": "missable", "text": "Cofres y regalos de Besaid = riesgo Eón Oscuro. Tras conseguir la nave, Dark Valefor custodia la zona. Hazlo en esta primera visita." }
+      ]
+    },
+    {
+      "id": "besaid-pueblo-templo",
+      "area": "Pueblo y templo de Besaid · Valefor",
+      "body": ["Sube al pueblo, vacía sus cofres y afronta tu primer Claustro de los Ritos."],
+      "objectives": [
+        {
+          "title": "Cofres del pueblo",
+          "kind": "get",
+          "reward": "Cola de fénix · 2 Pociones · Ultrapoción · 400 guiles",
+          "linkTask": "route-besaid-village-400-gil",
+          "steps": [
+            "En la entrada del pueblo, abre el cofre de la Cola de fénix.",
+            "En la calle lateral, abre los cofres de 2 Pociones, Ultrapoción y 400 guiles.",
+            "Coge el Diccionario Al Bhed 02 en Besaid."
+          ]
+        },
+        {
+          "title": "Claustro de los Ritos y cofre de destrucción",
+          "kind": "puzzle",
+          "reward": "Vara de sabiduría (tesoro de destrucción)",
+          "linkTask": "besaid-destruction",
+          "intro": "Tu primer puzle de esferas. Lo CRÍTICO: usar la esfera de destrucción ANTES de empujar el pedestal final.",
+          "steps": [
+            "Coge la Esfera de Besaid del pedestal de la entrada.",
+            "Colócala en el hueco junto a la puerta para abrirla y recupérala.",
+            "Baja las escaleras hacia la sala del claustro.",
+            "Toca el símbolo brillante de la pared para revelar el compartimento con la Esfera de destrucción.",
+            "Coge la Esfera de destrucción y colócala en el hueco libre correspondiente: la pared se rompe.",
+            "Abre el cofre revelado para conseguir la Vara de sabiduría.",
+            "SOLO ENTONCES coloca la Esfera de Besaid en el pedestal y empújalo hasta el final para abrir el paso."
+          ],
+          "note": "Es 1 de los 6 cofres de destrucción necesarios para el eón oculto Ánima. Si empujas el pedestal final antes, lo pierdes (y luego lo bloquea Dark Valefor)."
+        },
+        {
+          "title": "Obtén a Valefor",
+          "kind": "story",
+          "reward": "Valefor (primer eón)",
+          "linkTask": "aeon-valefor",
+          "steps": ["Completa el Claustro y entra en la cámara del eón: Yuna consigue a Valefor."]
+        },
+        {
+          "title": "Desbloquea Energy Blast de Valefor",
+          "kind": "boss",
+          "reward": "Turbo Energy Blast (perdible)",
+          "linkTask": "valefor-energy-blast",
+          "intro": "Valefor empieza con Energy Ray. Para desbloquear su turbo superior, Energy Blast, hay que hacerlo AQUÍ, en Besaid.",
+          "steps": [
+            "Ve a la casa al noreste del pueblo, junto a la niña y el perro.",
+            "Habla con ella para que te enseñe el turbo mejorado de Valefor.",
+            "Confirma que Energy Blast aparece en el menú de turbos del eón."
+          ],
+          "note": "Perdible: si te vas de Besaid sin hacerlo, recuperarlo exige derrotar a Dark Valefor."
+        }
+      ],
+      "callouts": [
+        { "type": "missable", "text": "Cofre de destrucción de Besaid: úsalo ANTES del pedestal final. Es 1 de los 6 necesarios para Ánima." },
+        { "type": "missable", "text": "Energy Blast de Valefor: desbloquéalo en Besaid ahora o quedará tras Dark Valefor." }
+      ]
+    },
+    {
+      "id": "besaid-salida-kimahri",
+      "area": "Sendero de salida · Duelo con Kimahri",
+      "body": ["De camino al embarcadero, Wakka propone un duelo de práctica: controlas a Tidus contra Kimahri."],
+      "objectives": [
+        {
+          "title": "Duelo de práctica contra Kimahri",
+          "kind": "boss",
+          "stat": "Combate de práctica · sin riesgo",
+          "linkTask": "route-kimahri-steal-potion",
+          "steps": [
+            "No necesitas ganar para avanzar: el combate termina solo tras unos turnos.",
+            "Golpéalo con Tidus para ver cómo aguanta más que un enemigo normal.",
+            "Aprovecha para practicar el manejo de la barra de turnos (CTB)."
+          ],
+          "note": "Su valor es aprender a leer a un enemigo que aguanta más que los normales."
+        }
+      ]
+    },
+    {
+      "id": "besaid-embarcadero-liki",
+      "area": "Embarcadero y S.S. Liki · Aleta de Sinh",
+      "body": ["La despedida del pueblo es una mina de regalos, y el barco esconde un diccionario perdible."],
+      "objectives": [
+        {
+          "title": "Regalos de la despedida",
+          "kind": "get",
+          "reward": "Anillo de búsqueda · Éter · 400 guiles · 3 Colas de fénix · Panacea",
+          "linkTask": "route-besaid-dock-seekers-ring",
+          "steps": [
+            "En el embarcadero, habla con TODA la multitud de despedida.",
+            "Recibirás el Anillo de búsqueda, un Éter, 400 guiles y 3 Colas de fénix.",
+            "Habla con el niño de la pasarela para la Panacea.",
+            "No te vayas sin barrer a todo el mundo."
+          ]
+        },
+        {
+          "title": "Guarda antes de embarcar",
+          "kind": "save",
+          "linkTask": "route-save-before-liki-departure",
+          "steps": ["Crea un guardado en un hueco SEPARADO antes de subir al S.S. Liki: Besaid queda atrás por un buen rato."]
+        },
+        {
+          "title": "Camarote del S.S. Liki y Diccionario 03",
+          "kind": "get",
+          "reward": "Panacea · hasta 20 Pociones · Primer 03",
+          "linkTask": "primer-3",
+          "steps": [
+            "En el camarote, abre el cofre de la Panacea.",
+            "Examina la maleta para conseguir hasta 20 Pociones.",
+            "Coge el Diccionario Al Bhed 03 del barco."
+          ],
+          "note": "El Diccionario 03 es perdible: el barco no se vuelve a visitar libremente."
+        },
+        {
+          "title": "Aleta de Sinh y Sinspawn Echuilles",
+          "kind": "boss",
+          "stat": "Echuilles: 2.000 HP · débil a Oscuridad",
+          "linkTask": "boss-sinspawn-echuilles",
+          "intro": "Durante la travesía, Sinh ataca el barco. Primero su Aleta y después Sinspawn Echuilles.",
+          "steps": [
+            "Contra la Aleta: usa a Wakka con su balón para alcanzar las partes voladoras que el resto no toca.",
+            "Cura los golpes de área y usa el turbo de Valefor si lo tienes cargado.",
+            "Contra Echuilles: elimina los Sinscale que invoca para cortar su acumulación de turnos.",
+            "Cégalo con Ataque Oscuro de Wakka para que falle su Drenaje (Drain Touch).",
+            "Concentra el daño en el cuerpo entre oleada y oleada; el turbo de Valefor lo remata."
+          ]
+        }
+      ],
+      "callouts": [
+        { "type": "missable", "text": "Diccionario Al Bhed 03 está en el S.S. Liki: perdible, el barco no se revisita libremente." }
+      ]
+    }
+  ],
+  "checklistTitle": "CHECKLIST ANTES DE EMBARCAR HACIA KILIKA",
+  "checklist": [
+    "Cofres de la playa y la laguna (incl. los submarinos)",
+    "Regalos de los cuatro Aurochs (Keepa, Botta, Jassu, Datto)",
+    "Cofres del pueblo (Cola de fénix, 2 Pociones, Ultrapoción, 400 guiles)",
+    "Diccionario Al Bhed 02",
+    "Cofre de destrucción de Besaid (1.º para Ánima)",
+    "Valefor conseguido",
+    "Energy Blast de Valefor desbloqueado (perdible)",
+    "Duelo con Kimahri",
+    "Regalos de la despedida del embarcadero",
+    "Guardado separado antes del S.S. Liki",
+    "Panacea y hasta 20 Pociones del camarote",
+    "Diccionario Al Bhed 03 (perdible)",
+    "Aleta de Sinh y Sinspawn Echuilles derrotados"
+  ],
+  "bosses": [
+    {
+      "name": "Kimahri (duelo)",
+      "taskId": "route-kimahri-steal-potion",
+      "hp": "Bajo",
+      "ap": "0",
+      "weak": "—",
+      "steal": "—",
+      "drop": "—",
+      "overdrive": "—",
+      "strategy": [
+        "Práctica: no hace falta ganar.",
+        "Golpéalo con Tidus para ver cómo aguanta más que un enemigo normal."
+      ]
+    },
+    {
+      "name": "Aleta de Sinh (Sin Fin)",
+      "taskId": "boss-sin-fin-liki",
+      "hp": "Media",
+      "ap": "—",
+      "weak": "—",
+      "steal": "—",
+      "drop": "—",
+      "overdrive": "—",
+      "strategy": [
+        "Wakka alcanza las partes voladoras que el resto no toca.",
+        "Concentra daño y cura los golpes de área; el turbo de Valefor viene bien."
+      ]
+    },
+    {
+      "name": "Sinspawn Echuilles",
+      "taskId": "boss-sinspawn-echuilles",
+      "hp": "2.000",
+      "ap": "12",
+      "weak": "Oscuridad",
+      "steal": "N/A",
+      "drop": "—",
+      "overdrive": "Blender (daño a todos)",
+      "strategy": [
+        "Elimina los Sinscale que invoca para cortar su acumulación de turnos.",
+        "Cuidado con Drain Touch cuando quedan pocos secuaces: cégalo con Ataque Oscuro (Wakka) para que falle.",
+        "Concentra el daño en el cuerpo entre oleada y oleada; el turbo de Valefor lo remata."
+      ]
+    }
+  ],
+  "farming": [
+    "Todavía no hay Captura. Si te sobra gil, un balón con estado (Oscuridad/Veneno) para Wakka ayuda en toda la primera mitad del juego.",
+    "Las hasta 20 Pociones de la maleta del S.S. Liki son tu primer colchón curativo serio: no lo malgastes."
+  ],
+  "versionNotes": [
+    "Contenido International/HD presente en Switch 2. La versión nueva añade opciones de velocidad y encuentros, sin alterar cofres ni al eón oculto.",
+    "El bloqueo por Dark Valefor es propio de las versiones International/HD/Switch 2: por eso Besaid es tan sensible a los perdibles."
+  ],
+  "community": [
+    "Aviso repetido en la comunidad: el error clásico en Besaid es marcharse sin el cofre de destrucción o sin el turbo Energy Blast de Valefor. Ambos quedan tras Dark Valefor. Hazlos en la primera visita.",
+    "Si planeas ir a por Ánima, los 6 cofres de destrucción (Besaid, Kilika, Djose, Macalania, Bevelle y Zanarkand) son obligatorios: Besaid es el primero."
+  ]
+}

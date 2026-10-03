@@ -1,0 +1,404 @@
+/* Vista "Perdibles": sistema antipérdida con severidad, deadline y recuperación. */
+
+.missables-view {
+  display: grid;
+  gap: 1rem;
+}
+
+/* Panel de estado. */
+.missable-summary.danger {
+  background: linear-gradient(145deg, #3a231f, #172532);
+  border-color: #a15845;
+}
+.missable-summary.safe {
+  background: linear-gradient(145deg, #123829, #0f2331);
+  border-color: #2f6b4f;
+}
+.missable-stats {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 0.6rem;
+}
+.missable-stat {
+  background: #0a2032;
+  border: 1px solid var(--line-soft);
+  border-radius: 12px;
+  padding: 0.7rem 0.8rem;
+  text-align: center;
+}
+.missable-stat strong {
+  display: block;
+  font: 1.9rem var(--font-display);
+  line-height: 1.1;
+}
+.missable-stat span {
+  color: var(--muted);
+  font-size: 0.62rem;
+  text-transform: uppercase;
+  letter-spacing: 0.02em;
+}
+.missable-stat.urgent strong {
+  color: var(--red);
+}
+.missable-stat.pending strong {
+  color: var(--gold);
+}
+.missable-stat.missed strong {
+  color: #e07a7a;
+}
+.missable-stat.done strong {
+  color: var(--green);
+}
+.missable-alert {
+  margin: 0.9rem 0 0;
+  padding: 0.7rem 0.9rem;
+  border-radius: 11px;
+  font-size: 0.85rem;
+  color: var(--text);
+}
+.missable-alert.danger {
+  background: #4a2b23;
+  border: 1px solid #a15845;
+  cursor: pointer;
+}
+.missable-alert.safe {
+  background: #17402e;
+  border: 1px solid #2f6b4f;
+}
+.missable-note {
+  margin: 0.7rem 0 0;
+  font-size: 0.78rem;
+  color: #bdd0d8;
+}
+.missable-note strong {
+  color: var(--aqua);
+}
+
+/* Filtros. */
+.missable-filters {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.4rem;
+}
+.missable-filters .chip {
+  min-height: var(--touch);
+  padding: 0.4rem 0.8rem;
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  background: #0b2235;
+  color: var(--muted);
+  font-size: 0.72rem;
+  font-weight: 700;
+  cursor: pointer;
+}
+.missable-filters .chip:hover {
+  border-color: var(--aqua-deep);
+  color: var(--text);
+}
+.missable-filters .chip.active {
+  background: linear-gradient(145deg, #123548, #2c291f);
+  border-color: var(--gold);
+  color: var(--gold);
+}
+
+/* Leyenda de severidad. */
+.risk-legend {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.7rem;
+  font-size: 0.7rem;
+  color: var(--muted);
+}
+.legend-item {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+}
+.swatch {
+  width: 0.8rem;
+  height: 0.8rem;
+  border-radius: 3px;
+  display: inline-block;
+}
+
+/* Colores por severidad. */
+.swatch.risk-permanent,
+.risk-badge.risk-permanent {
+  background: #e07a7a;
+  color: #2a1113;
+}
+.swatch.risk-dark,
+.risk-badge.risk-dark {
+  background: var(--violet);
+  color: #1a1830;
+}
+.swatch.risk-oneshot,
+.risk-badge.risk-oneshot {
+  background: var(--gold);
+  color: #2a2313;
+}
+.swatch.risk-decision,
+.risk-badge.risk-decision {
+  background: var(--aqua);
+  color: #08231f;
+}
+.swatch.risk-recoverable,
+.risk-badge.risk-recoverable {
+  background: var(--green);
+  color: #0a2417;
+}
+
+/* Grupo por fase. */
+.missable-group-heading {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 0.6rem;
+  border-bottom: 1px solid var(--line-soft);
+  padding-bottom: 0.4rem;
+  margin-bottom: 0.7rem;
+}
+.missable-group-heading h2 {
+  margin: 0;
+  font-size: 1.15rem;
+}
+.missable-group-heading small {
+  color: var(--muted);
+  font-size: 0.7rem;
+  white-space: nowrap;
+}
+.missable-list {
+  display: grid;
+  gap: 0.6rem;
+}
+
+/* Fila de perdible. */
+.missable-row {
+  display: grid;
+  grid-template-columns: auto 1fr auto;
+  gap: 0.8rem;
+  align-items: start;
+  background: #0a2032;
+  border: 1px solid var(--line);
+  border-left-width: 4px;
+  border-radius: 12px;
+  padding: 0.8rem;
+}
+.missable-row.risk-permanent {
+  border-left-color: #e07a7a;
+}
+.missable-row.risk-dark {
+  border-left-color: var(--violet);
+}
+.missable-row.risk-oneshot {
+  border-left-color: var(--gold);
+}
+.missable-row.risk-decision {
+  border-left-color: var(--aqua);
+}
+.missable-row.risk-recoverable {
+  border-left-color: var(--green);
+}
+.missable-row.done {
+  opacity: 0.62;
+}
+.missable-row.done .task-toggle {
+  background: var(--green);
+  color: var(--ink);
+  border-color: var(--green);
+}
+.missable-row.missed {
+  opacity: 0.75;
+}
+.missable-row.missed .task-toggle {
+  background: #7a2f2f;
+  color: #fff;
+  border-color: #7a2f2f;
+}
+.missable-body {
+  min-width: 0;
+}
+.missable-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.4rem;
+  align-items: center;
+  margin-bottom: 0.3rem;
+}
+.risk-badge {
+  font-size: 0.6rem;
+  font-weight: 800;
+  text-transform: uppercase;
+  letter-spacing: 0.03em;
+  padding: 0.15rem 0.5rem;
+  border-radius: 999px;
+}
+.missable-cat {
+  font-size: 0.65rem;
+  color: var(--muted);
+}
+.state-pill {
+  font-size: 0.6rem;
+  font-weight: 800;
+  text-transform: uppercase;
+  padding: 0.15rem 0.5rem;
+  border-radius: 999px;
+}
+.state-pill.done {
+  background: #17402e;
+  color: var(--green);
+}
+.state-pill.missed {
+  background: #4a2323;
+  color: #e07a7a;
+}
+.missable-body h3 {
+  margin: 0.1rem 0 0.3rem;
+  font-family: var(--font-ui);
+  font-size: 0.95rem;
+  font-weight: 780;
+}
+.missable-row.done .missable-body h3 {
+  text-decoration: line-through;
+}
+.missable-desc {
+  margin: 0 0 0.5rem;
+  font-size: 0.8rem;
+  color: #bdd0d8;
+}
+.missable-facts {
+  display: grid;
+  grid-template-columns: max-content 1fr;
+  gap: 0.25rem 0.7rem;
+  margin: 0;
+}
+.missable-facts dt {
+  color: var(--gold);
+  font-size: 0.68rem;
+  font-weight: 700;
+  white-space: nowrap;
+}
+.missable-facts dd {
+  margin: 0;
+  font-size: 0.78rem;
+  color: #cddae0;
+}
+.missable-row.risk-permanent .missable-facts dt {
+  color: #e9a58f;
+}
+.missable-actions {
+  display: grid;
+  align-content: start;
+}
+
+@media (max-width: 720px) {
+  .missable-stats {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  .missable-row {
+    grid-template-columns: auto 1fr;
+  }
+  .missable-actions {
+    grid-column: 1 / -1;
+  }
+  .missable-facts {
+    grid-template-columns: 1fr;
+    gap: 0.05rem;
+  }
+  .missable-facts dt {
+    margin-top: 0.3rem;
+  }
+}
+
+/* ─── Radar antipérdida del Centro de mando ─────────────────────── */
+.missable-radar {
+  margin-bottom: 0.2rem;
+}
+.missable-radar.danger {
+  background: linear-gradient(145deg, #3a231f, #172532);
+  border-color: #a15845;
+}
+.missable-radar.safe {
+  background: linear-gradient(145deg, #123829, #0f2331);
+  border-color: #2f6b4f;
+}
+.radar-main {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+}
+.radar-figure {
+  flex-shrink: 0;
+  width: 92px;
+  height: 92px;
+  border-radius: 50%;
+  display: grid;
+  place-content: center;
+  text-align: center;
+  border: 3px solid;
+}
+.missable-radar.danger .radar-figure {
+  border-color: var(--red);
+  background: #4a2b23;
+}
+.missable-radar.safe .radar-figure {
+  border-color: var(--green);
+  background: #17402e;
+}
+.radar-figure strong {
+  display: block;
+  font: 2.1rem var(--font-display);
+  line-height: 1;
+}
+.missable-radar.danger .radar-figure strong {
+  color: var(--red);
+}
+.missable-radar.safe .radar-figure strong {
+  color: var(--green);
+}
+.radar-figure span {
+  font-size: 0.6rem;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  color: var(--muted);
+}
+.radar-copy {
+  min-width: 0;
+}
+.radar-copy h2 {
+  margin: 0.15rem 0 0.35rem;
+  font-size: 1.15rem;
+}
+.radar-copy p:last-child {
+  margin: 0;
+  font-size: 0.84rem;
+}
+.radar-list {
+  margin: 0.8rem 0 0;
+  padding-left: 1.1rem;
+  display: grid;
+  gap: 0.25rem;
+}
+.radar-list li {
+  font-size: 0.8rem;
+  color: #cddae0;
+}
+.radar-list strong {
+  color: var(--text);
+}
+.radar-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  margin-top: 0.9rem;
+}
+
+@media (max-width: 640px) {
+  .radar-main {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+  .radar-actions button {
+    width: 100%;
+  }
+}

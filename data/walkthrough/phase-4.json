@@ -1,0 +1,133 @@
+{
+  "phase": 4,
+  "title": "Luca",
+  "lead": "Luca es la gran ciudad portuaria y el hogar del blitzball. Aquí juegas el torneo obligatorio con los Besaid Aurochs, sufres el ataque de la máquina Oblitzerator y consigues varios diccionarios y cofres en los muelles. Ganar el torneo da recompensas que no se repiten, así que intenta llevarte la copa. Al salir podrás empezar a fichar jugadores para tu equipo.",
+  "estimatedTime": "40–55 min",
+  "newMechanics": [
+    "Jecht Shot (minijuego en el S.S. Winno)",
+    "Torneo de Blitzball completo",
+    "Jefe máquina con mecánica de escenario (la grúa)"
+  ],
+  "gridNote": "En estándar, si Lulu ya tiene Rayo/Thundara será clave contra el Oblitzerator (débil al rayo y necesitas cargar la grúa con rayo). Wakka empezará a aprender sus turbos (Reels) ganando partidos de blitzball a lo largo del juego.",
+  "sections": [
+    {
+      "id": "winno",
+      "area": "S.S. Winno · Camino a Luca",
+      "map": "luca-route",
+      "body": ["Antes de llegar a Luca, en el barco puedes aprender el Jecht Shot y coger objetos."],
+      "objectives": [
+        {
+          "title": "Cofre del camarote",
+          "kind": "get",
+          "reward": "Ultrapoción",
+          "linkTask": "route-winno-hi-potion",
+          "steps": ["En tu camarote inicial, abre el cofre con la Ultrapoción.", "Coge el Diccionario Al Bhed 05 del barco."]
+        },
+        {
+          "title": "Aprende el Jecht Shot",
+          "kind": "tip",
+          "reward": "Jecht Shot para Tidus (blitzball)",
+          "linkTask": "jecht-shot",
+          "steps": [
+            "Guarda antes del desafío en la cubierta.",
+            "Acepta el reto de Wakka y completa el minijuego del Jecht Shot.",
+            "Si fallas, puedes reintentarlo; el Jecht Shot es un tiro potentísimo en blitzball."
+          ],
+          "note": "No es obligatorio para la historia, pero facilita mucho ganar partidos (y turbos de Wakka) más adelante."
+        }
+      ]
+    },
+    {
+      "id": "luca-muelles",
+      "area": "Muelles de Luca · Cofres y diccionarios",
+      "body": ["Los muelles esconden muchos cofres de una sola vez y dos diccionarios. Recórrelos todos antes del torneo."],
+      "objectives": [
+        {
+          "title": "Cofres de los muelles",
+          "kind": "get",
+          "reward": "Esfera de magia · Esfera de VIT · Lanza acuática · guiles · 2 Colas de fénix",
+          "linkTask": "route-luca-dock-tidal-spear",
+          "steps": [
+            "Muelle 1: abre los cofres de Esfera de magia y de 600 guiles (este último se rellena: vuelve a abrirlo).",
+            "Muelle 2: abre los cofres de 2 Colas de fénix y de Esfera de VIT.",
+            "Muelle 5: abre el cofre de 1.000 guiles.",
+            "Muelle lateral: abre el cofre de la Lanza acuática.",
+            "En el sótano B del estadio, abre el cofre de 2 Ultrapociones."
+          ]
+        },
+        {
+          "title": "Diccionarios Al Bhed 06 y 07",
+          "kind": "get",
+          "reward": "Primers 06 y 07",
+          "linkTask": "primer-6",
+          "steps": ["Recorre Luca cogiendo los Diccionarios Al Bhed 06 y 07 repartidos por la ciudad."]
+        }
+      ]
+    },
+    {
+      "id": "luca-torneo",
+      "area": "Torneo de Blitzball · Gana la copa",
+      "body": ["El torneo es obligatorio para la historia, pero GANARLO da recompensas que no se repiten. Merece la pena esforzarse."],
+      "objectives": [
+        {
+          "title": "Gana el torneo obligatorio",
+          "kind": "boss",
+          "reward": "Recompensas únicas por ganar",
+          "linkTask": "luca-tournament-win",
+          "intro": "Guarda antes del partido contra los Luca Goers. Usa el Jecht Shot y a tus mejores jugadores.",
+          "steps": [
+            "Marca pronto con el Jecht Shot para ir por delante.",
+            "En defensa, roba el balón cerca de tu portería y aguanta el resultado.",
+            "Si vas ganando, pasa el tiempo controlando el balón lejos de tu meta.",
+            "Ganar el torneo otorga premios exclusivos; perder deja continuar la historia pero sin ellos."
+          ],
+          "note": "Si no dominas el blitzball todavía, no te frustres: la historia avanza igual, pero inténtalo por los premios."
+        }
+      ]
+    },
+    {
+      "id": "luca-oblitzerator",
+      "area": "Ataque de máquina · Oblitzerator",
+      "body": ["Durante el torneo, los Al Bhed lanzan la máquina Oblitzerator contra las gradas. Auron y Kimahri se unen a la refriega."],
+      "objectives": [
+        {
+          "title": "Oblitzerator",
+          "kind": "boss",
+          "stat": "Máquina · débil a RAYO · usa la grúa del escenario",
+          "linkTask": "boss-oblitzerator",
+          "intro": "Kimahri y Tidus dependen de físicos y Lulu aún lanza magia baja, así que la GRÚA es la clave.",
+          "steps": [
+            "Si Tidus tiene Prisa, lánzasela a Lulu.",
+            "Cada ronda, lanza Rayo (Thunder) sobre la GRÚA de la derecha para cargarla.",
+            "Tras cargarla tres veces, usa el comando Trigger de Tidus para activar la grúa.",
+            "La grúa arranca la mitad superior del Oblitzerator: baja muchísimo su vida y lo inmoviliza.",
+            "Remátalo con ataques normales y magia de rayo."
+          ]
+        }
+      ]
+    }
+  ],
+  "checklistTitle": "CHECKLIST ANTES DE SALIR DE LUCA",
+  "checklist": [
+    "Ultrapoción del camarote del S.S. Winno",
+    "Diccionarios Al Bhed 05, 06 y 07",
+    "Jecht Shot aprendido",
+    "Cofres de los muelles (Esfera de magia, Esfera de VIT, Lanza acuática, guiles, Colas de fénix)",
+    "2 Ultrapociones del sótano del estadio",
+    "Torneo de Blitzball ganado (recompensas únicas)",
+    "Oblitzerator derrotado"
+  ],
+  "bosses": [],
+  "farming": [
+    "Al salir de Luca puedes empezar a fichar jugadores de blitzball hablando con ellos por Spira: hazlo para tener buen equipo de cara a los turbos de Wakka (Reels).",
+    "No renueves contratos todavía; ficha justo después de salir de Luca."
+  ],
+  "versionNotes": [
+    "Contenido International/HD idéntico en Switch 2; puedes acelerar los diálogos del torneo.",
+    "Los turbos de Wakka (Element/Attack/Status/Aurochs Reels) se aprenden ganando partidos de blitzball a lo largo del juego, no solo aquí."
+  ],
+  "community": [
+    "Consejo muy repetido: aprende el Jecht Shot en el Winno; hace el blitzball mucho más llevadero.",
+    "Contra el Oblitzerator, la clave NO es pegarle de frente: es cargar la grúa con Rayo y usar el Trigger."
+  ]
+}

@@ -1,0 +1,96 @@
+{
+  "routes": [
+    [
+      "AP temprano",
+      "Cactilios de Bikanel / armas Double AP",
+      "Acumula AP antes del método de Arena; usa Overkill cuando sea seguro."
+    ],
+    [
+      "AP endgame",
+      "Don Tonberry",
+      "Arma con Overdrive→AP, Triple Overdrive y Triple AP; modo Comrade y revivir al objetivo de Karma."
+    ],
+    [
+      "Gil",
+      "Mimic de Ruinas Omega",
+      "50.000 gil por victoria; 100.000 con Gillionaire. Lleva First Strike para Great Malboro."
+    ],
+    [
+      "Gil alternativo",
+      "Arena / Kottos",
+      "Vende equipo repetido y armas de One-Eye; controla el coste de combates para no perder dinero."
+    ],
+    [
+      "Esferas de activación",
+      "Kottos + Distillers",
+      "Usa el destilador del atributo requerido y derrota a Kottos para obtener unas 40 esferas con Overkill."
+    ],
+    [
+      "Esferas de estadísticas",
+      "Creaciones de especie/originales",
+      "Juggernaut Fuerza; Tanket Defensa; One-Eye Def. mágica; Fenrir Rapidez; Greater Sphere Suerte; Earth Eater Fortune."
+    ],
+    [
+      "Dark Matter",
+      "Creaciones y Dark Yojimbo",
+      "Drop raro en Arena; Dark Yojimbo es repetible si reinicias la secuencia antes de la quinta victoria."
+    ],
+    [
+      "Equipo cuatro huecos",
+      "Wantz en Macalania",
+      "Solo aparece si hablaste con Wantz en Gagazet; compra armaduras vacías para personalizar."
+    ]
+  ],
+  "statistics": [
+    [
+      "Fuerza",
+      "Juggernaut",
+      "≈170–255 según objetivo"
+    ],
+    [
+      "Defensa",
+      "Tanket",
+      "≈200–255"
+    ],
+    [
+      "Magia",
+      "Jumbo Flan",
+      "Opcional para equipo físico"
+    ],
+    [
+      "Defensa mágica",
+      "One-Eye",
+      "≈200–255"
+    ],
+    [
+      "Rapidez",
+      "Fenrir",
+      "170 suele bastar; 255 no es obligatorio"
+    ],
+    [
+      "Evasión",
+      "Pteryx",
+      "Reduce inversión si elevas Suerte"
+    ],
+    [
+      "Puntería",
+      "Hornet",
+      "Reduce inversión si elevas Suerte"
+    ],
+    [
+      "Suerte",
+      "Greater Sphere",
+      "≈85 Dark Aeons; más para consistencia"
+    ],
+    [
+      "Fortune Spheres",
+      "Earth Eater",
+      "Activa los nodos de Suerte"
+    ],
+    [
+      "VIT",
+      "Ironclad",
+      "9.999 basta para estrategias estándar"
+    ]
+  ]
+}

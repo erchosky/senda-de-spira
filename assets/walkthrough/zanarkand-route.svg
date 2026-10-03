@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 220" role="img" aria-label="Ruta de Zanarkand: ruinas y cúpula con cofres, Spectral Keeper y Yunalesca con la Sun Crest">
+  <defs>
+    <linearGradient id="zbg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0d2536"/><stop offset="1" stop-color="#071827"/></linearGradient>
+    <marker id="za" markerWidth="9" markerHeight="9" refX="7" refY="3" orient="auto"><path d="M0,0 L7,3 L0,6 Z" fill="#79d8d7"/></marker>
+    <style>
+      .node{fill:#123048;stroke:#28485b;stroke-width:1.5}
+      .crit{fill:#2c2320;stroke:#8c5947;stroke-width:1.8}
+      .lbl{fill:#e9f4f6;font:600 14px Inter,system-ui,sans-serif}
+      .sub{fill:#9bb0bb;font:11px Inter,system-ui,sans-serif}
+      .warn{fill:#e9a58f;font:11px Inter,system-ui,sans-serif}
+      .path{stroke:#3a6070;stroke-width:2.5;fill:none}
+      .legend{fill:#9bb0bb;font:11px Inter,system-ui,sans-serif}
+      .cap{fill:#d9b36b;font:700 12px Inter,system-ui,sans-serif;letter-spacing:.05em}
+    </style>
+  </defs>
+  <rect x="0" y="0" width="720" height="220" rx="16" fill="url(#zbg)"/>
+  <text x="20" y="30" class="cap">RUTA · ZANARKAND</text>
+  <path class="path" marker-end="url(#za)" d="M230,86 L290,86"/>
+  <path class="path" marker-end="url(#za)" d="M470,86 L530,86"/>
+  <rect class="node" x="40" y="58" width="190" height="56" rx="12"/>
+  <text x="56" y="82" class="lbl">1 · Ruinas y cúpula</text>
+  <text x="56" y="100" class="sub">◆ Esfera fortuna · Esfera amiga</text>
+  <rect class="node" x="290" y="58" width="180" height="56" rx="12"/>
+  <text x="306" y="82" class="lbl">2 · Spectral Keeper</text>
+  <text x="306" y="100" class="sub">▲ combate por plataformas</text>
+  <rect class="crit" x="530" y="58" width="160" height="56" rx="12"/>
+  <text x="546" y="82" class="lbl">3 · Yunalesca</text>
+  <text x="546" y="100" class="warn">⚠ Sun Crest · ● guardar</text>
+  <g transform="translate(40,150)"><text x="0" y="0" class="legend">◆ cofre</text><text x="70" y="0" class="legend">● guardado</text><text x="160" y="0" class="legend">▲ jefe</text><text x="210" y="0" class="warn">⚠ perdible</text></g>
+</svg>

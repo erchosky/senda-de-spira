@@ -1,0 +1,90 @@
+[
+  {
+    "id": "besaid",
+    "name": "Besaid",
+    "treasure": "Vara de sabiduría",
+    "return": "Sí, pero Dark Valefor bloquea el pueblo tras obtener la nave.",
+    "steps": [
+      "Toca el glifo frontal y después el de la pared derecha.",
+      "Baja, toma la esfera glifo y abre la puerta.",
+      "Coloca la esfera glifo en el primer hueco lateral para revelar la esfera de destrucción.",
+      "Toca los símbolos frente al pedestal y toma la esfera de Besaid.",
+      "Coloca la esfera de Besaid en el pedestal para abrir la pared.",
+      "Antes de empujar: recoge la esfera de destrucción y ponla donde estaba la de Besaid.",
+      "Abre el cofre de Vara de sabiduría y empuja el pedestal al punto final."
+    ]
+  },
+  {
+    "id": "kilika",
+    "name": "Kilika",
+    "treasure": "Red Armlet",
+    "return": "Sí; no queda custodiado por un Dark Aeon directo.",
+    "steps": [
+      "Usa una esfera de Kilika en la puerta y retírala para abrirla.",
+      "En la segunda sala, ponla en la pared norte, retírala y toca el glifo.",
+      "Toma la esfera de la sala de fuego y guárdala en una pared lateral.",
+      "Pisa el interruptor, extrae la esfera glifo del pedestal y colócala en el hueco oriental.",
+      "Empuja el pedestal con una esfera de Kilika sobre el interruptor para hundir el suelo.",
+      "Retira la esfera de Kilika inferior y úsala en la puerta final.",
+      "Coloca la esfera de destrucción en el hueco inferior y abre el cofre."
+    ]
+  },
+  {
+    "id": "djose",
+    "name": "Djose",
+    "treasure": "Magic Sphere",
+    "return": "Sí; regreso seguro.",
+    "steps": [
+      "Coloca las dos esferas de Djose en los huecos de la primera puerta.",
+      "En la sala del símbolo, coloca dos esferas en la pared derecha para cargar el pedestal.",
+      "Empuja el pedestal a la sala del rayo, úsalo como plataforma y activa el pedestal lejano.",
+      "Reinicia el pedestal y coloca sus dos esferas en los huecos de la primera sala.",
+      "Mueve la esfera cargada al hueco izquierdo de la puerta y sube por el ascensor.",
+      "Empuja los cinco pedestales superiores y vuelve abajo.",
+      "Toca el glifo junto al reinicio, lleva la esfera de destrucción arriba y abre el cofre."
+    ]
+  },
+  {
+    "id": "macalania",
+    "name": "Macalania",
+    "treasure": "Luck Sphere",
+    "return": "Sí, pero Dark Shiva bloquea la entrada después de la nave.",
+    "steps": [
+      "Baja la rampa, empuja el pedestal y usa la esfera de Macalania para crear el primer tramo.",
+      "Extrae la esfera glifo del pilar y colócala abajo para levantar el bloque con otra esfera.",
+      "Lleva esa esfera de Macalania al pilar inferior y completa el puente con la tercera.",
+      "Pisa el interruptor superior para recuperar el pedestal con la esfera de destrucción.",
+      "Empuja el pedestal abajo, coloca la destrucción en el hueco izquierdo y abre el cofre.",
+      "Reconstruye el puente con las tres esferas de Macalania y cruza."
+    ]
+  },
+  {
+    "id": "bevelle",
+    "name": "Bevelle",
+    "treasure": "Knight Lance; HP Sphere adicional",
+    "return": "No se puede repetir. La destrucción necesaria para Ánima es obligatoria.",
+    "steps": [
+      "Usa el cruce de la primera vía para tomar una esfera de Bevelle.",
+      "Colócala en la pared para activar el tramo del fondo.",
+      "En la vía inferior, toma la esfera glifo y úsala para revelar destrucción.",
+      "Lleva destrucción al hueco que ocupaba el glifo.",
+      "Recupera una esfera de Bevelle antes de subir a la salida.",
+      "Abre HP Sphere sin caminar fuera de la pantalla.",
+      "Activa el glifo bajo el cofre, empuja el pedestal y cruza hacia Knight Lance."
+    ]
+  },
+  {
+    "id": "zanarkand",
+    "name": "Zanarkand",
+    "treasure": "Magistral Rod",
+    "return": "La destrucción solo puede hacerse al regresar con la nave.",
+    "steps": [
+      "Primera visita: completa los mosaicos mostrados en las pantallas con los cuatro pedestales.",
+      "Coloca las esferas de Kilika y Besaid en los dos pedestales centrales.",
+      "Después de Yunalesca y con la nave, vuelve al claustro.",
+      "Pisa los siete cuadrados blancos: tres en la sala pequeña y cuatro en la grande.",
+      "Toma la esfera de destrucción de la sala pequeña.",
+      "Colócala a la derecha de la pantalla grande y abre el cofre."
+    ]
+  }
+]

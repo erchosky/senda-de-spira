@@ -1,0 +1,1053 @@
+[
+  {
+    "id": "jecht-shot",
+    "phase": "Luca",
+    "zone": "S.S. Winno",
+    "category": "Blitzball",
+    "title": "Aprender Jecht Shot",
+    "detail": "Elimina correctamente los comentarios durante el minijuego. Puede repetirse después viajando de Kilika a Luca, pero conviene obtenerlo ahora.",
+    "alert": "HAZLO ANTES DE AVANZAR",
+    "chapter": 4,
+    "counts": true,
+    "museum": "required",
+    "availabilityChapter": 4,
+    "recommendedChapter": 4,
+    "whyNow": "Este momento evita un bloqueo, una pérdida o una vuelta costosa.",
+    "advanceWhen": "Avanza solo después de marcar esta tarea o registrar expresamente que se ha perdido.",
+    "sources": [
+      "https://jegged.com/Games/Final-Fantasy-X/Blitzball/",
+      "https://gamefaqs.gamespot.com/pc/190170-final-fantasy-x-x-2-hd-remaster/faqs/79145/blitzball"
+    ],
+    "versionNote": "La versión Switch 2 incluye alta velocidad, ausencia de encuentros y otras opciones oficiales. Esta ruta está diseñada para jugar sin activarlas, conservando la experiencia International/HD.",
+    "semanticKey": "jecht-shot",
+    "region": "Luca",
+    "subzone": "S.S. Winno",
+    "screen": "S.S. Winno",
+    "order": 500,
+    "exitGroup": "4-S.S. Winno",
+    "exitRisk": "none",
+    "description": "Elimina correctamente los comentarios durante el minijuego. Puede repetirse después viajando de Kilika a Luca, pero conviene obtenerlo ahora.",
+    "chapterId": 4,
+    "countsForCompletion": true,
+    "missableStatus": "none",
+    "warning": "HAZLO ANTES DE AVANZAR",
+    "dependencies": [],
+    "tags": [
+      "Blitzball",
+      "Luca",
+      "S.S. Winno",
+      "HAZLO ANTES DE AVANZAR"
+    ],
+    "defaultState": "pending"
+  },
+  {
+    "id": "overdrive-wakka-element",
+    "phase": "Progresión",
+    "zone": "Spira",
+    "category": "Blitzball",
+    "title": "Wakka · Element Reels",
+    "detail": "Disponible al unirse.",
+    "chapter": 4,
+    "level": 0,
+    "counts": true,
+    "museum": "required",
+    "availabilityChapter": 4,
+    "recommendedChapter": 4,
+    "whyNow": "Coincide con la ruta óptima y permite combinarlo con los objetivos de esta zona.",
+    "advanceWhen": "Puedes posponerla si queda marcada y no bloquea una dependencia inmediata.",
+    "sources": [
+      "https://jegged.com/Games/Final-Fantasy-X/Blitzball/",
+      "https://gamefaqs.gamespot.com/pc/190170-final-fantasy-x-x-2-hd-remaster/faqs/79145/blitzball"
+    ],
+    "versionNote": "La versión Switch 2 incluye alta velocidad, ausencia de encuentros y otras opciones oficiales. Esta ruta está diseñada para jugar sin activarlas, conservando la experiencia International/HD.",
+    "semanticKey": "overdrive-wakka-element",
+    "region": "Progresión",
+    "subzone": "Spira",
+    "screen": "Spira",
+    "order": 500,
+    "exitGroup": "4-Spira",
+    "exitRisk": "none",
+    "description": "Disponible al unirse.",
+    "chapterId": 4,
+    "countsForCompletion": true,
+    "missableStatus": "none",
+    "dependencies": [],
+    "tags": [
+      "Blitzball",
+      "Progresión",
+      "Spira"
+    ],
+    "defaultState": "pending"
+  },
+  {
+    "id": "overdrive-wakka-attack",
+    "phase": "Progresión",
+    "zone": "Spira",
+    "category": "Blitzball",
+    "title": "Wakka · Attack Reels",
+    "detail": "Premio de Copa tras habilitar Blitzball.",
+    "chapter": 4,
+    "level": 0,
+    "counts": true,
+    "museum": "required",
+    "availabilityChapter": 4,
+    "recommendedChapter": 4,
+    "whyNow": "Coincide con la ruta óptima y permite combinarlo con los objetivos de esta zona.",
+    "advanceWhen": "Puedes posponerla si queda marcada y no bloquea una dependencia inmediata.",
+    "sources": [
+      "https://jegged.com/Games/Final-Fantasy-X/Blitzball/",
+      "https://gamefaqs.gamespot.com/pc/190170-final-fantasy-x-x-2-hd-remaster/faqs/79145/blitzball"
+    ],
+    "versionNote": "La versión Switch 2 incluye alta velocidad, ausencia de encuentros y otras opciones oficiales. Esta ruta está diseñada para jugar sin activarlas, conservando la experiencia International/HD.",
+    "semanticKey": "overdrive-wakka-attack",
+    "region": "Progresión",
+    "subzone": "Spira",
+    "screen": "Spira",
+    "order": 500,
+    "exitGroup": "4-Spira",
+    "exitRisk": "none",
+    "description": "Premio de Copa tras habilitar Blitzball.",
+    "chapterId": 4,
+    "countsForCompletion": true,
+    "missableStatus": "none",
+    "dependencies": [],
+    "tags": [
+      "Blitzball",
+      "Progresión",
+      "Spira"
+    ],
+    "defaultState": "pending"
+  },
+  {
+    "id": "overdrive-wakka-status",
+    "phase": "Progresión",
+    "zone": "Spira",
+    "category": "Blitzball",
+    "title": "Wakka · Status Reels",
+    "detail": "Premio de Liga tras Attack Reels y 250 batallas.",
+    "chapter": 4,
+    "level": 0,
+    "counts": true,
+    "museum": "required",
+    "availabilityChapter": 4,
+    "recommendedChapter": 4,
+    "whyNow": "Coincide con la ruta óptima y permite combinarlo con los objetivos de esta zona.",
+    "advanceWhen": "Puedes posponerla si queda marcada y no bloquea una dependencia inmediata.",
+    "sources": [
+      "https://jegged.com/Games/Final-Fantasy-X/Blitzball/",
+      "https://gamefaqs.gamespot.com/pc/190170-final-fantasy-x-x-2-hd-remaster/faqs/79145/blitzball"
+    ],
+    "versionNote": "La versión Switch 2 incluye alta velocidad, ausencia de encuentros y otras opciones oficiales. Esta ruta está diseñada para jugar sin activarlas, conservando la experiencia International/HD.",
+    "semanticKey": "overdrive-wakka-status",
+    "region": "Progresión",
+    "subzone": "Spira",
+    "screen": "Spira",
+    "order": 500,
+    "exitGroup": "4-Spira",
+    "exitRisk": "none",
+    "description": "Premio de Liga tras Attack Reels y 250 batallas.",
+    "chapterId": 4,
+    "countsForCompletion": true,
+    "missableStatus": "none",
+    "dependencies": [],
+    "tags": [
+      "Blitzball",
+      "Progresión",
+      "Spira"
+    ],
+    "defaultState": "pending"
+  },
+  {
+    "id": "overdrive-wakka-aurochs",
+    "phase": "Progresión",
+    "zone": "Spira",
+    "category": "Blitzball",
+    "title": "Wakka · Aurochs Reels",
+    "detail": "Premio de Copa tras los anteriores y 450 batallas.",
+    "chapter": 4,
+    "level": 1,
+    "counts": true,
+    "museum": "required",
+    "availabilityChapter": 4,
+    "recommendedChapter": 4,
+    "whyNow": "Coincide con la ruta óptima y permite combinarlo con los objetivos de esta zona.",
+    "advanceWhen": "Puedes posponerla si queda marcada y no bloquea una dependencia inmediata.",
+    "sources": [
+      "https://jegged.com/Games/Final-Fantasy-X/Blitzball/",
+      "https://gamefaqs.gamespot.com/pc/190170-final-fantasy-x-x-2-hd-remaster/faqs/79145/blitzball"
+    ],
+    "versionNote": "La versión Switch 2 incluye alta velocidad, ausencia de encuentros y otras opciones oficiales. Esta ruta está diseñada para jugar sin activarlas, conservando la experiencia International/HD.",
+    "semanticKey": "overdrive-wakka-aurochs",
+    "region": "Progresión",
+    "subzone": "Spira",
+    "screen": "Spira",
+    "order": 500,
+    "exitGroup": "4-Spira",
+    "exitRisk": "none",
+    "description": "Premio de Copa tras los anteriores y 450 batallas.",
+    "chapterId": 4,
+    "countsForCompletion": true,
+    "missableStatus": "none",
+    "dependencies": [],
+    "tags": [
+      "Blitzball",
+      "Progresión",
+      "Spira"
+    ],
+    "defaultState": "pending"
+  },
+  {
+    "id": "durren-register",
+    "phase": "Llanura de la Calma",
+    "zone": "Desfiladero",
+    "category": "Blitzball",
+    "title": "Registrar a Durren antes de que desaparezca",
+    "detail": "Habla con Durren en el desfiladero y fíchalo o registra su ficha. Desaparece después de derrotar las aletas izquierda y derecha de Sinh; el museo no exige conservar simultáneamente a todos los jugadores.",
+    "alert": "PERDIBLE",
+    "chapter": 12,
+    "museum": "collector",
+    "earliest": "Primera visita a la Llanura",
+    "deadline": "Antes de derrotar las aletas izquierda y derecha de Sinh",
+    "locationCue": "Desfiladero de la Llanura de la Calma",
+    "missConsequence": "Ya no podrá ficharse en esta partida.",
+    "recovery": "No puede recuperarse en esa partida tras el combate de las aletas; no cuenta para el porcentaje principal porque la plantilla es limitada.",
+    "importable": false,
+    "counts": false,
+    "availabilityChapter": 12,
+    "recommendedChapter": 12,
+    "whyNow": "Este momento evita un bloqueo, una pérdida o una vuelta costosa.",
+    "advanceWhen": "Avanza solo después de marcar esta tarea o registrar expresamente que se ha perdido.",
+    "sources": [
+      "https://jegged.com/Games/Final-Fantasy-X/Blitzball/",
+      "https://gamefaqs.gamespot.com/pc/190170-final-fantasy-x-x-2-hd-remaster/faqs/79145/blitzball"
+    ],
+    "versionNote": "La versión Switch 2 incluye alta velocidad, ausencia de encuentros y otras opciones oficiales. Esta ruta está diseñada para jugar sin activarlas, conservando la experiencia International/HD.",
+    "semanticKey": "durren-register",
+    "region": "Llanura de la Calma",
+    "subzone": "Desfiladero",
+    "screen": "Desfiladero de la Llanura de la Calma",
+    "order": 500,
+    "exitGroup": "12-Desfiladero",
+    "exitRisk": "permanent",
+    "description": "Ficha o registra a Durren antes de derrotar las dos aletas de Sinh.",
+    "chapterId": 12,
+    "countsForCompletion": false,
+    "missableStatus": "permanent",
+    "warning": "PERDIBLE",
+    "dependencies": [],
+    "tags": [
+      "Blitzball",
+      "Llanura de la Calma",
+      "Desfiladero",
+      "PERDIBLE"
+    ],
+    "defaultState": "pending"
+  },
+  {
+    "id": "blitz-open-menu",
+    "phase": "Historia",
+    "zone": "Blitzball",
+    "category": "Blitzball",
+    "title": "Desbloquear el menú completo de Blitzball",
+    "detail": "Primera Esfera del viajero del Camino de Mi’ihen; revisa tutorial, reclutamiento y contratos.",
+    "chapter": 5,
+    "sources": [
+      "https://jegged.com/Games/Final-Fantasy-X/Blitzball/",
+      "https://gamefaqs.gamespot.com/pc/190170-final-fantasy-x-x-2-hd-remaster/faqs/79145/blitzball",
+      "https://steamcommunity.com/sharedfiles/filedetails/?id=686292435"
+    ],
+    "museum": "required",
+    "counts": true,
+    "availabilityChapter": 5,
+    "recommendedChapter": 5,
+    "whyNow": "Coincide con la ruta óptima y permite combinarlo con los objetivos de esta zona.",
+    "advanceWhen": "Puedes posponerla si queda marcada y no bloquea una dependencia inmediata.",
+    "versionNote": "La versión Switch 2 incluye alta velocidad, ausencia de encuentros y otras opciones oficiales. Esta ruta está diseñada para jugar sin activarlas, conservando la experiencia International/HD.",
+    "semanticKey": "blitz-open-menu",
+    "region": "Historia",
+    "subzone": "Blitzball",
+    "screen": "Blitzball",
+    "order": 500,
+    "exitGroup": "5-Blitzball",
+    "exitRisk": "none",
+    "description": "Primera Esfera del viajero del Camino de Mi’ihen; revisa tutorial, reclutamiento y contratos.",
+    "chapterId": 5,
+    "countsForCompletion": true,
+    "missableStatus": "none",
+    "dependencies": [],
+    "tags": [
+      "Blitzball",
+      "Historia"
+    ],
+    "defaultState": "pending"
+  },
+  {
+    "id": "blitz-battles-250",
+    "phase": "Historia",
+    "zone": "Blitzball",
+    "category": "Blitzball",
+    "title": "Registrar 250 batallas de Wakka",
+    "detail": "Requisito para que Status Reels pueda aparecer tras obtener Attack Reels.",
+    "chapter": 9,
+    "sources": [
+      "https://jegged.com/Games/Final-Fantasy-X/Blitzball/",
+      "https://gamefaqs.gamespot.com/pc/190170-final-fantasy-x-x-2-hd-remaster/faqs/79145/blitzball",
+      "https://steamcommunity.com/sharedfiles/filedetails/?id=686292435"
+    ],
+    "museum": "required",
+    "counts": true,
+    "availabilityChapter": 9,
+    "recommendedChapter": 9,
+    "whyNow": "Coincide con la ruta óptima y permite combinarlo con los objetivos de esta zona.",
+    "advanceWhen": "Puedes posponerla si queda marcada y no bloquea una dependencia inmediata.",
+    "versionNote": "La versión Switch 2 incluye alta velocidad, ausencia de encuentros y otras opciones oficiales. Esta ruta está diseñada para jugar sin activarlas, conservando la experiencia International/HD.",
+    "semanticKey": "blitz-battles-250",
+    "region": "Historia",
+    "subzone": "Blitzball",
+    "screen": "Blitzball",
+    "order": 500,
+    "exitGroup": "9-Blitzball",
+    "exitRisk": "none",
+    "description": "Requisito para que Status Reels pueda aparecer tras obtener Attack Reels.",
+    "chapterId": 9,
+    "countsForCompletion": true,
+    "missableStatus": "none",
+    "dependencies": [],
+    "tags": [
+      "Blitzball",
+      "Historia"
+    ],
+    "defaultState": "pending"
+  },
+  {
+    "id": "blitz-battles-450",
+    "phase": "Postgame",
+    "zone": "Blitzball",
+    "category": "Blitzball",
+    "title": "Registrar 450 batallas de Wakka",
+    "detail": "Requisito para que Aurochs Reels pueda aparecer tras los dos reels anteriores.",
+    "chapter": 17,
+    "dependsOn": [
+      "blitz-open-menu"
+    ],
+    "sources": [
+      "https://jegged.com/Games/Final-Fantasy-X/Blitzball/",
+      "https://gamefaqs.gamespot.com/pc/190170-final-fantasy-x-x-2-hd-remaster/faqs/79145/blitzball",
+      "https://steamcommunity.com/sharedfiles/filedetails/?id=686292435"
+    ],
+    "museum": "required",
+    "counts": true,
+    "availabilityChapter": 17,
+    "recommendedChapter": 17,
+    "whyNow": "Coincide con la ruta óptima y permite combinarlo con los objetivos de esta zona.",
+    "advanceWhen": "Puedes posponerla si queda marcada y no bloquea una dependencia inmediata.",
+    "versionNote": "La versión Switch 2 incluye alta velocidad, ausencia de encuentros y otras opciones oficiales. Esta ruta está diseñada para jugar sin activarlas, conservando la experiencia International/HD.",
+    "semanticKey": "blitz-battles-450",
+    "region": "Postgame",
+    "subzone": "Blitzball",
+    "screen": "Blitzball",
+    "order": 500,
+    "exitGroup": "17-Blitzball",
+    "exitRisk": "none",
+    "description": "Requisito para que Aurochs Reels pueda aparecer tras los dos reels anteriores.",
+    "chapterId": 17,
+    "countsForCompletion": true,
+    "missableStatus": "none",
+    "dependencies": [
+      "blitz-open-menu"
+    ],
+    "tags": [
+      "Blitzball",
+      "Postgame"
+    ],
+    "defaultState": "pending"
+  },
+  {
+    "id": "blitz-league-method",
+    "phase": "Postgame",
+    "zone": "Blitzball",
+    "category": "Blitzball",
+    "title": "Documentar manipulación legítima de Liga",
+    "detail": "Usa guardado/carga normal y reinicio de datos desde el menú; registra qué jugadores/técnicas se perderían al reiniciar.",
+    "chapter": 17,
+    "dependsOn": [
+      "blitz-open-menu"
+    ],
+    "sources": [
+      "https://jegged.com/Games/Final-Fantasy-X/Blitzball/",
+      "https://gamefaqs.gamespot.com/pc/190170-final-fantasy-x-x-2-hd-remaster/faqs/79145/blitzball",
+      "https://steamcommunity.com/sharedfiles/filedetails/?id=686292435"
+    ],
+    "museum": "required",
+    "counts": true,
+    "availabilityChapter": 17,
+    "recommendedChapter": 17,
+    "whyNow": "Coincide con la ruta óptima y permite combinarlo con los objetivos de esta zona.",
+    "advanceWhen": "Puedes posponerla si queda marcada y no bloquea una dependencia inmediata.",
+    "versionNote": "La versión Switch 2 incluye alta velocidad, ausencia de encuentros y otras opciones oficiales. Esta ruta está diseñada para jugar sin activarlas, conservando la experiencia International/HD.",
+    "semanticKey": "blitz-league-method",
+    "region": "Postgame",
+    "subzone": "Blitzball",
+    "screen": "Blitzball",
+    "order": 500,
+    "exitGroup": "17-Blitzball",
+    "exitRisk": "none",
+    "description": "Usa guardado/carga normal y reinicio de datos desde el menú; registra qué jugadores/técnicas se perderían al reiniciar.",
+    "chapterId": 17,
+    "countsForCompletion": true,
+    "missableStatus": "none",
+    "dependencies": [
+      "blitz-open-menu"
+    ],
+    "tags": [
+      "Blitzball",
+      "Postgame"
+    ],
+    "defaultState": "pending"
+  },
+  {
+    "id": "blitz-cup-method",
+    "phase": "Postgame",
+    "zone": "Blitzball",
+    "category": "Blitzball",
+    "title": "Documentar rotación legítima de Copa Yevon",
+    "detail": "Haz avanzar la disponibilidad jugando encuentros y saliendo al menú; no cuenta repetir premios infinitos.",
+    "chapter": 17,
+    "dependsOn": [
+      "blitz-open-menu"
+    ],
+    "sources": [
+      "https://jegged.com/Games/Final-Fantasy-X/Blitzball/",
+      "https://gamefaqs.gamespot.com/pc/190170-final-fantasy-x-x-2-hd-remaster/faqs/79145/blitzball",
+      "https://steamcommunity.com/sharedfiles/filedetails/?id=686292435"
+    ],
+    "museum": "required",
+    "counts": true,
+    "availabilityChapter": 17,
+    "recommendedChapter": 17,
+    "whyNow": "Coincide con la ruta óptima y permite combinarlo con los objetivos de esta zona.",
+    "advanceWhen": "Puedes posponerla si queda marcada y no bloquea una dependencia inmediata.",
+    "versionNote": "La versión Switch 2 incluye alta velocidad, ausencia de encuentros y otras opciones oficiales. Esta ruta está diseñada para jugar sin activarlas, conservando la experiencia International/HD.",
+    "semanticKey": "blitz-cup-method",
+    "region": "Postgame",
+    "subzone": "Blitzball",
+    "screen": "Blitzball",
+    "order": 500,
+    "exitGroup": "17-Blitzball",
+    "exitRisk": "none",
+    "description": "Haz avanzar la disponibilidad jugando encuentros y saliendo al menú; no cuenta repetir premios infinitos.",
+    "chapterId": 17,
+    "countsForCompletion": true,
+    "missableStatus": "none",
+    "dependencies": [
+      "blitz-open-menu"
+    ],
+    "tags": [
+      "Blitzball",
+      "Postgame"
+    ],
+    "defaultState": "pending"
+  },
+  {
+    "id": "blitz-contracts",
+    "phase": "Postgame",
+    "zone": "Blitzball",
+    "category": "Blitzball",
+    "title": "Registrar contratos y huecos de plantilla",
+    "detail": "Anota partidos restantes antes de renovar o liberar; las plazas limitadas hacen incompatible conservar a todos.",
+    "chapter": 17,
+    "dependsOn": [
+      "blitz-open-menu"
+    ],
+    "sources": [
+      "https://jegged.com/Games/Final-Fantasy-X/Blitzball/",
+      "https://gamefaqs.gamespot.com/pc/190170-final-fantasy-x-x-2-hd-remaster/faqs/79145/blitzball",
+      "https://steamcommunity.com/sharedfiles/filedetails/?id=686292435"
+    ],
+    "museum": "required",
+    "counts": true,
+    "availabilityChapter": 17,
+    "recommendedChapter": 17,
+    "whyNow": "Coincide con la ruta óptima y permite combinarlo con los objetivos de esta zona.",
+    "advanceWhen": "Puedes posponerla si queda marcada y no bloquea una dependencia inmediata.",
+    "versionNote": "La versión Switch 2 incluye alta velocidad, ausencia de encuentros y otras opciones oficiales. Esta ruta está diseñada para jugar sin activarlas, conservando la experiencia International/HD.",
+    "semanticKey": "blitz-contracts",
+    "region": "Postgame",
+    "subzone": "Blitzball",
+    "screen": "Blitzball",
+    "order": 500,
+    "exitGroup": "17-Blitzball",
+    "exitRisk": "none",
+    "description": "Anota partidos restantes antes de renovar o liberar; las plazas limitadas hacen incompatible conservar a todos.",
+    "chapterId": 17,
+    "countsForCompletion": true,
+    "missableStatus": "none",
+    "dependencies": [
+      "blitz-open-menu"
+    ],
+    "tags": [
+      "Blitzball",
+      "Postgame"
+    ],
+    "defaultState": "pending"
+  },
+  {
+    "id": "blitz-recruit-wedge",
+    "phase": "Postgame",
+    "zone": "Blitzball",
+    "category": "Blitzball",
+    "title": "Registrar a Wedge",
+    "detail": "Luca, guardia de la puerta principal del estadio; delantero temprano de alto AT.",
+    "chapter": 17,
+    "dependsOn": [
+      "blitz-open-menu"
+    ],
+    "sources": [
+      "https://jegged.com/Games/Final-Fantasy-X/Blitzball/",
+      "https://gamefaqs.gamespot.com/pc/190170-final-fantasy-x-x-2-hd-remaster/faqs/79145/blitzball",
+      "https://steamcommunity.com/sharedfiles/filedetails/?id=686292435"
+    ],
+    "museum": "required",
+    "counts": true,
+    "availabilityChapter": 17,
+    "recommendedChapter": 17,
+    "whyNow": "Coincide con la ruta óptima y permite combinarlo con los objetivos de esta zona.",
+    "advanceWhen": "Puedes posponerla si queda marcada y no bloquea una dependencia inmediata.",
+    "versionNote": "La versión Switch 2 incluye alta velocidad, ausencia de encuentros y otras opciones oficiales. Esta ruta está diseñada para jugar sin activarlas, conservando la experiencia International/HD.",
+    "semanticKey": "blitz-recruit-wedge",
+    "region": "Postgame",
+    "subzone": "Blitzball",
+    "screen": "Blitzball",
+    "order": 500,
+    "exitGroup": "17-Blitzball",
+    "exitRisk": "none",
+    "description": "Luca, guardia de la puerta principal del estadio; delantero temprano de alto AT.",
+    "chapterId": 17,
+    "countsForCompletion": true,
+    "missableStatus": "none",
+    "dependencies": [
+      "blitz-open-menu"
+    ],
+    "tags": [
+      "Blitzball",
+      "Postgame"
+    ],
+    "defaultState": "pending"
+  },
+  {
+    "id": "blitz-recruit-ropp",
+    "phase": "Postgame",
+    "zone": "Blitzball",
+    "category": "Blitzball",
+    "title": "Registrar a Ropp",
+    "detail": "Agencia de Mi’ihen; defensa excelente y accesible desde temprano.",
+    "chapter": 17,
+    "dependsOn": [
+      "blitz-open-menu"
+    ],
+    "sources": [
+      "https://jegged.com/Games/Final-Fantasy-X/Blitzball/",
+      "https://gamefaqs.gamespot.com/pc/190170-final-fantasy-x-x-2-hd-remaster/faqs/79145/blitzball",
+      "https://steamcommunity.com/sharedfiles/filedetails/?id=686292435"
+    ],
+    "museum": "required",
+    "counts": true,
+    "availabilityChapter": 17,
+    "recommendedChapter": 17,
+    "whyNow": "Coincide con la ruta óptima y permite combinarlo con los objetivos de esta zona.",
+    "advanceWhen": "Puedes posponerla si queda marcada y no bloquea una dependencia inmediata.",
+    "versionNote": "La versión Switch 2 incluye alta velocidad, ausencia de encuentros y otras opciones oficiales. Esta ruta está diseñada para jugar sin activarlas, conservando la experiencia International/HD.",
+    "semanticKey": "blitz-recruit-ropp",
+    "region": "Postgame",
+    "subzone": "Blitzball",
+    "screen": "Blitzball",
+    "order": 500,
+    "exitGroup": "17-Blitzball",
+    "exitRisk": "none",
+    "description": "Agencia de Mi’ihen; defensa excelente y accesible desde temprano.",
+    "chapterId": 17,
+    "countsForCompletion": true,
+    "missableStatus": "none",
+    "dependencies": [
+      "blitz-open-menu"
+    ],
+    "tags": [
+      "Blitzball",
+      "Postgame"
+    ],
+    "defaultState": "pending"
+  },
+  {
+    "id": "blitz-recruit-wakka",
+    "phase": "Postgame",
+    "zone": "Blitzball",
+    "category": "Blitzball",
+    "title": "Registrar a Wakka en la ventana de la nave",
+    "detail": "Después de escapar de Hogar, habla con Wakka antes de Bevelle; si se pasa la ventana, podrá ficharse al recuperar el control de la nave.",
+    "chapter": 11,
+    "dependsOn": [
+      "blitz-open-menu"
+    ],
+    "sources": [
+      "https://jegged.com/Games/Final-Fantasy-X/Blitzball/",
+      "https://gamefaqs.gamespot.com/pc/190170-final-fantasy-x-x-2-hd-remaster/faqs/79145/blitzball",
+      "https://steamcommunity.com/sharedfiles/filedetails/?id=686292435"
+    ],
+    "museum": "required",
+    "counts": true,
+    "availabilityChapter": 11,
+    "recommendedChapter": 11,
+    "whyNow": "Coincide con la ruta óptima y permite combinarlo con los objetivos de esta zona.",
+    "advanceWhen": "Puedes posponerla si queda marcada y no bloquea una dependencia inmediata.",
+    "versionNote": "La versión Switch 2 incluye alta velocidad, ausencia de encuentros y otras opciones oficiales. Esta ruta está diseñada para jugar sin activarlas, conservando la experiencia International/HD.",
+    "semanticKey": "blitz-recruit-wakka",
+    "region": "Postgame",
+    "subzone": "Blitzball",
+    "screen": "Blitzball",
+    "order": 500,
+    "exitGroup": "11-Blitzball",
+    "exitRisk": "none",
+    "description": "Después de escapar de Hogar, habla con Wakka antes de Bevelle; si se pasa la ventana, podrá ficharse al recuperar el control de la nave.",
+    "chapterId": 11,
+    "countsForCompletion": true,
+    "missableStatus": "none",
+    "dependencies": [
+      "blitz-open-menu"
+    ],
+    "tags": [
+      "Blitzball",
+      "Postgame"
+    ],
+    "defaultState": "pending"
+  },
+  {
+    "id": "blitz-recruit-brother",
+    "phase": "Postgame",
+    "zone": "Blitzball",
+    "category": "Blitzball",
+    "title": "Registrar a Brother",
+    "detail": "Puente de la nave; centro muy rápido para la plantilla de postgame.",
+    "chapter": 11,
+    "dependsOn": [
+      "blitz-open-menu"
+    ],
+    "sources": [
+      "https://jegged.com/Games/Final-Fantasy-X/Blitzball/",
+      "https://gamefaqs.gamespot.com/pc/190170-final-fantasy-x-x-2-hd-remaster/faqs/79145/blitzball",
+      "https://steamcommunity.com/sharedfiles/filedetails/?id=686292435"
+    ],
+    "museum": "required",
+    "counts": true,
+    "availabilityChapter": 11,
+    "recommendedChapter": 11,
+    "whyNow": "Coincide con la ruta óptima y permite combinarlo con los objetivos de esta zona.",
+    "advanceWhen": "Puedes posponerla si queda marcada y no bloquea una dependencia inmediata.",
+    "versionNote": "La versión Switch 2 incluye alta velocidad, ausencia de encuentros y otras opciones oficiales. Esta ruta está diseñada para jugar sin activarlas, conservando la experiencia International/HD.",
+    "semanticKey": "blitz-recruit-brother",
+    "region": "Postgame",
+    "subzone": "Blitzball",
+    "screen": "Blitzball",
+    "order": 500,
+    "exitGroup": "11-Blitzball",
+    "exitRisk": "none",
+    "description": "Puente de la nave; centro muy rápido para la plantilla de postgame.",
+    "chapterId": 11,
+    "countsForCompletion": true,
+    "missableStatus": "none",
+    "dependencies": [
+      "blitz-open-menu"
+    ],
+    "tags": [
+      "Blitzball",
+      "Postgame"
+    ],
+    "defaultState": "pending"
+  },
+  {
+    "id": "blitz-recruit-kyou",
+    "phase": "Postgame",
+    "zone": "Blitzball",
+    "category": "Blitzball",
+    "title": "Registrar a Kyou o Naida",
+    "detail": "Kyou en Djose o Naida en la Llanura; defensa alternativa según contratos.",
+    "chapter": 17,
+    "dependsOn": [
+      "blitz-open-menu"
+    ],
+    "sources": [
+      "https://jegged.com/Games/Final-Fantasy-X/Blitzball/",
+      "https://gamefaqs.gamespot.com/pc/190170-final-fantasy-x-x-2-hd-remaster/faqs/79145/blitzball",
+      "https://steamcommunity.com/sharedfiles/filedetails/?id=686292435"
+    ],
+    "museum": "required",
+    "counts": true,
+    "availabilityChapter": 17,
+    "recommendedChapter": 17,
+    "whyNow": "Coincide con la ruta óptima y permite combinarlo con los objetivos de esta zona.",
+    "advanceWhen": "Puedes posponerla si queda marcada y no bloquea una dependencia inmediata.",
+    "versionNote": "La versión Switch 2 incluye alta velocidad, ausencia de encuentros y otras opciones oficiales. Esta ruta está diseñada para jugar sin activarlas, conservando la experiencia International/HD.",
+    "semanticKey": "blitz-recruit-kyou",
+    "region": "Postgame",
+    "subzone": "Blitzball",
+    "screen": "Blitzball",
+    "order": 500,
+    "exitGroup": "17-Blitzball",
+    "exitRisk": "none",
+    "description": "Kyou en Djose o Naida en la Llanura; defensa alternativa según contratos.",
+    "chapterId": 17,
+    "countsForCompletion": true,
+    "missableStatus": "none",
+    "dependencies": [
+      "blitz-open-menu"
+    ],
+    "tags": [
+      "Blitzball",
+      "Postgame"
+    ],
+    "defaultState": "pending"
+  },
+  {
+    "id": "blitz-recruit-nimrook",
+    "phase": "Postgame",
+    "zone": "Blitzball",
+    "category": "Blitzball",
+    "title": "Registrar a Nimrook",
+    "detail": "Nave de los Al Bhed; espera a que termine su contrato y fíchalo como portero final.",
+    "chapter": 17,
+    "dependsOn": [
+      "blitz-open-menu"
+    ],
+    "sources": [
+      "https://jegged.com/Games/Final-Fantasy-X/Blitzball/",
+      "https://gamefaqs.gamespot.com/pc/190170-final-fantasy-x-x-2-hd-remaster/faqs/79145/blitzball",
+      "https://steamcommunity.com/sharedfiles/filedetails/?id=686292435"
+    ],
+    "museum": "required",
+    "counts": true,
+    "availabilityChapter": 17,
+    "recommendedChapter": 17,
+    "whyNow": "Coincide con la ruta óptima y permite combinarlo con los objetivos de esta zona.",
+    "advanceWhen": "Puedes posponerla si queda marcada y no bloquea una dependencia inmediata.",
+    "versionNote": "La versión Switch 2 incluye alta velocidad, ausencia de encuentros y otras opciones oficiales. Esta ruta está diseñada para jugar sin activarlas, conservando la experiencia International/HD.",
+    "semanticKey": "blitz-recruit-nimrook",
+    "region": "Postgame",
+    "subzone": "Blitzball",
+    "screen": "Blitzball",
+    "order": 500,
+    "exitGroup": "17-Blitzball",
+    "exitRisk": "none",
+    "description": "Nave de los Al Bhed; espera a que termine su contrato y fíchalo como portero final.",
+    "chapterId": 17,
+    "countsForCompletion": true,
+    "missableStatus": "none",
+    "dependencies": [
+      "blitz-open-menu"
+    ],
+    "tags": [
+      "Blitzball",
+      "Postgame"
+    ],
+    "defaultState": "pending"
+  },
+  {
+    "id": "blitz-tech-sphere-shot",
+    "phase": "Postgame",
+    "zone": "Blitzball",
+    "category": "Blitzball",
+    "title": "Aprender Sphere Shot",
+    "detail": "Técnica de disparo fiable para el segundo delantero.",
+    "chapter": 17,
+    "dependsOn": [
+      "blitz-open-menu"
+    ],
+    "sources": [
+      "https://jegged.com/Games/Final-Fantasy-X/Blitzball/",
+      "https://gamefaqs.gamespot.com/pc/190170-final-fantasy-x-x-2-hd-remaster/faqs/79145/blitzball",
+      "https://steamcommunity.com/sharedfiles/filedetails/?id=686292435"
+    ],
+    "museum": "required",
+    "counts": true,
+    "availabilityChapter": 17,
+    "recommendedChapter": 17,
+    "whyNow": "Coincide con la ruta óptima y permite combinarlo con los objetivos de esta zona.",
+    "advanceWhen": "Puedes posponerla si queda marcada y no bloquea una dependencia inmediata.",
+    "versionNote": "La versión Switch 2 incluye alta velocidad, ausencia de encuentros y otras opciones oficiales. Esta ruta está diseñada para jugar sin activarlas, conservando la experiencia International/HD.",
+    "semanticKey": "blitz-tech-sphere-shot",
+    "region": "Postgame",
+    "subzone": "Blitzball",
+    "screen": "Blitzball",
+    "order": 500,
+    "exitGroup": "17-Blitzball",
+    "exitRisk": "none",
+    "description": "Técnica de disparo fiable para el segundo delantero.",
+    "chapterId": 17,
+    "countsForCompletion": true,
+    "missableStatus": "none",
+    "dependencies": [
+      "blitz-open-menu"
+    ],
+    "tags": [
+      "Blitzball",
+      "Postgame"
+    ],
+    "defaultState": "pending"
+  },
+  {
+    "id": "blitz-tech-nap-shot",
+    "phase": "Postgame",
+    "zone": "Blitzball",
+    "category": "Blitzball",
+    "title": "Aprender Nap Shot 3",
+    "detail": "Controla al portero o defensas; registra quién la equipa.",
+    "chapter": 17,
+    "dependsOn": [
+      "blitz-open-menu"
+    ],
+    "sources": [
+      "https://jegged.com/Games/Final-Fantasy-X/Blitzball/",
+      "https://gamefaqs.gamespot.com/pc/190170-final-fantasy-x-x-2-hd-remaster/faqs/79145/blitzball",
+      "https://steamcommunity.com/sharedfiles/filedetails/?id=686292435"
+    ],
+    "museum": "required",
+    "counts": true,
+    "availabilityChapter": 17,
+    "recommendedChapter": 17,
+    "whyNow": "Coincide con la ruta óptima y permite combinarlo con los objetivos de esta zona.",
+    "advanceWhen": "Puedes posponerla si queda marcada y no bloquea una dependencia inmediata.",
+    "versionNote": "La versión Switch 2 incluye alta velocidad, ausencia de encuentros y otras opciones oficiales. Esta ruta está diseñada para jugar sin activarlas, conservando la experiencia International/HD.",
+    "semanticKey": "blitz-tech-nap-shot",
+    "region": "Postgame",
+    "subzone": "Blitzball",
+    "screen": "Blitzball",
+    "order": 500,
+    "exitGroup": "17-Blitzball",
+    "exitRisk": "none",
+    "description": "Controla al portero o defensas; registra quién la equipa.",
+    "chapterId": 17,
+    "countsForCompletion": true,
+    "missableStatus": "none",
+    "dependencies": [
+      "blitz-open-menu"
+    ],
+    "tags": [
+      "Blitzball",
+      "Postgame"
+    ],
+    "defaultState": "pending"
+  },
+  {
+    "id": "blitz-tech-wither-tackle",
+    "phase": "Postgame",
+    "zone": "Blitzball",
+    "category": "Blitzball",
+    "title": "Aprender Wither Tackle 3",
+    "detail": "Técnica defensiva clave para reducir estadísticas rivales.",
+    "chapter": 17,
+    "dependsOn": [
+      "blitz-open-menu"
+    ],
+    "sources": [
+      "https://jegged.com/Games/Final-Fantasy-X/Blitzball/",
+      "https://gamefaqs.gamespot.com/pc/190170-final-fantasy-x-x-2-hd-remaster/faqs/79145/blitzball",
+      "https://steamcommunity.com/sharedfiles/filedetails/?id=686292435"
+    ],
+    "museum": "required",
+    "counts": true,
+    "availabilityChapter": 17,
+    "recommendedChapter": 17,
+    "whyNow": "Coincide con la ruta óptima y permite combinarlo con los objetivos de esta zona.",
+    "advanceWhen": "Puedes posponerla si queda marcada y no bloquea una dependencia inmediata.",
+    "versionNote": "La versión Switch 2 incluye alta velocidad, ausencia de encuentros y otras opciones oficiales. Esta ruta está diseñada para jugar sin activarlas, conservando la experiencia International/HD.",
+    "semanticKey": "blitz-tech-wither-tackle",
+    "region": "Postgame",
+    "subzone": "Blitzball",
+    "screen": "Blitzball",
+    "order": 500,
+    "exitGroup": "17-Blitzball",
+    "exitRisk": "none",
+    "description": "Técnica defensiva clave para reducir estadísticas rivales.",
+    "chapterId": 17,
+    "countsForCompletion": true,
+    "missableStatus": "none",
+    "dependencies": [
+      "blitz-open-menu"
+    ],
+    "tags": [
+      "Blitzball",
+      "Postgame"
+    ],
+    "defaultState": "pending"
+  },
+  {
+    "id": "blitz-tech-tackle-slip",
+    "phase": "Postgame",
+    "zone": "Blitzball",
+    "category": "Blitzball",
+    "title": "Aprender Tackle Slip 2",
+    "detail": "Reduce el riesgo de entradas durante carreras largas con el balón.",
+    "chapter": 17,
+    "dependsOn": [
+      "blitz-open-menu"
+    ],
+    "sources": [
+      "https://jegged.com/Games/Final-Fantasy-X/Blitzball/",
+      "https://gamefaqs.gamespot.com/pc/190170-final-fantasy-x-x-2-hd-remaster/faqs/79145/blitzball",
+      "https://steamcommunity.com/sharedfiles/filedetails/?id=686292435"
+    ],
+    "museum": "required",
+    "counts": true,
+    "availabilityChapter": 17,
+    "recommendedChapter": 17,
+    "whyNow": "Coincide con la ruta óptima y permite combinarlo con los objetivos de esta zona.",
+    "advanceWhen": "Puedes posponerla si queda marcada y no bloquea una dependencia inmediata.",
+    "versionNote": "La versión Switch 2 incluye alta velocidad, ausencia de encuentros y otras opciones oficiales. Esta ruta está diseñada para jugar sin activarlas, conservando la experiencia International/HD.",
+    "semanticKey": "blitz-tech-tackle-slip",
+    "region": "Postgame",
+    "subzone": "Blitzball",
+    "screen": "Blitzball",
+    "order": 500,
+    "exitGroup": "17-Blitzball",
+    "exitRisk": "none",
+    "description": "Reduce el riesgo de entradas durante carreras largas con el balón.",
+    "chapterId": 17,
+    "countsForCompletion": true,
+    "missableStatus": "none",
+    "dependencies": [
+      "blitz-open-menu"
+    ],
+    "tags": [
+      "Blitzball",
+      "Postgame"
+    ],
+    "defaultState": "pending"
+  },
+  {
+    "id": "blitz-tech-golden-arm",
+    "phase": "Postgame",
+    "zone": "Blitzball",
+    "category": "Blitzball",
+    "title": "Aprender Golden Arm",
+    "detail": "Evita pérdida de alcance en pases largos; útil para Brother y defensas.",
+    "chapter": 17,
+    "dependsOn": [
+      "blitz-open-menu"
+    ],
+    "sources": [
+      "https://jegged.com/Games/Final-Fantasy-X/Blitzball/",
+      "https://gamefaqs.gamespot.com/pc/190170-final-fantasy-x-x-2-hd-remaster/faqs/79145/blitzball",
+      "https://steamcommunity.com/sharedfiles/filedetails/?id=686292435"
+    ],
+    "museum": "required",
+    "counts": true,
+    "availabilityChapter": 17,
+    "recommendedChapter": 17,
+    "whyNow": "Coincide con la ruta óptima y permite combinarlo con los objetivos de esta zona.",
+    "advanceWhen": "Puedes posponerla si queda marcada y no bloquea una dependencia inmediata.",
+    "versionNote": "La versión Switch 2 incluye alta velocidad, ausencia de encuentros y otras opciones oficiales. Esta ruta está diseñada para jugar sin activarlas, conservando la experiencia International/HD.",
+    "semanticKey": "blitz-tech-golden-arm",
+    "region": "Postgame",
+    "subzone": "Blitzball",
+    "screen": "Blitzball",
+    "order": 500,
+    "exitGroup": "17-Blitzball",
+    "exitRisk": "none",
+    "description": "Evita pérdida de alcance en pases largos; útil para Brother y defensas.",
+    "chapterId": 17,
+    "countsForCompletion": true,
+    "missableStatus": "none",
+    "dependencies": [
+      "blitz-open-menu"
+    ],
+    "tags": [
+      "Blitzball",
+      "Postgame"
+    ],
+    "defaultState": "pending"
+  },
+  {
+    "id": "blitz-final-squad",
+    "phase": "Postgame",
+    "zone": "Blitzball",
+    "category": "Blitzball",
+    "title": "Cerrar plantilla final recomendada",
+    "detail": "Registra seis titulares, suplentes, nivel, contrato y técnicas sin exigir conservar a todos los candidatos.",
+    "chapter": 17,
+    "dependsOn": [
+      "blitz-open-menu"
+    ],
+    "sources": [
+      "https://jegged.com/Games/Final-Fantasy-X/Blitzball/",
+      "https://gamefaqs.gamespot.com/pc/190170-final-fantasy-x-x-2-hd-remaster/faqs/79145/blitzball",
+      "https://steamcommunity.com/sharedfiles/filedetails/?id=686292435"
+    ],
+    "museum": "required",
+    "counts": true,
+    "availabilityChapter": 17,
+    "recommendedChapter": 17,
+    "whyNow": "Coincide con la ruta óptima y permite combinarlo con los objetivos de esta zona.",
+    "advanceWhen": "Puedes posponerla si queda marcada y no bloquea una dependencia inmediata.",
+    "versionNote": "La versión Switch 2 incluye alta velocidad, ausencia de encuentros y otras opciones oficiales. Esta ruta está diseñada para jugar sin activarlas, conservando la experiencia International/HD.",
+    "semanticKey": "blitz-final-squad",
+    "region": "Postgame",
+    "subzone": "Blitzball",
+    "screen": "Blitzball",
+    "order": 500,
+    "exitGroup": "17-Blitzball",
+    "exitRisk": "none",
+    "description": "Registra seis titulares, suplentes, nivel, contrato y técnicas sin exigir conservar a todos los candidatos.",
+    "chapterId": 17,
+    "countsForCompletion": true,
+    "missableStatus": "none",
+    "dependencies": [
+      "blitz-open-menu"
+    ],
+    "tags": [
+      "Blitzball",
+      "Postgame"
+    ],
+    "defaultState": "pending"
+  },
+  {
+    "id": "blitz-unique-rewards-audit",
+    "phase": "Postgame",
+    "zone": "Blitzball",
+    "category": "Blitzball",
+    "title": "Auditar todas las recompensas únicas",
+    "detail": "Comprueba Attack/Status/Aurochs Reels, Mercury Sigil, World Champion y victoria inicial sin contarlas de nuevo.",
+    "chapter": 17,
+    "dependsOn": [
+      "blitz-open-menu"
+    ],
+    "sources": [
+      "https://jegged.com/Games/Final-Fantasy-X/Blitzball/",
+      "https://gamefaqs.gamespot.com/pc/190170-final-fantasy-x-x-2-hd-remaster/faqs/79145/blitzball",
+      "https://steamcommunity.com/sharedfiles/filedetails/?id=686292435"
+    ],
+    "museum": "required",
+    "counts": true,
+    "availabilityChapter": 17,
+    "recommendedChapter": 17,
+    "whyNow": "Coincide con la ruta óptima y permite combinarlo con los objetivos de esta zona.",
+    "advanceWhen": "Puedes posponerla si queda marcada y no bloquea una dependencia inmediata.",
+    "versionNote": "La versión Switch 2 incluye alta velocidad, ausencia de encuentros y otras opciones oficiales. Esta ruta está diseñada para jugar sin activarlas, conservando la experiencia International/HD.",
+    "semanticKey": "blitz-unique-rewards-audit",
+    "region": "Postgame",
+    "subzone": "Blitzball",
+    "screen": "Blitzball",
+    "order": 500,
+    "exitGroup": "17-Blitzball",
+    "exitRisk": "none",
+    "description": "Comprueba Attack/Status/Aurochs Reels, Mercury Sigil, World Champion y victoria inicial sin contarlas de nuevo.",
+    "chapterId": 17,
+    "countsForCompletion": true,
+    "missableStatus": "none",
+    "dependencies": [
+      "blitz-open-menu"
+    ],
+    "tags": [
+      "Blitzball",
+      "Postgame"
+    ],
+    "defaultState": "pending"
+  }
+]

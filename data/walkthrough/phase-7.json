@@ -1,0 +1,160 @@
+{
+  "phase": 7,
+  "title": "Río de la Luna y Guadosalam",
+  "lead": "Cruzas el Río de la Luna en shoopuf (con el jefe Extractor bajo el agua) y llegas a Guadosalam, la ciudad de los Guado, donde visitas el Etéreo y la mansión de Seymour. Mucho cofre de una sola vez, un segundo duelo de Belgemine y un par de decisiones. Prepárate para la Llanura de los Rayos al salir.",
+  "estimatedTime": "40–55 min",
+  "newMechanics": [
+    "Travesía en shoopuf (combate submarino con Extractor)",
+    "Segundo duelo de Belgemine",
+    "El Etéreo (Farplane) y decisiones de afinidad"
+  ],
+  "gridNote": "En estándar, Ixion (rayo) es ideal contra Extractor. Si Lulu tiene Thundara, mejor todavía: el jefe de esta fase es débil al rayo.",
+  "sections": [
+    {
+      "id": "moonflow-sur",
+      "area": "Río de la Luna · Camino sur",
+      "map": "moonflow-route",
+      "body": ["Recorre el camino sur recogiendo Esferas llave (muy útiles para el tablero) y afronta el segundo duelo de Belgemine."],
+      "objectives": [
+        {
+          "title": "Esferas llave del camino sur",
+          "kind": "get",
+          "reward": "Esfera llave nv.1 + dos cofres de 3 Esferas llave nv.1 + Poción X",
+          "linkTask": "route-moonflow-key-spheres-1",
+          "steps": [
+            "En el primer desvío, abre el cofre con la Esfera llave nv. 1.",
+            "Junto a Shelinda, abre el primer cofre de 3 Esferas llave nv. 1.",
+            "Tras los Ronso, abre el cofre de Poción X.",
+            "En el segundo desvío derecho, abre el segundo cofre de 3 Esferas llave nv. 1."
+          ],
+          "note": "Las Esferas llave abren nodos bloqueados del tablero: guárdalas para cruzar a ramas de otros personajes cuando toque."
+        },
+        {
+          "title": "Segundo duelo de Belgemine",
+          "kind": "boss",
+          "reward": "Alma de invocador + 2 Escamas de dragón o 6 Bombas de humo",
+          "linkTask": "route-moonflow-summoners-soul",
+          "steps": [
+            "Acepta el duelo de eón contra Belgemine.",
+            "Usa tus eones y sus turbos aprovechando debilidades.",
+            "Registra la recompensa del resultado (Escamas de dragón o Bombas de humo)."
+          ]
+        },
+        {
+          "title": "Cofre de defensa mágica",
+          "kind": "get",
+          "reward": "Esfera de defensa mágica",
+          "linkTask": "route-moonflow-magic-defense",
+          "steps": ["En el desvío tras Belgemine, abre el cofre con la Esfera de defensa mágica."]
+        }
+      ]
+    },
+    {
+      "id": "moonflow-shoopuf-extractor",
+      "area": "Muelle y travesía · Extractor",
+      "body": ["En el muelle sur recoge los cofres antes de embarcar. Durante la travesía en shoopuf, una máquina Al Bhed rapta a Yuna: es el Extractor."],
+      "objectives": [
+        {
+          "title": "Cofres del muelle sur",
+          "kind": "get",
+          "reward": "2 Colas de fénix · 5.000 guiles",
+          "linkTask": "route-moonflow-5000-gil",
+          "steps": [
+            "En la entrada del muelle, abre el cofre de 2 Colas de fénix.",
+            "Detrás de Lulu, abre el cofre de 5.000 guiles.",
+            "Coge el Diccionario Al Bhed 12 de la zona del río."
+          ]
+        },
+        {
+          "title": "Extractor",
+          "kind": "boss",
+          "stat": "4.000 HP · débil a RAYO · roba: —",
+          "linkTask": "boss-extractor",
+          "intro": "Combate submarino: si lo ralentizas o pegas rápido, tendrás varios turnos por cada uno suyo.",
+          "steps": [
+            "Ataca con rayo: Ixion, Thundara de Lulu y Wakka con balón de rayo hacen mucho daño.",
+            "Ponle Lentitud si puedes para encadenar más turnos.",
+            "Carga una gran descarga eléctrica: cura ANTES de que la suelte (deja el grupo con vida alta).",
+            "Remátalo antes de su segundo cargado."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "moonflow-norte",
+      "area": "Muelle norte y camino norte",
+      "body": ["Ya a salvo, recoge los cofres del lado norte antes de subir a Guadosalam."],
+      "objectives": [
+        {
+          "title": "Cofres del norte",
+          "kind": "get",
+          "reward": "Éter · 4 Antídotos · Megapoción",
+          "linkTask": "route-moonflow-mega-potion",
+          "steps": [
+            "En el sendero occidental del muelle norte, abre el cofre de Éter.",
+            "En el primer recodo del camino norte, abre el cofre de 4 Antídotos.",
+            "Al final del sendero, abre el cofre de Megapoción."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "guadosalam",
+      "area": "Guadosalam · Ciudad, mansión y Etéreo",
+      "body": ["Explora Guadosalam a fondo: casas con cofres, la mansión de Seymour y el Etéreo. Al salir empieza la Llanura de los Rayos."],
+      "objectives": [
+        {
+          "title": "Cofres de la ciudad",
+          "kind": "get",
+          "reward": "Megapoción · 3.000 guiles · Elixir · 8 Bolas fulminantes · 2 Ultrapociones",
+          "linkTask": "route-guadosalam-elixir",
+          "steps": [
+            "En las casas lateral y occidental, abre los cofres de Megapoción, 3.000 guiles y Elixir.",
+            "En la planta superior de la mansión de Seymour, abre el cofre de 2 Ultrapociones.",
+            "En el desvío izquierdo camino del Etéreo, abre el cofre de 8 Bolas fulminantes.",
+            "Coge el Diccionario Al Bhed 13 de Guadosalam."
+          ],
+          "note": "Las Bolas fulminantes son munición de rayo útil: guárdalas."
+        },
+        {
+          "title": "Decisión de afinidad (Lulu)",
+          "kind": "story",
+          "linkTask": "route-guadosalam-affection-choice",
+          "steps": ["En el exterior de la mansión, registra tu respuesta de afinidad a Lulu (afecta a escenas y a Contraataque afín; no bloquea el 100 %)."]
+        },
+        {
+          "title": "Guarda antes de la Llanura de los Rayos",
+          "kind": "save",
+          "linkTask": "route-save-before-thunder-plains",
+          "steps": ["En la salida norte, guarda antes de abandonar Guadosalam: la Llanura de los Rayos es larga y con emboscada al final."]
+        }
+      ]
+    }
+  ],
+  "checklistTitle": "CHECKLIST ANTES DE LA LLANURA DE LOS RAYOS",
+  "checklist": [
+    "Esferas llave del camino sur (varias nv. 1)",
+    "Segundo duelo de Belgemine + Alma de invocador",
+    "Esfera de defensa mágica",
+    "Cofres del muelle sur (2 Colas de fénix, 5.000 guiles)",
+    "Extractor derrotado",
+    "Cofres del norte (Éter, 4 Antídotos, Megapoción)",
+    "Cofres de Guadosalam (Megapoción, 3.000 guiles, Elixir, 8 Bolas fulminantes, 2 Ultrapociones)",
+    "Diccionarios Al Bhed 12 y 13",
+    "Decisión de afinidad registrada",
+    "Guardado antes de salir"
+  ],
+  "bosses": [],
+  "farming": [
+    "El Río de la Luna tiene especies capturables para la Arena: vuelve con armas de Captura.",
+    "Guarda Bolas fulminantes y balones de rayo: la Llanura de los Rayos y varios jefes próximos son débiles al rayo."
+  ],
+  "versionNotes": [
+    "Contenido International/HD idéntico en Switch 2.",
+    "Extractor y Belgemine sin cambios de datos entre versiones."
+  ],
+  "community": [
+    "Contra Extractor, la comunidad recomienda Lentitud + rayo para no comerte su gran descarga a plena carga.",
+    "En Guadosalam es fácil dejarse el cofre de las 8 Bolas fulminantes del camino al Etéreo: no lo pases por alto."
+  ]
+}

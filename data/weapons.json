@@ -1,0 +1,65 @@
+[
+  {
+    "id": "tidus",
+    "owner": "Tidus",
+    "name": "Caladbolg",
+    "crest": "Sun Crest",
+    "sigil": "Sun Sigil",
+    "get": "Llanura de la Calma: gana las cuatro pruebas y accede al sendero sellado.",
+    "relics": "Crest: arena de Yunalesca. Sigil: Chocobo Catcher con tiempo 0:0:0."
+  },
+  {
+    "id": "yuna",
+    "owner": "Yuna",
+    "name": "Nirvana",
+    "crest": "Moon Crest",
+    "sigil": "Moon Sigil",
+    "get": "Arena: captura uno de cada monstruo de la Llanura y abre el cofre.",
+    "relics": "Crest: playa de Besaid. Sigil: derrota todos los eones de Belgemine en Remiem."
+  },
+  {
+    "id": "auron",
+    "owner": "Auron",
+    "name": "Masamune",
+    "crest": "Saturn Crest",
+    "sigil": "Saturn Sigil",
+    "get": "Lleva Rusty Sword desde la caverna hasta la estatua de Lord Mi’ihen.",
+    "relics": "Crest: Mi’ihen Oldroad Sur. Sigil: desbloquea 10 creaciones de zona/especie."
+  },
+  {
+    "id": "wakka",
+    "owner": "Wakka",
+    "name": "World Champion",
+    "crest": "Mercury Crest",
+    "sigil": "Mercury Sigil",
+    "get": "Habla con la camarera del café de Luca después de quedar tercero o mejor en Blitzball.",
+    "relics": "Crest: vestuario de los Aurochs. Sigil: premio de liga tras obtener los tres reels."
+  },
+  {
+    "id": "lulu",
+    "owner": "Lulu",
+    "name": "Onion Knight",
+    "crest": "Mars Crest",
+    "sigil": "Mars Sigil",
+    "get": "Cofre submarino en Baaj tras derrotar a Geosgaeno.",
+    "relics": "Crest: Farplane tras los eventos de Guadosalam. Sigil: esquiva 200 rayos seguidos."
+  },
+  {
+    "id": "kimahri",
+    "owner": "Kimahri",
+    "name": "Spirit Lance",
+    "crest": "Jupiter Crest",
+    "sigil": "Jupiter Sigil",
+    "get": "Sigue al fantasma Qactuar tras activar tres piedras en Llanuras del Rayo.",
+    "relics": "Crest: Gagazet tras las columnas. Sigil: completa ambas cacerías de mariposas post-nave."
+  },
+  {
+    "id": "rikku",
+    "owner": "Rikku",
+    "name": "Godhand",
+    "crest": "Venus Crest",
+    "sigil": "Venus Sigil",
+    "get": "Introduce GODHAND en la nave y abre el cofre del destino.",
+    "relics": "Crest: remolino de Bikanel. Sigil: completa la Aldea de Cactilios."
+  }
+]

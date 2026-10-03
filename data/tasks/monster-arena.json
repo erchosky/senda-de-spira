@@ -1,0 +1,1580 @@
+[
+  {
+    "id": "arena-open",
+    "phase": "Llanura de la Calma",
+    "zone": "Monster Arena",
+    "category": "Arena",
+    "title": "Abrir la Monster Arena",
+    "detail": "Compra armas Captura y derrota con ellas a uno de cada monstruo de la Llanura de la Calma. Al abrir la Arena, registra también Nirvana y 60 Vientos del Etéreo.",
+    "chapter": 12,
+    "counts": true,
+    "museum": "required",
+    "availabilityChapter": 12,
+    "recommendedChapter": 12,
+    "whyNow": "Coincide con la ruta óptima y permite combinarlo con los objetivos de esta zona.",
+    "advanceWhen": "Puedes posponerla si queda marcada y no bloquea una dependencia inmediata.",
+    "sources": [
+      "https://jegged.com/Games/Final-Fantasy-X/Walkthrough/25-The-Calm-Lands.html",
+      "https://www.eliteguias.com/guias/f/ff10/final-fantasy-x-p28.php"
+    ],
+    "versionNote": "La versión Switch 2 incluye alta velocidad, ausencia de encuentros y otras opciones oficiales. Esta ruta está diseñada para jugar sin activarlas, conservando la experiencia International/HD.",
+    "semanticKey": "arena-open",
+    "region": "Llanura de la Calma",
+    "subzone": "Monster Arena",
+    "screen": "Monster Arena",
+    "order": 500,
+    "exitGroup": "12-Monster Arena",
+    "exitRisk": "none",
+    "description": "Abre la Arena y registra Nirvana y 60 Vientos del Etéreo.",
+    "chapterId": 12,
+    "countsForCompletion": true,
+    "missableStatus": "none",
+    "dependencies": [],
+    "tags": [
+      "Arena",
+      "Llanura de la Calma",
+      "Monster Arena"
+    ],
+    "defaultState": "pending"
+  },
+  {
+    "id": "arena-stratoavis",
+    "phase": "Postgame",
+    "zone": "Monster Arena",
+    "category": "Creaciones de zona",
+    "title": "Derrotar a Stratoavis",
+    "detail": "Desbloqueo: Captura 1 de cada especie de Besaid. Recompensa inicial: Stamina Tonic ×99. Estrategia: Ciega sus ataques físicos; sirve como primera creación.",
+    "dependsOn": [
+      "arena-open"
+    ],
+    "chapter": 17,
+    "level": 2,
+    "counts": true,
+    "museum": "required",
+    "availabilityChapter": 17,
+    "recommendedChapter": 17,
+    "whyNow": "Coincide con la ruta óptima y permite combinarlo con los objetivos de esta zona.",
+    "advanceWhen": "Puedes posponerla si queda marcada y no bloquea una dependencia inmediata.",
+    "sources": [
+      "https://jegged.com/Games/Final-Fantasy-X/Monster-Arena/",
+      "https://www.eliteguias.com/guias/f/ff10/final-fantasy-x_entrenamiento.php"
+    ],
+    "versionNote": "La versión Switch 2 incluye alta velocidad, ausencia de encuentros y otras opciones oficiales. Esta ruta está diseñada para jugar sin activarlas, conservando la experiencia International/HD.",
+    "semanticKey": "arena-stratoavis",
+    "region": "Postgame",
+    "subzone": "Monster Arena",
+    "screen": "Monster Arena",
+    "order": 500,
+    "exitGroup": "17-Monster Arena",
+    "exitRisk": "none",
+    "description": "Desbloqueo: Captura 1 de cada especie de Besaid. Recompensa inicial: Stamina Tonic ×99. Estrategia: Ciega sus ataques físicos; sirve como primera creación.",
+    "chapterId": 17,
+    "countsForCompletion": true,
+    "missableStatus": "none",
+    "dependencies": [
+      "arena-open"
+    ],
+    "tags": [
+      "Creaciones de zona",
+      "Postgame",
+      "Monster Arena"
+    ],
+    "defaultState": "pending"
+  },
+  {
+    "id": "arena-malboro-menace",
+    "phase": "Postgame",
+    "zone": "Monster Arena",
+    "category": "Creaciones de zona",
+    "title": "Derrotar a Malboro Menace",
+    "detail": "Desbloqueo: Captura 1 de cada especie de Kilika. Recompensa inicial: Poison Fang ×99. Estrategia: Abre con protección contra estados y elimina rápido sus tentáculos de estado.",
+    "dependsOn": [
+      "arena-open"
+    ],
+    "chapter": 17,
+    "level": 2,
+    "counts": true,
+    "museum": "required",
+    "availabilityChapter": 17,
+    "recommendedChapter": 17,
+    "whyNow": "Coincide con la ruta óptima y permite combinarlo con los objetivos de esta zona.",
+    "advanceWhen": "Puedes posponerla si queda marcada y no bloquea una dependencia inmediata.",
+    "sources": [
+      "https://jegged.com/Games/Final-Fantasy-X/Monster-Arena/",
+      "https://www.eliteguias.com/guias/f/ff10/final-fantasy-x_entrenamiento.php"
+    ],
+    "versionNote": "La versión Switch 2 incluye alta velocidad, ausencia de encuentros y otras opciones oficiales. Esta ruta está diseñada para jugar sin activarlas, conservando la experiencia International/HD.",
+    "semanticKey": "arena-malboro-menace",
+    "region": "Postgame",
+    "subzone": "Monster Arena",
+    "screen": "Monster Arena",
+    "order": 500,
+    "exitGroup": "17-Monster Arena",
+    "exitRisk": "none",
+    "description": "Desbloqueo: Captura 1 de cada especie de Kilika. Recompensa inicial: Poison Fang ×99. Estrategia: Abre con protección contra estados y elimina rápido sus tentáculos de estado.",
+    "chapterId": 17,
+    "countsForCompletion": true,
+    "missableStatus": "none",
+    "dependencies": [
+      "arena-open"
+    ],
+    "tags": [
+      "Creaciones de zona",
+      "Postgame",
+      "Monster Arena"
+    ],
+    "defaultState": "pending"
+  },
+  {
+    "id": "arena-kottos",
+    "phase": "Postgame",
+    "zone": "Monster Arena",
+    "category": "Creaciones de zona",
+    "title": "Derrotar a Kottos",
+    "detail": "Desbloqueo: Captura 1 de cada especie de Mi’ihen. Recompensa inicial: Soul Spring ×99. Estrategia: Counterattack castiga cada golpe; usa Protect y daño alto. Suelta Healing Spring para esferas.",
+    "dependsOn": [
+      "arena-open"
+    ],
+    "chapter": 17,
+    "level": 2,
+    "counts": true,
+    "museum": "required",
+    "availabilityChapter": 17,
+    "recommendedChapter": 17,
+    "whyNow": "Coincide con la ruta óptima y permite combinarlo con los objetivos de esta zona.",
+    "advanceWhen": "Puedes posponerla si queda marcada y no bloquea una dependencia inmediata.",
+    "sources": [
+      "https://jegged.com/Games/Final-Fantasy-X/Monster-Arena/",
+      "https://www.eliteguias.com/guias/f/ff10/final-fantasy-x_entrenamiento.php"
+    ],
+    "versionNote": "La versión Switch 2 incluye alta velocidad, ausencia de encuentros y otras opciones oficiales. Esta ruta está diseñada para jugar sin activarlas, conservando la experiencia International/HD.",
+    "semanticKey": "arena-kottos",
+    "region": "Postgame",
+    "subzone": "Monster Arena",
+    "screen": "Monster Arena",
+    "order": 500,
+    "exitGroup": "17-Monster Arena",
+    "exitRisk": "none",
+    "description": "Desbloqueo: Captura 1 de cada especie de Mi’ihen. Recompensa inicial: Soul Spring ×99. Estrategia: Counterattack castiga cada golpe; usa Protect y daño alto. Suelta Healing Spring para esferas.",
+    "chapterId": 17,
+    "countsForCompletion": true,
+    "missableStatus": "none",
+    "dependencies": [
+      "arena-open"
+    ],
+    "tags": [
+      "Creaciones de zona",
+      "Postgame",
+      "Monster Arena"
+    ],
+    "defaultState": "pending"
+  },
+  {
+    "id": "arena-coeurlregina",
+    "phase": "Postgame",
+    "zone": "Monster Arena",
+    "category": "Creaciones de zona",
+    "title": "Derrotar a Coeurlregina",
+    "detail": "Desbloqueo: Captura 1 de cada especie de Rocas Hongo. Recompensa inicial: Candle of Life ×99. Estrategia: Prioriza inmunidad a muerte y daño rápido.",
+    "dependsOn": [
+      "arena-open"
+    ],
+    "chapter": 17,
+    "level": 2,
+    "counts": true,
+    "museum": "required",
+    "availabilityChapter": 17,
+    "recommendedChapter": 17,
+    "whyNow": "Coincide con la ruta óptima y permite combinarlo con los objetivos de esta zona.",
+    "advanceWhen": "Puedes posponerla si queda marcada y no bloquea una dependencia inmediata.",
+    "sources": [
+      "https://jegged.com/Games/Final-Fantasy-X/Monster-Arena/",
+      "https://www.eliteguias.com/guias/f/ff10/final-fantasy-x_entrenamiento.php"
+    ],
+    "versionNote": "La versión Switch 2 incluye alta velocidad, ausencia de encuentros y otras opciones oficiales. Esta ruta está diseñada para jugar sin activarlas, conservando la experiencia International/HD.",
+    "semanticKey": "arena-coeurlregina",
+    "region": "Postgame",
+    "subzone": "Monster Arena",
+    "screen": "Monster Arena",
+    "order": 500,
+    "exitGroup": "17-Monster Arena",
+    "exitRisk": "none",
+    "description": "Desbloqueo: Captura 1 de cada especie de Rocas Hongo. Recompensa inicial: Candle of Life ×99. Estrategia: Prioriza inmunidad a muerte y daño rápido.",
+    "chapterId": 17,
+    "countsForCompletion": true,
+    "missableStatus": "none",
+    "dependencies": [
+      "arena-open"
+    ],
+    "tags": [
+      "Creaciones de zona",
+      "Postgame",
+      "Monster Arena"
+    ],
+    "defaultState": "pending"
+  },
+  {
+    "id": "arena-jormungand",
+    "phase": "Postgame",
+    "zone": "Monster Arena",
+    "category": "Creaciones de zona",
+    "title": "Derrotar a Jormungand",
+    "detail": "Desbloqueo: Captura 1 de cada especie de Djose. Recompensa inicial: Petrify Grenade ×99. Estrategia: Stoneproof evita que su mirada termine la pelea.",
+    "dependsOn": [
+      "arena-open"
+    ],
+    "chapter": 17,
+    "level": 2,
+    "counts": true,
+    "museum": "required",
+    "availabilityChapter": 17,
+    "recommendedChapter": 17,
+    "whyNow": "Coincide con la ruta óptima y permite combinarlo con los objetivos de esta zona.",
+    "advanceWhen": "Puedes posponerla si queda marcada y no bloquea una dependencia inmediata.",
+    "sources": [
+      "https://jegged.com/Games/Final-Fantasy-X/Monster-Arena/",
+      "https://www.eliteguias.com/guias/f/ff10/final-fantasy-x_entrenamiento.php"
+    ],
+    "versionNote": "La versión Switch 2 incluye alta velocidad, ausencia de encuentros y otras opciones oficiales. Esta ruta está diseñada para jugar sin activarlas, conservando la experiencia International/HD.",
+    "semanticKey": "arena-jormungand",
+    "region": "Postgame",
+    "subzone": "Monster Arena",
+    "screen": "Monster Arena",
+    "order": 500,
+    "exitGroup": "17-Monster Arena",
+    "exitRisk": "none",
+    "description": "Desbloqueo: Captura 1 de cada especie de Djose. Recompensa inicial: Petrify Grenade ×99. Estrategia: Stoneproof evita que su mirada termine la pelea.",
+    "chapterId": 17,
+    "countsForCompletion": true,
+    "missableStatus": "none",
+    "dependencies": [
+      "arena-open"
+    ],
+    "tags": [
+      "Creaciones de zona",
+      "Postgame",
+      "Monster Arena"
+    ],
+    "defaultState": "pending"
+  },
+  {
+    "id": "arena-cactuar-king",
+    "phase": "Postgame",
+    "zone": "Monster Arena",
+    "category": "Creaciones de zona",
+    "title": "Derrotar a Cactuar King",
+    "detail": "Desbloqueo: Captura 1 de cada especie de Llanura de los Rayos. Recompensa inicial: Chocobo Wing ×99. Estrategia: Mucha evasión: Suerte/Puntería, overdrives o magia fiable.",
+    "dependsOn": [
+      "arena-open"
+    ],
+    "chapter": 17,
+    "level": 2,
+    "counts": true,
+    "museum": "required",
+    "availabilityChapter": 17,
+    "recommendedChapter": 17,
+    "whyNow": "Coincide con la ruta óptima y permite combinarlo con los objetivos de esta zona.",
+    "advanceWhen": "Puedes posponerla si queda marcada y no bloquea una dependencia inmediata.",
+    "sources": [
+      "https://jegged.com/Games/Final-Fantasy-X/Monster-Arena/",
+      "https://www.eliteguias.com/guias/f/ff10/final-fantasy-x_entrenamiento.php"
+    ],
+    "versionNote": "La versión Switch 2 incluye alta velocidad, ausencia de encuentros y otras opciones oficiales. Esta ruta está diseñada para jugar sin activarlas, conservando la experiencia International/HD.",
+    "semanticKey": "arena-cactuar-king",
+    "region": "Postgame",
+    "subzone": "Monster Arena",
+    "screen": "Monster Arena",
+    "order": 500,
+    "exitGroup": "17-Monster Arena",
+    "exitRisk": "none",
+    "description": "Desbloqueo: Captura 1 de cada especie de Llanura de los Rayos. Recompensa inicial: Chocobo Wing ×99. Estrategia: Mucha evasión: Suerte/Puntería, overdrives o magia fiable.",
+    "chapterId": 17,
+    "countsForCompletion": true,
+    "missableStatus": "none",
+    "dependencies": [
+      "arena-open"
+    ],
+    "tags": [
+      "Creaciones de zona",
+      "Postgame",
+      "Monster Arena"
+    ],
+    "defaultState": "pending"
+  },
+  {
+    "id": "arena-espada",
+    "phase": "Postgame",
+    "zone": "Monster Arena",
+    "category": "Creaciones de zona",
+    "title": "Derrotar a Espada",
+    "detail": "Desbloqueo: Captura 1 de cada especie de Macalania. Recompensa inicial: Shining Gem ×60. Estrategia: Resiste su daño físico y usa celestiales/Quick Hit.",
+    "dependsOn": [
+      "arena-open"
+    ],
+    "chapter": 17,
+    "level": 2,
+    "counts": true,
+    "museum": "required",
+    "availabilityChapter": 17,
+    "recommendedChapter": 17,
+    "whyNow": "Coincide con la ruta óptima y permite combinarlo con los objetivos de esta zona.",
+    "advanceWhen": "Puedes posponerla si queda marcada y no bloquea una dependencia inmediata.",
+    "sources": [
+      "https://jegged.com/Games/Final-Fantasy-X/Monster-Arena/",
+      "https://www.eliteguias.com/guias/f/ff10/final-fantasy-x_entrenamiento.php"
+    ],
+    "versionNote": "La versión Switch 2 incluye alta velocidad, ausencia de encuentros y otras opciones oficiales. Esta ruta está diseñada para jugar sin activarlas, conservando la experiencia International/HD.",
+    "semanticKey": "arena-espada",
+    "region": "Postgame",
+    "subzone": "Monster Arena",
+    "screen": "Monster Arena",
+    "order": 500,
+    "exitGroup": "17-Monster Arena",
+    "exitRisk": "none",
+    "description": "Desbloqueo: Captura 1 de cada especie de Macalania. Recompensa inicial: Shining Gem ×60. Estrategia: Resiste su daño físico y usa celestiales/Quick Hit.",
+    "chapterId": 17,
+    "countsForCompletion": true,
+    "missableStatus": "none",
+    "dependencies": [
+      "arena-open"
+    ],
+    "tags": [
+      "Creaciones de zona",
+      "Postgame",
+      "Monster Arena"
+    ],
+    "defaultState": "pending"
+  },
+  {
+    "id": "arena-abyss-worm",
+    "phase": "Postgame",
+    "zone": "Monster Arena",
+    "category": "Creaciones de zona",
+    "title": "Derrotar a Abyss Worm",
+    "detail": "Desbloqueo: Captura 1 de cada especie de Bikanel. Recompensa inicial: Shadow Gem ×99. Estrategia: Lento y con muchos PV; Hastega y daño físico sostenido.",
+    "dependsOn": [
+      "arena-open"
+    ],
+    "chapter": 17,
+    "level": 2,
+    "counts": true,
+    "museum": "required",
+    "availabilityChapter": 17,
+    "recommendedChapter": 17,
+    "whyNow": "Coincide con la ruta óptima y permite combinarlo con los objetivos de esta zona.",
+    "advanceWhen": "Puedes posponerla si queda marcada y no bloquea una dependencia inmediata.",
+    "sources": [
+      "https://jegged.com/Games/Final-Fantasy-X/Monster-Arena/",
+      "https://www.eliteguias.com/guias/f/ff10/final-fantasy-x_entrenamiento.php"
+    ],
+    "versionNote": "La versión Switch 2 incluye alta velocidad, ausencia de encuentros y otras opciones oficiales. Esta ruta está diseñada para jugar sin activarlas, conservando la experiencia International/HD.",
+    "semanticKey": "arena-abyss-worm",
+    "region": "Postgame",
+    "subzone": "Monster Arena",
+    "screen": "Monster Arena",
+    "order": 500,
+    "exitGroup": "17-Monster Arena",
+    "exitRisk": "none",
+    "description": "Desbloqueo: Captura 1 de cada especie de Bikanel. Recompensa inicial: Shadow Gem ×99. Estrategia: Lento y con muchos PV; Hastega y daño físico sostenido.",
+    "chapterId": 17,
+    "countsForCompletion": true,
+    "missableStatus": "none",
+    "dependencies": [
+      "arena-open"
+    ],
+    "tags": [
+      "Creaciones de zona",
+      "Postgame",
+      "Monster Arena"
+    ],
+    "defaultState": "pending"
+  },
+  {
+    "id": "arena-chimerageist",
+    "phase": "Postgame",
+    "zone": "Monster Arena",
+    "category": "Creaciones de zona",
+    "title": "Derrotar a Chimerageist",
+    "detail": "Desbloqueo: Captura 1 de cada especie de Llanura de la Calma. Recompensa inicial: Farplane Wind ×60 + cofre de Nirvana. Estrategia: Usa Nul-elementos o armadura elemental; primera prueba de la Arena.",
+    "dependsOn": [
+      "arena-open"
+    ],
+    "chapter": 17,
+    "level": 2,
+    "counts": true,
+    "museum": "required",
+    "availabilityChapter": 17,
+    "recommendedChapter": 17,
+    "whyNow": "Coincide con la ruta óptima y permite combinarlo con los objetivos de esta zona.",
+    "advanceWhen": "Puedes posponerla si queda marcada y no bloquea una dependencia inmediata.",
+    "sources": [
+      "https://jegged.com/Games/Final-Fantasy-X/Monster-Arena/",
+      "https://www.eliteguias.com/guias/f/ff10/final-fantasy-x_entrenamiento.php"
+    ],
+    "versionNote": "La versión Switch 2 incluye alta velocidad, ausencia de encuentros y otras opciones oficiales. Esta ruta está diseñada para jugar sin activarlas, conservando la experiencia International/HD.",
+    "semanticKey": "arena-chimerageist",
+    "region": "Postgame",
+    "subzone": "Monster Arena",
+    "screen": "Monster Arena",
+    "order": 500,
+    "exitGroup": "17-Monster Arena",
+    "exitRisk": "none",
+    "description": "Desbloqueo: Captura 1 de cada especie de Llanura de la Calma. Recompensa inicial: Farplane Wind ×60 + cofre de Nirvana. Estrategia: Usa Nul-elementos o armadura elemental; primera prueba de la Arena.",
+    "chapterId": 17,
+    "countsForCompletion": true,
+    "missableStatus": "none",
+    "dependencies": [
+      "arena-open"
+    ],
+    "tags": [
+      "Creaciones de zona",
+      "Postgame",
+      "Monster Arena"
+    ],
+    "defaultState": "pending"
+  },
+  {
+    "id": "arena-don-tonberry",
+    "phase": "Postgame",
+    "zone": "Monster Arena",
+    "category": "Creaciones de zona",
+    "title": "Derrotar a Don Tonberry",
+    "detail": "Desbloqueo: Captura 1 de cada especie de la Caverna del Orador Robado. Recompensa inicial: Silver Hourglass ×40. Estrategia: Base del truco AP: Overdrive→AP + Triple AP + Triple Overdrive.",
+    "dependsOn": [
+      "arena-open"
+    ],
+    "chapter": 17,
+    "level": 2,
+    "counts": true,
+    "museum": "required",
+    "availabilityChapter": 17,
+    "recommendedChapter": 17,
+    "whyNow": "Coincide con la ruta óptima y permite combinarlo con los objetivos de esta zona.",
+    "advanceWhen": "Puedes posponerla si queda marcada y no bloquea una dependencia inmediata.",
+    "sources": [
+      "https://jegged.com/Games/Final-Fantasy-X/Monster-Arena/",
+      "https://www.eliteguias.com/guias/f/ff10/final-fantasy-x_entrenamiento.php"
+    ],
+    "versionNote": "La versión Switch 2 incluye alta velocidad, ausencia de encuentros y otras opciones oficiales. Esta ruta está diseñada para jugar sin activarlas, conservando la experiencia International/HD.",
+    "semanticKey": "arena-don-tonberry",
+    "region": "Postgame",
+    "subzone": "Monster Arena",
+    "screen": "Monster Arena",
+    "order": 500,
+    "exitGroup": "17-Monster Arena",
+    "exitRisk": "none",
+    "description": "Desbloqueo: Captura 1 de cada especie de la Caverna del Orador Robado. Recompensa inicial: Silver Hourglass ×40. Estrategia: Base del truco AP: Overdrive→AP + Triple AP + Triple Overdrive.",
+    "chapterId": 17,
+    "countsForCompletion": true,
+    "missableStatus": "none",
+    "dependencies": [
+      "arena-open"
+    ],
+    "tags": [
+      "Creaciones de zona",
+      "Postgame",
+      "Monster Arena"
+    ],
+    "defaultState": "pending"
+  },
+  {
+    "id": "arena-catoblepas",
+    "phase": "Postgame",
+    "zone": "Monster Arena",
+    "category": "Creaciones de zona",
+    "title": "Derrotar a Catoblepas",
+    "detail": "Desbloqueo: Captura 1 de cada especie de Monte Gagazet. Recompensa inicial: Blossom Crown. Estrategia: Necesario para Hermanas Magus; usa Stoneproof y un eón ante su ataque final.",
+    "dependsOn": [
+      "arena-open"
+    ],
+    "chapter": 17,
+    "level": 2,
+    "counts": true,
+    "museum": "required",
+    "availabilityChapter": 17,
+    "recommendedChapter": 17,
+    "whyNow": "Coincide con la ruta óptima y permite combinarlo con los objetivos de esta zona.",
+    "advanceWhen": "Puedes posponerla si queda marcada y no bloquea una dependencia inmediata.",
+    "sources": [
+      "https://jegged.com/Games/Final-Fantasy-X/Monster-Arena/",
+      "https://www.eliteguias.com/guias/f/ff10/final-fantasy-x_entrenamiento.php"
+    ],
+    "versionNote": "La versión Switch 2 incluye alta velocidad, ausencia de encuentros y otras opciones oficiales. Esta ruta está diseñada para jugar sin activarlas, conservando la experiencia International/HD.",
+    "semanticKey": "arena-catoblepas",
+    "region": "Postgame",
+    "subzone": "Monster Arena",
+    "screen": "Monster Arena",
+    "order": 500,
+    "exitGroup": "17-Monster Arena",
+    "exitRisk": "none",
+    "description": "Desbloqueo: Captura 1 de cada especie de Monte Gagazet. Recompensa inicial: Blossom Crown. Estrategia: Necesario para Hermanas Magus; usa Stoneproof y un eón ante su ataque final.",
+    "chapterId": 17,
+    "countsForCompletion": true,
+    "missableStatus": "none",
+    "dependencies": [
+      "arena-open"
+    ],
+    "tags": [
+      "Creaciones de zona",
+      "Postgame",
+      "Monster Arena"
+    ],
+    "defaultState": "pending"
+  },
+  {
+    "id": "arena-abaddon",
+    "phase": "Postgame",
+    "zone": "Monster Arena",
+    "category": "Creaciones de zona",
+    "title": "Derrotar a Abaddon",
+    "detail": "Desbloqueo: Captura 1 de cada especie del Interior de Sinh. Recompensa inicial: Lunar Curtain ×99. Estrategia: Disipa sus barreras y usa daño que atraviese defensas.",
+    "dependsOn": [
+      "arena-open"
+    ],
+    "chapter": 17,
+    "level": 2,
+    "counts": true,
+    "museum": "required",
+    "availabilityChapter": 17,
+    "recommendedChapter": 17,
+    "whyNow": "Coincide con la ruta óptima y permite combinarlo con los objetivos de esta zona.",
+    "advanceWhen": "Puedes posponerla si queda marcada y no bloquea una dependencia inmediata.",
+    "sources": [
+      "https://jegged.com/Games/Final-Fantasy-X/Monster-Arena/",
+      "https://www.eliteguias.com/guias/f/ff10/final-fantasy-x_entrenamiento.php"
+    ],
+    "versionNote": "La versión Switch 2 incluye alta velocidad, ausencia de encuentros y otras opciones oficiales. Esta ruta está diseñada para jugar sin activarlas, conservando la experiencia International/HD.",
+    "semanticKey": "arena-abaddon",
+    "region": "Postgame",
+    "subzone": "Monster Arena",
+    "screen": "Monster Arena",
+    "order": 500,
+    "exitGroup": "17-Monster Arena",
+    "exitRisk": "none",
+    "description": "Desbloqueo: Captura 1 de cada especie del Interior de Sinh. Recompensa inicial: Lunar Curtain ×99. Estrategia: Disipa sus barreras y usa daño que atraviese defensas.",
+    "chapterId": 17,
+    "countsForCompletion": true,
+    "missableStatus": "none",
+    "dependencies": [
+      "arena-open"
+    ],
+    "tags": [
+      "Creaciones de zona",
+      "Postgame",
+      "Monster Arena"
+    ],
+    "defaultState": "pending"
+  },
+  {
+    "id": "arena-vorban",
+    "phase": "Postgame",
+    "zone": "Monster Arena",
+    "category": "Creaciones de zona",
+    "title": "Derrotar a Vorban",
+    "detail": "Desbloqueo: Captura 1 de cada especie de Ruinas Omega. Recompensa inicial: Designer Wallet ×60. Estrategia: Alta defensa física; rompe defensa o usa celestiales.",
+    "dependsOn": [
+      "arena-open"
+    ],
+    "chapter": 17,
+    "level": 2,
+    "counts": true,
+    "museum": "required",
+    "availabilityChapter": 17,
+    "recommendedChapter": 17,
+    "whyNow": "Coincide con la ruta óptima y permite combinarlo con los objetivos de esta zona.",
+    "advanceWhen": "Puedes posponerla si queda marcada y no bloquea una dependencia inmediata.",
+    "sources": [
+      "https://jegged.com/Games/Final-Fantasy-X/Monster-Arena/",
+      "https://www.eliteguias.com/guias/f/ff10/final-fantasy-x_entrenamiento.php"
+    ],
+    "versionNote": "La versión Switch 2 incluye alta velocidad, ausencia de encuentros y otras opciones oficiales. Esta ruta está diseñada para jugar sin activarlas, conservando la experiencia International/HD.",
+    "semanticKey": "arena-vorban",
+    "region": "Postgame",
+    "subzone": "Monster Arena",
+    "screen": "Monster Arena",
+    "order": 500,
+    "exitGroup": "17-Monster Arena",
+    "exitRisk": "none",
+    "description": "Desbloqueo: Captura 1 de cada especie de Ruinas Omega. Recompensa inicial: Designer Wallet ×60. Estrategia: Alta defensa física; rompe defensa o usa celestiales.",
+    "chapterId": 17,
+    "countsForCompletion": true,
+    "missableStatus": "none",
+    "dependencies": [
+      "arena-open"
+    ],
+    "tags": [
+      "Creaciones de zona",
+      "Postgame",
+      "Monster Arena"
+    ],
+    "defaultState": "pending"
+  },
+  {
+    "id": "arena-fenrir",
+    "phase": "Postgame",
+    "zone": "Monster Arena",
+    "category": "Creaciones de especie",
+    "title": "Derrotar a Fenrir",
+    "detail": "Desbloqueo: Captura 3 de cada lupino. Recompensa inicial: Chocobo Feather ×99. Estrategia: Muy rápido; farmea Agility Spheres con golpes fiables.",
+    "dependsOn": [
+      "arena-open"
+    ],
+    "chapter": 17,
+    "level": 2,
+    "counts": true,
+    "museum": "required",
+    "availabilityChapter": 17,
+    "recommendedChapter": 17,
+    "whyNow": "Coincide con la ruta óptima y permite combinarlo con los objetivos de esta zona.",
+    "advanceWhen": "Puedes posponerla si queda marcada y no bloquea una dependencia inmediata.",
+    "sources": [
+      "https://jegged.com/Games/Final-Fantasy-X/Monster-Arena/",
+      "https://www.eliteguias.com/guias/f/ff10/final-fantasy-x-p130.php"
+    ],
+    "versionNote": "La versión Switch 2 incluye alta velocidad, ausencia de encuentros y otras opciones oficiales. Esta ruta está diseñada para jugar sin activarlas, conservando la experiencia International/HD.",
+    "semanticKey": "arena-fenrir",
+    "region": "Postgame",
+    "subzone": "Monster Arena",
+    "screen": "Monster Arena",
+    "order": 500,
+    "exitGroup": "17-Monster Arena",
+    "exitRisk": "none",
+    "description": "Desbloqueo: Captura 3 de cada lupino. Recompensa inicial: Chocobo Feather ×99. Estrategia: Muy rápido; farmea Agility Spheres con golpes fiables.",
+    "chapterId": 17,
+    "countsForCompletion": true,
+    "missableStatus": "none",
+    "dependencies": [
+      "arena-open"
+    ],
+    "tags": [
+      "Creaciones de especie",
+      "Postgame",
+      "Monster Arena"
+    ],
+    "defaultState": "pending"
+  },
+  {
+    "id": "arena-ornitholestes",
+    "phase": "Postgame",
+    "zone": "Monster Arena",
+    "category": "Creaciones de especie",
+    "title": "Derrotar a Ornitholestes",
+    "detail": "Desbloqueo: Captura 3 de cada reptil. Recompensa inicial: Stamina Spring ×99. Estrategia: Alta evasión; overdrives y Suerte reducen fallos.",
+    "dependsOn": [
+      "arena-open"
+    ],
+    "chapter": 17,
+    "level": 2,
+    "counts": true,
+    "museum": "required",
+    "availabilityChapter": 17,
+    "recommendedChapter": 17,
+    "whyNow": "Coincide con la ruta óptima y permite combinarlo con los objetivos de esta zona.",
+    "advanceWhen": "Puedes posponerla si queda marcada y no bloquea una dependencia inmediata.",
+    "sources": [
+      "https://jegged.com/Games/Final-Fantasy-X/Monster-Arena/",
+      "https://www.eliteguias.com/guias/f/ff10/final-fantasy-x-p130.php"
+    ],
+    "versionNote": "La versión Switch 2 incluye alta velocidad, ausencia de encuentros y otras opciones oficiales. Esta ruta está diseñada para jugar sin activarlas, conservando la experiencia International/HD.",
+    "semanticKey": "arena-ornitholestes",
+    "region": "Postgame",
+    "subzone": "Monster Arena",
+    "screen": "Monster Arena",
+    "order": 500,
+    "exitGroup": "17-Monster Arena",
+    "exitRisk": "none",
+    "description": "Desbloqueo: Captura 3 de cada reptil. Recompensa inicial: Stamina Spring ×99. Estrategia: Alta evasión; overdrives y Suerte reducen fallos.",
+    "chapterId": 17,
+    "countsForCompletion": true,
+    "missableStatus": "none",
+    "dependencies": [
+      "arena-open"
+    ],
+    "tags": [
+      "Creaciones de especie",
+      "Postgame",
+      "Monster Arena"
+    ],
+    "defaultState": "pending"
+  },
+  {
+    "id": "arena-pteryx",
+    "phase": "Postgame",
+    "zone": "Monster Arena",
+    "category": "Creaciones de especie",
+    "title": "Derrotar a Pteryx",
+    "detail": "Desbloqueo: Captura 5 de cada ave. Recompensa inicial: Mega Phoenix ×99. Estrategia: Ciega y usa ataques precisos; fuente de Evasion Spheres.",
+    "dependsOn": [
+      "arena-open"
+    ],
+    "chapter": 17,
+    "level": 2,
+    "counts": true,
+    "museum": "required",
+    "availabilityChapter": 17,
+    "recommendedChapter": 17,
+    "whyNow": "Coincide con la ruta óptima y permite combinarlo con los objetivos de esta zona.",
+    "advanceWhen": "Puedes posponerla si queda marcada y no bloquea una dependencia inmediata.",
+    "sources": [
+      "https://jegged.com/Games/Final-Fantasy-X/Monster-Arena/",
+      "https://www.eliteguias.com/guias/f/ff10/final-fantasy-x-p130.php"
+    ],
+    "versionNote": "La versión Switch 2 incluye alta velocidad, ausencia de encuentros y otras opciones oficiales. Esta ruta está diseñada para jugar sin activarlas, conservando la experiencia International/HD.",
+    "semanticKey": "arena-pteryx",
+    "region": "Postgame",
+    "subzone": "Monster Arena",
+    "screen": "Monster Arena",
+    "order": 500,
+    "exitGroup": "17-Monster Arena",
+    "exitRisk": "none",
+    "description": "Desbloqueo: Captura 5 de cada ave. Recompensa inicial: Mega Phoenix ×99. Estrategia: Ciega y usa ataques precisos; fuente de Evasion Spheres.",
+    "chapterId": 17,
+    "countsForCompletion": true,
+    "missableStatus": "none",
+    "dependencies": [
+      "arena-open"
+    ],
+    "tags": [
+      "Creaciones de especie",
+      "Postgame",
+      "Monster Arena"
+    ],
+    "defaultState": "pending"
+  },
+  {
+    "id": "arena-hornet",
+    "phase": "Postgame",
+    "zone": "Monster Arena",
+    "category": "Creaciones de especie",
+    "title": "Derrotar a Hornet",
+    "detail": "Desbloqueo: Captura 4 de cada avispa. Recompensa inicial: Mana Tonic ×60. Estrategia: Stoneproof y precisión alta; fuente de Accuracy Spheres.",
+    "dependsOn": [
+      "arena-open"
+    ],
+    "chapter": 17,
+    "level": 2,
+    "counts": true,
+    "museum": "required",
+    "availabilityChapter": 17,
+    "recommendedChapter": 17,
+    "whyNow": "Coincide con la ruta óptima y permite combinarlo con los objetivos de esta zona.",
+    "advanceWhen": "Puedes posponerla si queda marcada y no bloquea una dependencia inmediata.",
+    "sources": [
+      "https://jegged.com/Games/Final-Fantasy-X/Monster-Arena/",
+      "https://www.eliteguias.com/guias/f/ff10/final-fantasy-x-p130.php"
+    ],
+    "versionNote": "La versión Switch 2 incluye alta velocidad, ausencia de encuentros y otras opciones oficiales. Esta ruta está diseñada para jugar sin activarlas, conservando la experiencia International/HD.",
+    "semanticKey": "arena-hornet",
+    "region": "Postgame",
+    "subzone": "Monster Arena",
+    "screen": "Monster Arena",
+    "order": 500,
+    "exitGroup": "17-Monster Arena",
+    "exitRisk": "none",
+    "description": "Desbloqueo: Captura 4 de cada avispa. Recompensa inicial: Mana Tonic ×60. Estrategia: Stoneproof y precisión alta; fuente de Accuracy Spheres.",
+    "chapterId": 17,
+    "countsForCompletion": true,
+    "missableStatus": "none",
+    "dependencies": [
+      "arena-open"
+    ],
+    "tags": [
+      "Creaciones de especie",
+      "Postgame",
+      "Monster Arena"
+    ],
+    "defaultState": "pending"
+  },
+  {
+    "id": "arena-vidatu",
+    "phase": "Postgame",
+    "zone": "Monster Arena",
+    "category": "Creaciones de especie",
+    "title": "Derrotar a Vidatu",
+    "detail": "Desbloqueo: Captura 4 de cada diablillo. Recompensa inicial: Mana Spring ×99. Estrategia: Absorbe elementos; usa daño físico o no elemental.",
+    "dependsOn": [
+      "arena-open"
+    ],
+    "chapter": 17,
+    "level": 2,
+    "counts": true,
+    "museum": "required",
+    "availabilityChapter": 17,
+    "recommendedChapter": 17,
+    "whyNow": "Coincide con la ruta óptima y permite combinarlo con los objetivos de esta zona.",
+    "advanceWhen": "Puedes posponerla si queda marcada y no bloquea una dependencia inmediata.",
+    "sources": [
+      "https://jegged.com/Games/Final-Fantasy-X/Monster-Arena/",
+      "https://www.eliteguias.com/guias/f/ff10/final-fantasy-x-p130.php"
+    ],
+    "versionNote": "La versión Switch 2 incluye alta velocidad, ausencia de encuentros y otras opciones oficiales. Esta ruta está diseñada para jugar sin activarlas, conservando la experiencia International/HD.",
+    "semanticKey": "arena-vidatu",
+    "region": "Postgame",
+    "subzone": "Monster Arena",
+    "screen": "Monster Arena",
+    "order": 500,
+    "exitGroup": "17-Monster Arena",
+    "exitRisk": "none",
+    "description": "Desbloqueo: Captura 4 de cada diablillo. Recompensa inicial: Mana Spring ×99. Estrategia: Absorbe elementos; usa daño físico o no elemental.",
+    "chapterId": 17,
+    "countsForCompletion": true,
+    "missableStatus": "none",
+    "dependencies": [
+      "arena-open"
+    ],
+    "tags": [
+      "Creaciones de especie",
+      "Postgame",
+      "Monster Arena"
+    ],
+    "defaultState": "pending"
+  },
+  {
+    "id": "arena-one-eye",
+    "phase": "Postgame",
+    "zone": "Monster Arena",
+    "category": "Creaciones de especie",
+    "title": "Derrotar a One-Eye",
+    "detail": "Desbloqueo: Captura 4 de cada ojo. Recompensa inicial: Stamina Tablet ×60. Estrategia: Mátalo antes de sus estados; mejor fuente de Triple AP y Magic Defense Spheres.",
+    "dependsOn": [
+      "arena-open"
+    ],
+    "chapter": 17,
+    "level": 2,
+    "counts": true,
+    "museum": "required",
+    "availabilityChapter": 17,
+    "recommendedChapter": 17,
+    "whyNow": "Coincide con la ruta óptima y permite combinarlo con los objetivos de esta zona.",
+    "advanceWhen": "Puedes posponerla si queda marcada y no bloquea una dependencia inmediata.",
+    "sources": [
+      "https://jegged.com/Games/Final-Fantasy-X/Monster-Arena/",
+      "https://www.eliteguias.com/guias/f/ff10/final-fantasy-x-p130.php"
+    ],
+    "versionNote": "La versión Switch 2 incluye alta velocidad, ausencia de encuentros y otras opciones oficiales. Esta ruta está diseñada para jugar sin activarlas, conservando la experiencia International/HD.",
+    "semanticKey": "arena-one-eye",
+    "region": "Postgame",
+    "subzone": "Monster Arena",
+    "screen": "Monster Arena",
+    "order": 500,
+    "exitGroup": "17-Monster Arena",
+    "exitRisk": "none",
+    "description": "Desbloqueo: Captura 4 de cada ojo. Recompensa inicial: Stamina Tablet ×60. Estrategia: Mátalo antes de sus estados; mejor fuente de Triple AP y Magic Defense Spheres.",
+    "chapterId": 17,
+    "countsForCompletion": true,
+    "missableStatus": "none",
+    "dependencies": [
+      "arena-open"
+    ],
+    "tags": [
+      "Creaciones de especie",
+      "Postgame",
+      "Monster Arena"
+    ],
+    "defaultState": "pending"
+  },
+  {
+    "id": "arena-jumbo-flan",
+    "phase": "Postgame",
+    "zone": "Monster Arena",
+    "category": "Creaciones de especie",
+    "title": "Derrotar a Jumbo Flan",
+    "detail": "Desbloqueo: Captura 3 de cada flan. Recompensa inicial: Twin Stars ×60. Estrategia: Inmune al físico: Reflect + Flare/Ultima o Ánima; fuente de Magic Spheres.",
+    "dependsOn": [
+      "arena-open"
+    ],
+    "chapter": 17,
+    "level": 2,
+    "counts": true,
+    "museum": "required",
+    "availabilityChapter": 17,
+    "recommendedChapter": 17,
+    "whyNow": "Coincide con la ruta óptima y permite combinarlo con los objetivos de esta zona.",
+    "advanceWhen": "Puedes posponerla si queda marcada y no bloquea una dependencia inmediata.",
+    "sources": [
+      "https://jegged.com/Games/Final-Fantasy-X/Monster-Arena/",
+      "https://www.eliteguias.com/guias/f/ff10/final-fantasy-x-p130.php"
+    ],
+    "versionNote": "La versión Switch 2 incluye alta velocidad, ausencia de encuentros y otras opciones oficiales. Esta ruta está diseñada para jugar sin activarlas, conservando la experiencia International/HD.",
+    "semanticKey": "arena-jumbo-flan",
+    "region": "Postgame",
+    "subzone": "Monster Arena",
+    "screen": "Monster Arena",
+    "order": 500,
+    "exitGroup": "17-Monster Arena",
+    "exitRisk": "none",
+    "description": "Desbloqueo: Captura 3 de cada flan. Recompensa inicial: Twin Stars ×60. Estrategia: Inmune al físico: Reflect + Flare/Ultima o Ánima; fuente de Magic Spheres.",
+    "chapterId": 17,
+    "countsForCompletion": true,
+    "missableStatus": "none",
+    "dependencies": [
+      "arena-open"
+    ],
+    "tags": [
+      "Creaciones de especie",
+      "Postgame",
+      "Monster Arena"
+    ],
+    "defaultState": "pending"
+  },
+  {
+    "id": "arena-nega-element",
+    "phase": "Postgame",
+    "zone": "Monster Arena",
+    "category": "Creaciones de especie",
+    "title": "Derrotar a Nega Element",
+    "detail": "Desbloqueo: Captura 3 de cada elemental. Recompensa inicial: Star Curtain ×99. Estrategia: Contrarresta magia; usa físico celestial y protección mágica.",
+    "dependsOn": [
+      "arena-open"
+    ],
+    "chapter": 17,
+    "level": 2,
+    "counts": true,
+    "museum": "required",
+    "availabilityChapter": 17,
+    "recommendedChapter": 17,
+    "whyNow": "Coincide con la ruta óptima y permite combinarlo con los objetivos de esta zona.",
+    "advanceWhen": "Puedes posponerla si queda marcada y no bloquea una dependencia inmediata.",
+    "sources": [
+      "https://jegged.com/Games/Final-Fantasy-X/Monster-Arena/",
+      "https://www.eliteguias.com/guias/f/ff10/final-fantasy-x-p130.php"
+    ],
+    "versionNote": "La versión Switch 2 incluye alta velocidad, ausencia de encuentros y otras opciones oficiales. Esta ruta está diseñada para jugar sin activarlas, conservando la experiencia International/HD.",
+    "semanticKey": "arena-nega-element",
+    "region": "Postgame",
+    "subzone": "Monster Arena",
+    "screen": "Monster Arena",
+    "order": 500,
+    "exitGroup": "17-Monster Arena",
+    "exitRisk": "none",
+    "description": "Desbloqueo: Captura 3 de cada elemental. Recompensa inicial: Star Curtain ×99. Estrategia: Contrarresta magia; usa físico celestial y protección mágica.",
+    "chapterId": 17,
+    "countsForCompletion": true,
+    "missableStatus": "none",
+    "dependencies": [
+      "arena-open"
+    ],
+    "tags": [
+      "Creaciones de especie",
+      "Postgame",
+      "Monster Arena"
+    ],
+    "defaultState": "pending"
+  },
+  {
+    "id": "arena-tanket",
+    "phase": "Postgame",
+    "zone": "Monster Arena",
+    "category": "Creaciones de especie",
+    "title": "Derrotar a Tanket",
+    "detail": "Desbloqueo: Captura 3 de cada enemigo acorazado. Recompensa inicial: Gold Hourglass ×99. Estrategia: Golpea muy fuerte; Protect y Auto-Phoenix. Fuente de Defense Spheres.",
+    "dependsOn": [
+      "arena-open"
+    ],
+    "chapter": 17,
+    "level": 2,
+    "counts": true,
+    "museum": "required",
+    "availabilityChapter": 17,
+    "recommendedChapter": 17,
+    "whyNow": "Coincide con la ruta óptima y permite combinarlo con los objetivos de esta zona.",
+    "advanceWhen": "Puedes posponerla si queda marcada y no bloquea una dependencia inmediata.",
+    "sources": [
+      "https://jegged.com/Games/Final-Fantasy-X/Monster-Arena/",
+      "https://www.eliteguias.com/guias/f/ff10/final-fantasy-x-p130.php"
+    ],
+    "versionNote": "La versión Switch 2 incluye alta velocidad, ausencia de encuentros y otras opciones oficiales. Esta ruta está diseñada para jugar sin activarlas, conservando la experiencia International/HD.",
+    "semanticKey": "arena-tanket",
+    "region": "Postgame",
+    "subzone": "Monster Arena",
+    "screen": "Monster Arena",
+    "order": 500,
+    "exitGroup": "17-Monster Arena",
+    "exitRisk": "none",
+    "description": "Desbloqueo: Captura 3 de cada enemigo acorazado. Recompensa inicial: Gold Hourglass ×99. Estrategia: Golpea muy fuerte; Protect y Auto-Phoenix. Fuente de Defense Spheres.",
+    "chapterId": 17,
+    "countsForCompletion": true,
+    "missableStatus": "none",
+    "dependencies": [
+      "arena-open"
+    ],
+    "tags": [
+      "Creaciones de especie",
+      "Postgame",
+      "Monster Arena"
+    ],
+    "defaultState": "pending"
+  },
+  {
+    "id": "arena-fafnir",
+    "phase": "Postgame",
+    "zone": "Monster Arena",
+    "category": "Creaciones de especie",
+    "title": "Derrotar a Fafnir",
+    "detail": "Desbloqueo: Captura 4 de cada dragón. Recompensa inicial: Purifying Salt ×99. Estrategia: Sus tres fases cambian ataques; fuente de Light Curtains y Defense mágica útil.",
+    "dependsOn": [
+      "arena-open"
+    ],
+    "chapter": 17,
+    "level": 2,
+    "counts": true,
+    "museum": "required",
+    "availabilityChapter": 17,
+    "recommendedChapter": 17,
+    "whyNow": "Coincide con la ruta óptima y permite combinarlo con los objetivos de esta zona.",
+    "advanceWhen": "Puedes posponerla si queda marcada y no bloquea una dependencia inmediata.",
+    "sources": [
+      "https://jegged.com/Games/Final-Fantasy-X/Monster-Arena/",
+      "https://www.eliteguias.com/guias/f/ff10/final-fantasy-x-p130.php"
+    ],
+    "versionNote": "La versión Switch 2 incluye alta velocidad, ausencia de encuentros y otras opciones oficiales. Esta ruta está diseñada para jugar sin activarlas, conservando la experiencia International/HD.",
+    "semanticKey": "arena-fafnir",
+    "region": "Postgame",
+    "subzone": "Monster Arena",
+    "screen": "Monster Arena",
+    "order": 500,
+    "exitGroup": "17-Monster Arena",
+    "exitRisk": "none",
+    "description": "Desbloqueo: Captura 4 de cada dragón. Recompensa inicial: Purifying Salt ×99. Estrategia: Sus tres fases cambian ataques; fuente de Light Curtains y Defense mágica útil.",
+    "chapterId": 17,
+    "countsForCompletion": true,
+    "missableStatus": "none",
+    "dependencies": [
+      "arena-open"
+    ],
+    "tags": [
+      "Creaciones de especie",
+      "Postgame",
+      "Monster Arena"
+    ],
+    "defaultState": "pending"
+  },
+  {
+    "id": "arena-sleep-sprout",
+    "phase": "Postgame",
+    "zone": "Monster Arena",
+    "category": "Creaciones de especie",
+    "title": "Derrotar a Sleep Sprout",
+    "detail": "Desbloqueo: Captura 5 de cada hongo. Recompensa inicial: Healing Spring ×99. Estrategia: Su contraataque mata; vence de un golpe. Fuente rápida de Teleport Spheres.",
+    "dependsOn": [
+      "arena-open"
+    ],
+    "chapter": 17,
+    "level": 2,
+    "counts": true,
+    "museum": "required",
+    "availabilityChapter": 17,
+    "recommendedChapter": 17,
+    "whyNow": "Coincide con la ruta óptima y permite combinarlo con los objetivos de esta zona.",
+    "advanceWhen": "Puedes posponerla si queda marcada y no bloquea una dependencia inmediata.",
+    "sources": [
+      "https://jegged.com/Games/Final-Fantasy-X/Monster-Arena/",
+      "https://www.eliteguias.com/guias/f/ff10/final-fantasy-x-p130.php"
+    ],
+    "versionNote": "La versión Switch 2 incluye alta velocidad, ausencia de encuentros y otras opciones oficiales. Esta ruta está diseñada para jugar sin activarlas, conservando la experiencia International/HD.",
+    "semanticKey": "arena-sleep-sprout",
+    "region": "Postgame",
+    "subzone": "Monster Arena",
+    "screen": "Monster Arena",
+    "order": 500,
+    "exitGroup": "17-Monster Arena",
+    "exitRisk": "none",
+    "description": "Desbloqueo: Captura 5 de cada hongo. Recompensa inicial: Healing Spring ×99. Estrategia: Su contraataque mata; vence de un golpe. Fuente rápida de Teleport Spheres.",
+    "chapterId": 17,
+    "countsForCompletion": true,
+    "missableStatus": "none",
+    "dependencies": [
+      "arena-open"
+    ],
+    "tags": [
+      "Creaciones de especie",
+      "Postgame",
+      "Monster Arena"
+    ],
+    "defaultState": "pending"
+  },
+  {
+    "id": "arena-bomb-king",
+    "phase": "Postgame",
+    "zone": "Monster Arena",
+    "category": "Creaciones de especie",
+    "title": "Derrotar a Bomb King",
+    "detail": "Desbloqueo: Captura 5 de cada bomba. Recompensa inicial: Turbo Ether ×60. Estrategia: Crece al recibir golpes; remata antes de que sus contraataques escalen.",
+    "dependsOn": [
+      "arena-open"
+    ],
+    "chapter": 17,
+    "level": 2,
+    "counts": true,
+    "museum": "required",
+    "availabilityChapter": 17,
+    "recommendedChapter": 17,
+    "whyNow": "Coincide con la ruta óptima y permite combinarlo con los objetivos de esta zona.",
+    "advanceWhen": "Puedes posponerla si queda marcada y no bloquea una dependencia inmediata.",
+    "sources": [
+      "https://jegged.com/Games/Final-Fantasy-X/Monster-Arena/",
+      "https://www.eliteguias.com/guias/f/ff10/final-fantasy-x-p130.php"
+    ],
+    "versionNote": "La versión Switch 2 incluye alta velocidad, ausencia de encuentros y otras opciones oficiales. Esta ruta está diseñada para jugar sin activarlas, conservando la experiencia International/HD.",
+    "semanticKey": "arena-bomb-king",
+    "region": "Postgame",
+    "subzone": "Monster Arena",
+    "screen": "Monster Arena",
+    "order": 500,
+    "exitGroup": "17-Monster Arena",
+    "exitRisk": "none",
+    "description": "Desbloqueo: Captura 5 de cada bomba. Recompensa inicial: Turbo Ether ×60. Estrategia: Crece al recibir golpes; remata antes de que sus contraataques escalen.",
+    "chapterId": 17,
+    "countsForCompletion": true,
+    "missableStatus": "none",
+    "dependencies": [
+      "arena-open"
+    ],
+    "tags": [
+      "Creaciones de especie",
+      "Postgame",
+      "Monster Arena"
+    ],
+    "defaultState": "pending"
+  },
+  {
+    "id": "arena-juggernaut",
+    "phase": "Postgame",
+    "zone": "Monster Arena",
+    "category": "Creaciones de especie",
+    "title": "Derrotar a Juggernaut",
+    "detail": "Desbloqueo: Captura 5 de cada rumiante. Recompensa inicial: Light Curtain ×99. Estrategia: Invoca un eón ante Salvo; fuente de Strength Spheres.",
+    "dependsOn": [
+      "arena-open"
+    ],
+    "chapter": 17,
+    "level": 2,
+    "counts": true,
+    "museum": "required",
+    "availabilityChapter": 17,
+    "recommendedChapter": 17,
+    "whyNow": "Coincide con la ruta óptima y permite combinarlo con los objetivos de esta zona.",
+    "advanceWhen": "Puedes posponerla si queda marcada y no bloquea una dependencia inmediata.",
+    "sources": [
+      "https://jegged.com/Games/Final-Fantasy-X/Monster-Arena/",
+      "https://www.eliteguias.com/guias/f/ff10/final-fantasy-x-p130.php"
+    ],
+    "versionNote": "La versión Switch 2 incluye alta velocidad, ausencia de encuentros y otras opciones oficiales. Esta ruta está diseñada para jugar sin activarlas, conservando la experiencia International/HD.",
+    "semanticKey": "arena-juggernaut",
+    "region": "Postgame",
+    "subzone": "Monster Arena",
+    "screen": "Monster Arena",
+    "order": 500,
+    "exitGroup": "17-Monster Arena",
+    "exitRisk": "none",
+    "description": "Desbloqueo: Captura 5 de cada rumiante. Recompensa inicial: Light Curtain ×99. Estrategia: Invoca un eón ante Salvo; fuente de Strength Spheres.",
+    "chapterId": 17,
+    "countsForCompletion": true,
+    "missableStatus": "none",
+    "dependencies": [
+      "arena-open"
+    ],
+    "tags": [
+      "Creaciones de especie",
+      "Postgame",
+      "Monster Arena"
+    ],
+    "defaultState": "pending"
+  },
+  {
+    "id": "arena-ironclad",
+    "phase": "Postgame",
+    "zone": "Monster Arena",
+    "category": "Creaciones de especie",
+    "title": "Derrotar a Ironclad",
+    "detail": "Desbloqueo: Captura 10 de cada gigante de hierro. Recompensa inicial: Mana Tablet ×60. Estrategia: Alta defensa y contraataques; Armor Break/celestiales. Fuente de HP Spheres.",
+    "dependsOn": [
+      "arena-open"
+    ],
+    "chapter": 17,
+    "level": 2,
+    "counts": true,
+    "museum": "required",
+    "availabilityChapter": 17,
+    "recommendedChapter": 17,
+    "whyNow": "Coincide con la ruta óptima y permite combinarlo con los objetivos de esta zona.",
+    "advanceWhen": "Puedes posponerla si queda marcada y no bloquea una dependencia inmediata.",
+    "sources": [
+      "https://jegged.com/Games/Final-Fantasy-X/Monster-Arena/",
+      "https://www.eliteguias.com/guias/f/ff10/final-fantasy-x-p130.php"
+    ],
+    "versionNote": "La versión Switch 2 incluye alta velocidad, ausencia de encuentros y otras opciones oficiales. Esta ruta está diseñada para jugar sin activarlas, conservando la experiencia International/HD.",
+    "semanticKey": "arena-ironclad",
+    "region": "Postgame",
+    "subzone": "Monster Arena",
+    "screen": "Monster Arena",
+    "order": 500,
+    "exitGroup": "17-Monster Arena",
+    "exitRisk": "none",
+    "description": "Desbloqueo: Captura 10 de cada gigante de hierro. Recompensa inicial: Mana Tablet ×60. Estrategia: Alta defensa y contraataques; Armor Break/celestiales. Fuente de HP Spheres.",
+    "chapterId": 17,
+    "countsForCompletion": true,
+    "missableStatus": "none",
+    "dependencies": [
+      "arena-open"
+    ],
+    "tags": [
+      "Creaciones de especie",
+      "Postgame",
+      "Monster Arena"
+    ],
+    "defaultState": "pending"
+  },
+  {
+    "id": "arena-earth-eater",
+    "phase": "Postgame",
+    "zone": "Monster Arena",
+    "category": "Creaciones originales",
+    "title": "Derrotar a Earth Eater",
+    "detail": "Desbloqueo: Desbloquea 2 creaciones de zona. Recompensa inicial: Three Stars ×60. Estrategia: Derríbalo y controla su contraataque; fuente de Fortune Spheres.",
+    "dependsOn": [
+      "arena-open"
+    ],
+    "chapter": 17,
+    "level": 2,
+    "counts": true,
+    "museum": "required",
+    "availabilityChapter": 17,
+    "recommendedChapter": 17,
+    "whyNow": "Coincide con la ruta óptima y permite combinarlo con los objetivos de esta zona.",
+    "advanceWhen": "Puedes posponerla si queda marcada y no bloquea una dependencia inmediata.",
+    "sources": [
+      "https://jegged.com/Games/Final-Fantasy-X/Monster-Arena/",
+      "https://www.eliteguias.com/guias/f/ff10/final-fantasy-x-p146.php"
+    ],
+    "versionNote": "La versión Switch 2 incluye alta velocidad, ausencia de encuentros y otras opciones oficiales. Esta ruta está diseñada para jugar sin activarlas, conservando la experiencia International/HD.",
+    "semanticKey": "arena-earth-eater",
+    "region": "Postgame",
+    "subzone": "Monster Arena",
+    "screen": "Monster Arena",
+    "order": 500,
+    "exitGroup": "17-Monster Arena",
+    "exitRisk": "none",
+    "description": "Desbloqueo: Desbloquea 2 creaciones de zona. Recompensa inicial: Three Stars ×60. Estrategia: Derríbalo y controla su contraataque; fuente de Fortune Spheres.",
+    "chapterId": 17,
+    "countsForCompletion": true,
+    "missableStatus": "none",
+    "dependencies": [
+      "arena-open"
+    ],
+    "tags": [
+      "Creaciones originales",
+      "Postgame",
+      "Monster Arena"
+    ],
+    "defaultState": "pending"
+  },
+  {
+    "id": "arena-greater-sphere",
+    "phase": "Postgame",
+    "zone": "Monster Arena",
+    "category": "Creaciones originales",
+    "title": "Derrotar a Greater Sphere",
+    "detail": "Desbloqueo: Desbloquea 2 creaciones de especie. Recompensa inicial: Supreme Gem ×60. Estrategia: Contraataca según la acción; usa overdrives medidos. Fuente de Luck Spheres.",
+    "dependsOn": [
+      "arena-open"
+    ],
+    "chapter": 17,
+    "level": 2,
+    "counts": true,
+    "museum": "required",
+    "availabilityChapter": 17,
+    "recommendedChapter": 17,
+    "whyNow": "Coincide con la ruta óptima y permite combinarlo con los objetivos de esta zona.",
+    "advanceWhen": "Puedes posponerla si queda marcada y no bloquea una dependencia inmediata.",
+    "sources": [
+      "https://jegged.com/Games/Final-Fantasy-X/Monster-Arena/",
+      "https://www.eliteguias.com/guias/f/ff10/final-fantasy-x-p146.php"
+    ],
+    "versionNote": "La versión Switch 2 incluye alta velocidad, ausencia de encuentros y otras opciones oficiales. Esta ruta está diseñada para jugar sin activarlas, conservando la experiencia International/HD.",
+    "semanticKey": "arena-greater-sphere",
+    "region": "Postgame",
+    "subzone": "Monster Arena",
+    "screen": "Monster Arena",
+    "order": 500,
+    "exitGroup": "17-Monster Arena",
+    "exitRisk": "none",
+    "description": "Desbloqueo: Desbloquea 2 creaciones de especie. Recompensa inicial: Supreme Gem ×60. Estrategia: Contraataca según la acción; usa overdrives medidos. Fuente de Luck Spheres.",
+    "chapterId": 17,
+    "countsForCompletion": true,
+    "missableStatus": "none",
+    "dependencies": [
+      "arena-open"
+    ],
+    "tags": [
+      "Creaciones originales",
+      "Postgame",
+      "Monster Arena"
+    ],
+    "defaultState": "pending"
+  },
+  {
+    "id": "arena-catastrophe",
+    "phase": "Postgame",
+    "zone": "Monster Arena",
+    "category": "Creaciones originales",
+    "title": "Derrotar a Catastrophe",
+    "detail": "Desbloqueo: Desbloquea 6 creaciones de zona. Recompensa inicial: Door to Tomorrow ×99. Estrategia: Rompe la coraza y evita estados; desbloquea material de Overdrive→AP.",
+    "dependsOn": [
+      "arena-open"
+    ],
+    "chapter": 17,
+    "level": 2,
+    "counts": true,
+    "museum": "required",
+    "availabilityChapter": 17,
+    "recommendedChapter": 17,
+    "whyNow": "Coincide con la ruta óptima y permite combinarlo con los objetivos de esta zona.",
+    "advanceWhen": "Puedes posponerla si queda marcada y no bloquea una dependencia inmediata.",
+    "sources": [
+      "https://jegged.com/Games/Final-Fantasy-X/Monster-Arena/",
+      "https://www.eliteguias.com/guias/f/ff10/final-fantasy-x-p146.php"
+    ],
+    "versionNote": "La versión Switch 2 incluye alta velocidad, ausencia de encuentros y otras opciones oficiales. Esta ruta está diseñada para jugar sin activarlas, conservando la experiencia International/HD.",
+    "semanticKey": "arena-catastrophe",
+    "region": "Postgame",
+    "subzone": "Monster Arena",
+    "screen": "Monster Arena",
+    "order": 500,
+    "exitGroup": "17-Monster Arena",
+    "exitRisk": "none",
+    "description": "Desbloqueo: Desbloquea 6 creaciones de zona. Recompensa inicial: Door to Tomorrow ×99. Estrategia: Rompe la coraza y evita estados; desbloquea material de Overdrive→AP.",
+    "chapterId": 17,
+    "countsForCompletion": true,
+    "missableStatus": "none",
+    "dependencies": [
+      "arena-open"
+    ],
+    "tags": [
+      "Creaciones originales",
+      "Postgame",
+      "Monster Arena"
+    ],
+    "defaultState": "pending"
+  },
+  {
+    "id": "arena-th-uban",
+    "phase": "Postgame",
+    "zone": "Monster Arena",
+    "category": "Creaciones originales",
+    "title": "Derrotar a Th’uban",
+    "detail": "Desbloqueo: Desbloquea 6 creaciones de especie. Recompensa inicial: Gambler’s Spirit ×99. Estrategia: Disipa y usa armadura endgame; su aliento elimina protecciones.",
+    "dependsOn": [
+      "arena-open"
+    ],
+    "chapter": 17,
+    "level": 2,
+    "counts": true,
+    "museum": "required",
+    "availabilityChapter": 17,
+    "recommendedChapter": 17,
+    "whyNow": "Coincide con la ruta óptima y permite combinarlo con los objetivos de esta zona.",
+    "advanceWhen": "Puedes posponerla si queda marcada y no bloquea una dependencia inmediata.",
+    "sources": [
+      "https://jegged.com/Games/Final-Fantasy-X/Monster-Arena/",
+      "https://www.eliteguias.com/guias/f/ff10/final-fantasy-x-p146.php"
+    ],
+    "versionNote": "La versión Switch 2 incluye alta velocidad, ausencia de encuentros y otras opciones oficiales. Esta ruta está diseñada para jugar sin activarlas, conservando la experiencia International/HD.",
+    "semanticKey": "arena-th-uban",
+    "region": "Postgame",
+    "subzone": "Monster Arena",
+    "screen": "Monster Arena",
+    "order": 500,
+    "exitGroup": "17-Monster Arena",
+    "exitRisk": "none",
+    "description": "Desbloqueo: Desbloquea 6 creaciones de especie. Recompensa inicial: Gambler’s Spirit ×99. Estrategia: Disipa y usa armadura endgame; su aliento elimina protecciones.",
+    "chapterId": 17,
+    "countsForCompletion": true,
+    "missableStatus": "none",
+    "dependencies": [
+      "arena-open"
+    ],
+    "tags": [
+      "Creaciones originales",
+      "Postgame",
+      "Monster Arena"
+    ],
+    "defaultState": "pending"
+  },
+  {
+    "id": "arena-neslug",
+    "phase": "Postgame",
+    "zone": "Monster Arena",
+    "category": "Creaciones originales",
+    "title": "Derrotar a Neslug",
+    "detail": "Desbloqueo: Captura 1 de cada especie capturable. Recompensa inicial: Winning Formula ×99. Estrategia: Ataque Reels o ráfaga multigolpe antes de que regenere dentro de la concha.",
+    "dependsOn": [
+      "arena-open"
+    ],
+    "chapter": 17,
+    "level": 2,
+    "counts": true,
+    "museum": "required",
+    "availabilityChapter": 17,
+    "recommendedChapter": 17,
+    "whyNow": "Coincide con la ruta óptima y permite combinarlo con los objetivos de esta zona.",
+    "advanceWhen": "Puedes posponerla si queda marcada y no bloquea una dependencia inmediata.",
+    "sources": [
+      "https://jegged.com/Games/Final-Fantasy-X/Monster-Arena/",
+      "https://www.eliteguias.com/guias/f/ff10/final-fantasy-x-p146.php"
+    ],
+    "versionNote": "La versión Switch 2 incluye alta velocidad, ausencia de encuentros y otras opciones oficiales. Esta ruta está diseñada para jugar sin activarlas, conservando la experiencia International/HD.",
+    "semanticKey": "arena-neslug",
+    "region": "Postgame",
+    "subzone": "Monster Arena",
+    "screen": "Monster Arena",
+    "order": 500,
+    "exitGroup": "17-Monster Arena",
+    "exitRisk": "none",
+    "description": "Desbloqueo: Captura 1 de cada especie capturable. Recompensa inicial: Winning Formula ×99. Estrategia: Ataque Reels o ráfaga multigolpe antes de que regenere dentro de la concha.",
+    "chapterId": 17,
+    "countsForCompletion": true,
+    "missableStatus": "none",
+    "dependencies": [
+      "arena-open"
+    ],
+    "tags": [
+      "Creaciones originales",
+      "Postgame",
+      "Monster Arena"
+    ],
+    "defaultState": "pending"
+  },
+  {
+    "id": "arena-ultima-buster",
+    "phase": "Postgame",
+    "zone": "Monster Arena",
+    "category": "Creaciones originales",
+    "title": "Derrotar a Ultima Buster",
+    "detail": "Desbloqueo: Captura 5 de cada especie capturable. Recompensa inicial: Dark Matter ×99. Estrategia: Protección contra estados y estadísticas altas; destruye apéndices con multigolpes.",
+    "dependsOn": [
+      "arena-open"
+    ],
+    "chapter": 17,
+    "level": 2,
+    "counts": true,
+    "museum": "required",
+    "availabilityChapter": 17,
+    "recommendedChapter": 17,
+    "whyNow": "Coincide con la ruta óptima y permite combinarlo con los objetivos de esta zona.",
+    "advanceWhen": "Puedes posponerla si queda marcada y no bloquea una dependencia inmediata.",
+    "sources": [
+      "https://jegged.com/Games/Final-Fantasy-X/Monster-Arena/",
+      "https://www.eliteguias.com/guias/f/ff10/final-fantasy-x-p146.php"
+    ],
+    "versionNote": "La versión Switch 2 incluye alta velocidad, ausencia de encuentros y otras opciones oficiales. Esta ruta está diseñada para jugar sin activarlas, conservando la experiencia International/HD.",
+    "semanticKey": "arena-ultima-buster",
+    "region": "Postgame",
+    "subzone": "Monster Arena",
+    "screen": "Monster Arena",
+    "order": 500,
+    "exitGroup": "17-Monster Arena",
+    "exitRisk": "none",
+    "description": "Desbloqueo: Captura 5 de cada especie capturable. Recompensa inicial: Dark Matter ×99. Estrategia: Protección contra estados y estadísticas altas; destruye apéndices con multigolpes.",
+    "chapterId": 17,
+    "countsForCompletion": true,
+    "missableStatus": "none",
+    "dependencies": [
+      "arena-open"
+    ],
+    "tags": [
+      "Creaciones originales",
+      "Postgame",
+      "Monster Arena"
+    ],
+    "defaultState": "pending"
+  },
+  {
+    "id": "arena-shinryu",
+    "phase": "Postgame",
+    "zone": "Monster Arena",
+    "category": "Creaciones originales",
+    "title": "Derrotar a Shinryu",
+    "detail": "Desbloqueo: Captura 2 de Splasher, Achelous y Maelspike. Recompensa inicial: Megalixir ×30. Estrategia: Solo Tidus, Wakka y Rikku; Stoneproof y Attack Reels.",
+    "dependsOn": [
+      "arena-open"
+    ],
+    "chapter": 17,
+    "level": 2,
+    "counts": true,
+    "museum": "required",
+    "availabilityChapter": 17,
+    "recommendedChapter": 17,
+    "whyNow": "Coincide con la ruta óptima y permite combinarlo con los objetivos de esta zona.",
+    "advanceWhen": "Puedes posponerla si queda marcada y no bloquea una dependencia inmediata.",
+    "sources": [
+      "https://jegged.com/Games/Final-Fantasy-X/Monster-Arena/",
+      "https://www.eliteguias.com/guias/f/ff10/final-fantasy-x-p146.php"
+    ],
+    "versionNote": "La versión Switch 2 incluye alta velocidad, ausencia de encuentros y otras opciones oficiales. Esta ruta está diseñada para jugar sin activarlas, conservando la experiencia International/HD.",
+    "semanticKey": "arena-shinryu",
+    "region": "Postgame",
+    "subzone": "Monster Arena",
+    "screen": "Monster Arena",
+    "order": 500,
+    "exitGroup": "17-Monster Arena",
+    "exitRisk": "none",
+    "description": "Desbloqueo: Captura 2 de Splasher, Achelous y Maelspike. Recompensa inicial: Megalixir ×30. Estrategia: Solo Tidus, Wakka y Rikku; Stoneproof y Attack Reels.",
+    "chapterId": 17,
+    "countsForCompletion": true,
+    "missableStatus": "none",
+    "dependencies": [
+      "arena-open"
+    ],
+    "tags": [
+      "Creaciones originales",
+      "Postgame",
+      "Monster Arena"
+    ],
+    "defaultState": "pending"
+  },
+  {
+    "id": "arena-nemesis",
+    "phase": "Postgame",
+    "zone": "Monster Arena",
+    "category": "Creaciones originales",
+    "title": "Derrotar a Nemesis",
+    "detail": "Desbloqueo: Captura 10 de cada especie y derrota todas las demás creaciones. Recompensa inicial: Master Sphere ×10. Estrategia: Quick Hit; invoca un eón antes de Armageddon. Mug evita la contra de Ultima de Steal.",
+    "dependsOn": [
+      "arena-open"
+    ],
+    "chapter": 17,
+    "level": 2,
+    "counts": true,
+    "museum": "required",
+    "availabilityChapter": 17,
+    "recommendedChapter": 17,
+    "whyNow": "Coincide con la ruta óptima y permite combinarlo con los objetivos de esta zona.",
+    "advanceWhen": "Puedes posponerla si queda marcada y no bloquea una dependencia inmediata.",
+    "sources": [
+      "https://jegged.com/Games/Final-Fantasy-X/Monster-Arena/",
+      "https://www.eliteguias.com/guias/f/ff10/final-fantasy-x-p146.php"
+    ],
+    "versionNote": "La versión Switch 2 incluye alta velocidad, ausencia de encuentros y otras opciones oficiales. Esta ruta está diseñada para jugar sin activarlas, conservando la experiencia International/HD.",
+    "semanticKey": "arena-nemesis",
+    "region": "Postgame",
+    "subzone": "Monster Arena",
+    "screen": "Monster Arena",
+    "order": 500,
+    "exitGroup": "17-Monster Arena",
+    "exitRisk": "none",
+    "description": "Desbloqueo: Captura 10 de cada especie y derrota todas las demás creaciones. Recompensa inicial: Master Sphere ×10. Estrategia: Quick Hit; invoca un eón antes de Armageddon. Mug evita la contra de Ultima de Steal.",
+    "chapterId": 17,
+    "countsForCompletion": true,
+    "missableStatus": "none",
+    "dependencies": [
+      "arena-open"
+    ],
+    "tags": [
+      "Creaciones originales",
+      "Postgame",
+      "Monster Arena"
+    ],
+    "defaultState": "pending"
+  }
+]

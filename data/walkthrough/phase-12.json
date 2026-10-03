@@ -1,0 +1,171 @@
+{
+  "phase": 12,
+  "title": "Llanura de la Calma",
+  "lead": "La Llanura de la Calma es el gran mapa abierto donde el juego por fin respira y se llena de contenido opcional: duelos de Belgemine, entrenamiento de chocobos, el templo de Remiem, la apertura de la Monster Arena y el jefe opcional Defender X. También esconde perdibles importantes (registrar a Durren, comprar el Buckler con Contraataque mágico, el Sable oxidado para el arma Celestial de Auron). Es el sitio ideal para farmear antes del tramo final.",
+  "estimatedTime": "60–120 min (con opcionales)",
+  "newMechanics": [
+    "Monster Arena (captura de especies y creaciones)",
+    "Entrenamiento y cría de chocobos",
+    "Templo de Remiem (carrera de chocobo + eones de Belgemine)",
+    "Agencia móvil de O'aka/Rin con equipo clave"
+  ],
+  "gridNote": "En estándar, este es el momento de rellenar rutas con las Esferas de nivel/llave acumuladas y de comprar el Buckler con Contraataque mágico. Si vas a por armas Celestiales, empieza a reunir crestas/sables y el Espejo Celestial.",
+  "sections": [
+    {
+      "id": "calm-exploracion",
+      "area": "Llanura de la Calma · Cofres y perdibles",
+      "map": "calm-route",
+      "body": ["Explora el mapa abierto recogiendo cofres y resolviendo los perdibles antes de liarte con los opcionales."],
+      "objectives": [
+        {
+          "title": "Cofres de la Llanura",
+          "kind": "get",
+          "reward": "2 Vientos del Etéreo · Esfera llave nv.2 · 5.000 y 10.000 guiles",
+          "linkTask": "route-calm-lands-10000-gil",
+          "steps": [
+            "En el cofre noroeste del centro, coge los 2 Vientos del Etéreo.",
+            "Detrás de la tienda del campamento central, abre el cofre de la Esfera llave nv.2.",
+            "En el borde suroeste, abre los dos cofres de guiles (5.000 y 10.000)."
+          ]
+        },
+        {
+          "title": "Compra el Buckler con Contraataque mágico",
+          "kind": "shop",
+          "reward": "Magic Counter Buckler (perdible)",
+          "linkTask": "magic-counter-buckler",
+          "steps": [
+            "Ve a la agencia móvil (O'aka/Rin) de la Llanura.",
+            "Compra el Buckler con Contraataque mágico: es un escudo excelente para el 100 % y es PERDIBLE si no lo adquieres aquí."
+          ]
+        },
+        {
+          "title": "Registra a Durren",
+          "kind": "story",
+          "reward": "Registro de Durren (perdible)",
+          "linkTask": "durren-register",
+          "steps": [
+            "En el desfiladero, habla con Durren para registrarlo ANTES de que desaparezca.",
+            "Es uno de los 15 controles críticos: si no lo registras, se pierde."
+          ],
+          "note": "Perdible permanente: hazlo en esta visita."
+        },
+        {
+          "title": "Sable oxidado (arma Celestial de Auron) y Diccionario XXIII",
+          "kind": "get",
+          "reward": "Sable oxidado + Primer 23",
+          "linkTask": "route-calm-lands-rusty-sword",
+          "steps": [
+            "En el exterior de la caverna (barranco), recoge el Sable oxidado: se usa para desbloquear el Masamune de Auron.",
+            "En el borde noroeste del mapa, coge el Diccionario Al Bhed 23."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "calm-opcionales",
+      "area": "Secretos opcionales · Remiem, chocobos y Arena",
+      "body": ["Aquí se abre el grueso del contenido opcional. No es obligatorio para avanzar, pero sí para el 100 %."],
+      "objectives": [
+        {
+          "title": "Duelo de Belgemine (Llanura)",
+          "kind": "boss",
+          "reward": "30 Esferas de vigor + Alma de eón",
+          "linkTask": "route-calm-lands-belgemine",
+          "steps": [
+            "Acepta el duelo de eón de Belgemine en el centro del mapa.",
+            "Usa tus eones y sus turbos aprovechando debilidades.",
+            "Registra las recompensas (Esferas de vigor y Alma de eón)."
+          ]
+        },
+        {
+          "title": "Abre la Monster Arena",
+          "kind": "story",
+          "reward": "Acceso a la Arena de Monstruos",
+          "linkTask": "arena-open",
+          "steps": ["Habla con el dueño de la Arena de Monstruos para abrirla: es la base de la captura de especies para el postgame."]
+        },
+        {
+          "title": "Entrenamiento de chocobos",
+          "kind": "tip",
+          "reward": "Licencia de chocobo + premios repetibles",
+          "linkTask": "minigame-chocobo-license",
+          "steps": [
+            "Completa las cuatro pruebas del entrenador de chocobos para conseguir la licencia.",
+            "Repite las carreras para premios (Poción X, Megapoción, Éter, Éter turbo).",
+            "La cría de chocobos es la vía hacia la carrera de la playa (arma Celestial de Tidus más adelante)."
+          ]
+        },
+        {
+          "title": "Templo de Remiem (carrera + eones de Belgemine)",
+          "kind": "puzzle",
+          "reward": "Hasta 5 cofres + recompensas de eones + Primer 24",
+          "linkTask": "minigame-remiem-chests",
+          "steps": [
+            "Con un chocobo, entra al templo de Remiem.",
+            "Corre la carrera de Remiem abriendo hasta 5 cofres SIN chocar contra los postes.",
+            "Derrota a los eones de Belgemine para sus recompensas.",
+            "Coge el Diccionario Al Bhed 24 del templo."
+          ],
+          "note": "La carrera de Remiem es exigente; céntrate en no tocar postes para encadenar cofres."
+        }
+      ]
+    },
+    {
+      "id": "calm-defender-salida",
+      "area": "Defender X y salida a Gagazet",
+      "body": ["Cerca de la salida norte, junto a la esfera de guardado, los Guado lanzan el Defender X. Es opcional pero muy rentable en AP."],
+      "objectives": [
+        {
+          "title": "Defender X (opcional)",
+          "kind": "boss",
+          "stat": "64.000 HP · débil: — (Mighty Guard anula elementos) · roba: Lunar Curtain",
+          "linkTask": "boss-defender-x",
+          "intro": "Máquina muy dura pero excelente para AP. Su Mighty Guard anula los cuatro elementos, así que olvídate de la magia elemental.",
+          "steps": [
+            "Auron usa Rotura de armadura y Rotura mental para bajarle defensas físicas y mágicas.",
+            "Tidus lanza Prisa/Prisa total al grupo; Yuna mantiene Escudo (Protect).",
+            "Castiga con físicos fuertes (Auron) y Límites de eón.",
+            "Róbale un Lunar Curtain si quieres; cura sus golpes de área."
+          ]
+        },
+        {
+          "title": "Guarda antes de Monte Gagazet",
+          "kind": "save",
+          "linkTask": "route-save-before-gagazet",
+          "steps": ["Tras Defender X, en la salida norte, guarda antes de subir a Monte Gagazet."]
+        }
+      ]
+    }
+  ],
+  "checklistTitle": "CHECKLIST ANTES DE MONTE GAGAZET",
+  "checklist": [
+    "Cofres de la Llanura (Vientos del Etéreo, Esfera llave nv.2, 5.000 y 10.000 guiles)",
+    "Buckler con Contraataque mágico comprado (perdible)",
+    "Durren registrado (perdible)",
+    "Sable oxidado recogido (arma Celestial de Auron)",
+    "Diccionarios Al Bhed 23 y 24",
+    "Monster Arena abierta",
+    "Duelo de Belgemine + entrenamiento de chocobos (opcional)",
+    "Carrera de Remiem y eones de Belgemine (opcional)",
+    "Defender X derrotado (opcional)",
+    "Guardado antes de Gagazet"
+  ],
+  "bosses": [],
+  "farming": [
+    "La Llanura es EL sitio para farmear AP: Defender X y las creaciones tempranas de la Arena dan mucho.",
+    "Empieza a montar armas Celestiales aquí (Espejo, Sable oxidado de Auron, cría de chocobos para Tidus).",
+    "Rellena la rejilla con las Esferas de nivel/llave acumuladas antes del tramo final."
+  ],
+  "altRoutes": [
+    "Puedes saltarte casi todo el contenido opcional y avanzar, pero para el 100 % Remiem, chocobos y la Arena son obligatorios tarde o temprano.",
+    "Si vas de velocidad, al menos coge Durren, el Buckler y el Sable oxidado antes de irte: son perdibles/clave."
+  ],
+  "versionNotes": [
+    "Contenido International/HD idéntico en Switch 2.",
+    "La Monster Arena y sus creaciones son la base del postgame en todas las versiones."
+  ],
+  "community": [
+    "Perdibles nº1 de la Llanura según la comunidad: Durren y el Buckler con Contraataque mágico. Ambos permanentes.",
+    "Contra Defender X: Rotura de armadura/mental + físicos; su Mighty Guard hace inútil la magia elemental."
+  ]
+}

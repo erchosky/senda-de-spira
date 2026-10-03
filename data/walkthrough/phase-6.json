@@ -1,0 +1,173 @@
+{
+  "phase": 6,
+  "title": "Rocas Hongo y Djose",
+  "lead": "Bajas por el precipicio de Rocas Hongo hasta la Operación contra Sinh, con el combate serio de Sinspawn Gui, y luego cruzas el Camino de Djose hasta su templo, donde consigues a Ixion y el cofre de destrucción de Djose (otro de los 6 para Ánima). Muchos cofres de una sola vez y un Claustro con puzle de rayos.",
+  "estimatedTime": "55–80 min",
+  "newMechanics": [
+    "Jefe multiparte (Sinspawn Gui: brazos, cabeza y cuerpo)",
+    "Claustro de Djose (puzle de esferas y foso de rayos)",
+    "Ixion y su turbo Martillo de Thor"
+  ],
+  "gridNote": "En estándar, lleva armas con Penetración para Auron/Kimahri (el cuerpo de Gui se aguanta mejor con perforación). Ixion añade un pegador de rayo útil de aquí en adelante.",
+  "sections": [
+    {
+      "id": "mushroom-precipicio",
+      "area": "Rocas Hongo · Senda del precipicio",
+      "map": "mushroom-route",
+      "body": ["Desciende por los elevadores y plataformas recogiendo todo. Casi todo es de una sola vez."],
+      "objectives": [
+        {
+          "title": "Regalos de los soldados y cofres de la senda",
+          "kind": "get",
+          "reward": "Éteres · Ultrapociones · 1.000 guiles · 10 Pociones · Panacea",
+          "linkTask": "route-mushroom-1000-gil",
+          "steps": [
+            "Habla con los soldados de la entrada para recibir Éter y Ultrapociones.",
+            "Baja al primer elevador y recoge la Ultrapoción previa.",
+            "En la plataforma intermedia abre el cofre de 1.000 guiles y coge las 10 Pociones cercanas.",
+            "Explora los desvíos 1 y 2 para la Panacea y la Ultrapoción."
+          ]
+        },
+        {
+          "title": "Brazalete tranquilo (armadura anti-estado)",
+          "kind": "get",
+          "reward": "Brazalete tranquilo",
+          "linkTask": "route-mushroom-serene-armlet",
+          "steps": ["En el precipicio, baja a la plataforma inferior y abre el cofre con el Brazalete tranquilo."]
+        },
+        {
+          "title": "Puesto de mando: Megapoción y Protector tranquilo",
+          "kind": "get",
+          "reward": "Megapoción · Protector tranquilo",
+          "linkTask": "route-mushroom-mega-potion",
+          "steps": [
+            "Junto a Yuna y Lulu, abre el cofre con la Megapoción.",
+            "Al fondo de la pantalla, abre el cofre con el Protector tranquilo.",
+            "Coge también el Diccionario Al Bhed 10 de la zona."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "mushroom-operacion-gui",
+      "area": "La Operación Mi'ihen · Sinspawn Gui",
+      "body": ["Antes de la Operación se te plantea una decisión con Gatta/Luzzu; regístrala. Después llega el combate contra Sinspawn Gui."],
+      "objectives": [
+        {
+          "title": "Decisión Gatta / Luzzu",
+          "kind": "story",
+          "linkTask": "route-mushroom-gatta-choice",
+          "steps": ["Elige a quién envías; registra tu decisión (afecta a una escena posterior, no bloquea contenido)."]
+        },
+        {
+          "title": "Sinspawn Gui",
+          "kind": "boss",
+          "stat": "Cuerpo ≈12.000 · Cabeza ≈3.000 · Brazos ≈2.000 c/u",
+          "linkTask": "boss-sinspawn-gui",
+          "intro": "Combate multiparte en dos actos. Los brazos y la cabeza permiten sus mejores ataques y magia; el cuerpo aguanta mucho.",
+          "steps": [
+            "Destruye primero los DOS brazos: reducen tu defensa y pegan fuerte.",
+            "Elimina la cabeza: es la que lanza magia (incluida Demi/Veneno).",
+            "Con brazos y cabeza fuera, concentra el daño en el cuerpo con Auron/Kimahri (penetración) y magia.",
+            "Cura los golpes de área; el turbo de Valefor/Ifrit ayuda a romper el cuerpo.",
+            "Segundo acto: Gui vuelve más débil apoyado por cañones; mantén la presión y remátalo antes de que se recupere."
+          ],
+          "note": "Los brazos dan Esferas de habilidad y el cuerpo Esferas de fuerza."
+        },
+        {
+          "title": "Tras la Operación",
+          "kind": "get",
+          "reward": "Ultrapoción",
+          "linkTask": "route-mushroom-aftermath-hi-potion",
+          "steps": ["Después de las escenas de la Operación, abre el cofre con la Ultrapoción antes de seguir."]
+        }
+      ]
+    },
+    {
+      "id": "djose-camino",
+      "area": "Camino de Djose",
+      "body": ["Cruza hacia el templo recogiendo cofres y regalos de los peregrinos. Todo de una sola vez."],
+      "objectives": [
+        {
+          "title": "Cofres y regalos del camino",
+          "kind": "get",
+          "reward": "Cambiazo · 2 Colas de fénix · Anillo de oro · Acero variable · Aro luminoso · 4 Esferas de habilidad",
+          "linkTask": "route-djose-ability-spheres",
+          "steps": [
+            "Abre el cofre de Cambiazo tras la Operación y el de 2 Colas de fénix del primer tramo.",
+            "Habla con los peregrinos para recibir Anillo de oro, Éter, Ultrapoción, Megapoción y Acero variable.",
+            "En el desvío lateral, abre el cofre del Aro luminoso.",
+            "En las ruinas, abre el cofre de 4 Esferas de habilidad.",
+            "Coge el Diccionario Al Bhed 11 del camino."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "djose-templo",
+      "area": "Templo de Djose · Claustro, Ixion y destrucción",
+      "body": ["En el exterior y el vestíbulo hay más cofres (4.000 guiles, Panacea, Omnifénix). Guarda antes del Claustro."],
+      "objectives": [
+        {
+          "title": "Resolver el Claustro y el cofre de destrucción",
+          "kind": "puzzle",
+          "reward": "Cofre de destrucción de Djose (4.º para Ánima)",
+          "linkTask": "djose-destruction",
+          "steps": [
+            "Coge las Esferas de Djose y colócalas en los huecos de la pared este.",
+            "Empuja el pedestal con una Esfera de Djose bajo el pedestal invertido: sobrecarga la esfera.",
+            "Inserta la Esfera de Djose sobrecargada en el hueco a la derecha de la puerta central: se abre la sala con el foso de rayos.",
+            "Retira las dos Esferas de Djose de la pared este y ponlas ambas en el pedestal.",
+            "Ve al extremo oeste y pisa el interruptor para devolver el pedestal al centro.",
+            "Empuja el pedestal con las dos esferas hacia el foso: se convierte en plataforma para cruzar los rayos.",
+            "Empuja el pedestal al otro lado para activar el 'iris' del símbolo del suelo.",
+            "Vuelve saltando y usa el interruptor oeste para sacar el pedestal del foso.",
+            "Coge las Esferas de Djose de ambos lados del pedestal, vuelve a la primera sala y colócalas en los huecos laterales: activa las 'alas' del símbolo.",
+            "Pasa la Esfera sobrecargada del hueco derecho de la puerta al hueco izquierdo: el símbolo completo convierte el pedestal en ascensor.",
+            "Sube; en el nivel superior, pulsa en los cinco pedestales para activar los radios del techo y abrir el cofre de destrucción."
+          ],
+          "note": "Es el 4.º de los 6 cofres de destrucción necesarios para Ánima."
+        },
+        {
+          "title": "Obtén a Ixion",
+          "kind": "story",
+          "reward": "Ixion + turbo Martillo de Thor",
+          "linkTask": "aeon-ixion",
+          "steps": ["Completa el Claustro y entra en la cámara: Yuna consigue a Ixion."]
+        },
+        {
+          "title": "Salida del templo",
+          "kind": "get",
+          "reward": "Alabarda · 10 Pociones · 2 Ultrapociones",
+          "linkTask": "route-djose-halberd",
+          "steps": ["En el puente de salida, recibe la Alabarda, 10 Pociones y 2 Ultrapociones antes de continuar."]
+        }
+      ]
+    }
+  ],
+  "checklistTitle": "CHECKLIST ANTES DE CRUZAR EL RÍO DE LA LUNA",
+  "checklist": [
+    "Cofres y regalos de Rocas Hongo (soldados, precipicio, puesto de mando)",
+    "Brazalete tranquilo y Protector tranquilo",
+    "Decisión Gatta/Luzzu registrada",
+    "Sinspawn Gui derrotado",
+    "Diccionarios Al Bhed 10 y 11",
+    "Cofres y regalos del Camino de Djose (incl. 4 Esferas de habilidad)",
+    "Cofre de destrucción de Djose (4.º para Ánima)",
+    "Ixion conseguido",
+    "Alabarda, 10 Pociones y 2 Ultrapociones de la salida"
+  ],
+  "bosses": [],
+  "farming": [
+    "Región Rocas Hongo: varias especies capturables (Raptor, Gandarewa, Flan eléctrico, Elemento rojo, Lamashtu, Funguar, Garuda): vuelve con armas de Captura.",
+    "Las 4 Esferas de habilidad del camino aceleran la personalización del tablero estándar."
+  ],
+  "versionNotes": [
+    "Contenido International/HD idéntico en Switch 2.",
+    "El cofre de destrucción de Djose forma parte del requisito de Ánima en todas las versiones."
+  ],
+  "community": [
+    "Contra Sinspawn Gui, el consenso es claro: brazos y cabeza primero, cuerpo después. Ir a por el cuerpo de inicio alarga muchísimo el combate.",
+    "No cruces a Djose sin el Brazalete/Protector tranquilo: son de las mejores armaduras anti-estado tempranas."
+  ]
+}

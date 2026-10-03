@@ -1,0 +1,874 @@
+[
+  {
+    "id": "qactuar-stones",
+    "phase": "Llanura de los Rayos",
+    "zone": "Llanura de los Rayos",
+    "category": "Minijuegos",
+    "title": "Activar las piedras Qactuar",
+    "detail": "Reza ante tres piedras brillantes para habilitar el fantasma que conduce al cofre de Spirit Lance más adelante.",
+    "chapter": 8,
+    "counts": true,
+    "museum": "required",
+    "availabilityChapter": 8,
+    "recommendedChapter": 8,
+    "whyNow": "Coincide con la ruta óptima y permite combinarlo con los objetivos de esta zona.",
+    "advanceWhen": "Puedes posponerla si queda marcada y no bloquea una dependencia inmediata.",
+    "sources": [
+      "https://jegged.com/Games/Final-Fantasy-X/Walkthrough/16-Thunder-Plains.html",
+      "https://www.eliteguias.com/guias/f/ff10/final-fantasy-x-p16.php"
+    ],
+    "versionNote": "La versión Switch 2 incluye alta velocidad, ausencia de encuentros y otras opciones oficiales. Esta ruta está diseñada para jugar sin activarlas, conservando la experiencia International/HD.",
+    "semanticKey": "qactuar-stones",
+    "region": "Llanura de los Rayos",
+    "subzone": "Llanura de los Rayos",
+    "screen": "Llanura de los Rayos",
+    "order": 500,
+    "exitGroup": "8-Llanura de los Rayos",
+    "exitRisk": "none",
+    "description": "Reza ante tres piedras brillantes para habilitar el fantasma que conduce al cofre de Spirit Lance más adelante.",
+    "chapterId": 8,
+    "countsForCompletion": true,
+    "missableStatus": "none",
+    "dependencies": [],
+    "tags": [
+      "Minijuegos",
+      "Llanura de los Rayos"
+    ],
+    "defaultState": "pending"
+  },
+  {
+    "id": "minigame-chocobo-license",
+    "phase": "Secundarias",
+    "zone": "Llanura de la Calma",
+    "category": "Minijuegos",
+    "title": "Entrenamiento de chocobo: completar las cuatro pruebas",
+    "detail": "Completa las cuatro pruebas y registra sus primeros premios antes de repetirlas: Elixir, Esfera llave nv. 1, Esfera llave nv. 2 y Esfera llave nv. 3. La carrera final abre el acceso a Caladbolg; el tiempo 0:00 conserva su tarea de emblema.",
+    "chapter": 12,
+    "availabilityChapter": 12,
+    "recommendedChapter": 12,
+    "level": 0,
+    "counts": true,
+    "museum": "required",
+    "whyNow": "Coincide con la ruta óptima y permite combinarlo con los objetivos de esta zona.",
+    "advanceWhen": "Puedes posponerla si queda marcada y no bloquea una dependencia inmediata.",
+    "sources": [
+      "https://jegged.com/Games/Final-Fantasy-X/Walkthrough/25-The-Calm-Lands.html",
+      "https://www.eliteguias.com/guias/f/ff10/final-fantasy-x-p28.php"
+    ],
+    "versionNote": "La versión Switch 2 incluye alta velocidad, ausencia de encuentros y otras opciones oficiales. Esta ruta está diseñada para jugar sin activarlas, conservando la experiencia International/HD.",
+    "semanticKey": "minigame-chocobo-license",
+    "region": "Secundarias",
+    "subzone": "Llanura de la Calma",
+    "screen": "Llanura de la Calma",
+    "order": 500,
+    "exitGroup": "12-Llanura de la Calma",
+    "exitRisk": "none",
+    "description": "Completa las cuatro pruebas, sus primeros premios y el acceso a Caladbolg.",
+    "chapterId": 12,
+    "countsForCompletion": true,
+    "missableStatus": "none",
+    "dependencies": [],
+    "tags": [
+      "Minijuegos",
+      "Secundarias",
+      "Llanura de la Calma"
+    ],
+    "defaultState": "pending"
+  },
+  {
+    "id": "minigame-remiem-chests",
+    "phase": "Secundarias",
+    "zone": "Templo de Remiem",
+    "category": "Minijuegos",
+    "title": "Carrera de Remiem: abrir hasta cinco cofres sin tocar postes",
+    "detail": "Premios únicos; no es requisito de arma, pero sí objetivo de completitud.",
+    "chapter": 12,
+    "availabilityChapter": 12,
+    "recommendedChapter": 17,
+    "level": 0,
+    "counts": false,
+    "museum": "repeatable",
+    "whyNow": "Coincide con la ruta óptima y permite combinarlo con los objetivos de esta zona.",
+    "advanceWhen": "Puedes posponerla si queda marcada y no bloquea una dependencia inmediata.",
+    "sources": [
+      "https://jegged.com/Games/Final-Fantasy-X/Walkthrough/25-The-Calm-Lands.html",
+      "https://www.eliteguias.com/guias/f/ff10/final-fantasy-x-p28.php"
+    ],
+    "versionNote": "La versión Switch 2 incluye alta velocidad, ausencia de encuentros y otras opciones oficiales. Esta ruta está diseñada para jugar sin activarlas, conservando la experiencia International/HD.",
+    "semanticKey": "minigame-remiem-chests",
+    "region": "Secundarias",
+    "subzone": "Templo de Remiem",
+    "screen": "Templo de Remiem",
+    "order": 500,
+    "exitGroup": "12-Templo de Remiem",
+    "exitRisk": "none",
+    "description": "Premios únicos; no es requisito de arma, pero sí objetivo de completitud.",
+    "chapterId": 12,
+    "countsForCompletion": false,
+    "missableStatus": "none",
+    "dependencies": [],
+    "tags": [
+      "Minijuegos",
+      "Secundarias",
+      "Templo de Remiem"
+    ],
+    "defaultState": "pending"
+  },
+  {
+    "id": "minigame-butterflies-1",
+    "phase": "Secundarias",
+    "zone": "Bosque de Macalania",
+    "category": "Minijuegos",
+    "title": "Caza de mariposas: primer circuito",
+    "detail": "Prepara el recorrido y cofres.",
+    "chapter": 9,
+    "availabilityChapter": 9,
+    "recommendedChapter": 9,
+    "level": 0,
+    "counts": true,
+    "museum": "required",
+    "whyNow": "Coincide con la ruta óptima y permite combinarlo con los objetivos de esta zona.",
+    "advanceWhen": "Puedes posponerla si queda marcada y no bloquea una dependencia inmediata.",
+    "sources": [
+      "https://jegged.com/Games/Final-Fantasy-X/Walkthrough/18-Lake-Macalania.html",
+      "https://www.eliteguias.com/guias/f/ff10/final-fantasy-x-p18.php"
+    ],
+    "versionNote": "La versión Switch 2 incluye alta velocidad, ausencia de encuentros y otras opciones oficiales. Esta ruta está diseñada para jugar sin activarlas, conservando la experiencia International/HD.",
+    "semanticKey": "minigame-butterflies-1",
+    "region": "Secundarias",
+    "subzone": "Bosque de Macalania",
+    "screen": "Bosque de Macalania",
+    "order": 500,
+    "exitGroup": "9-Bosque de Macalania",
+    "exitRisk": "none",
+    "description": "Prepara el recorrido y cofres.",
+    "chapterId": 9,
+    "countsForCompletion": true,
+    "missableStatus": "none",
+    "dependencies": [],
+    "tags": [
+      "Minijuegos",
+      "Secundarias",
+      "Bosque de Macalania"
+    ],
+    "defaultState": "pending"
+  },
+  {
+    "id": "minigame-cactuar-village",
+    "phase": "Secundarias",
+    "zone": "Bikanel",
+    "category": "Minijuegos",
+    "title": "Completar los diez guardianes de la Aldea Cactilio",
+    "detail": "Venus Sigil y cofres según rendimiento.",
+    "chapter": 17,
+    "availabilityChapter": 17,
+    "recommendedChapter": 17,
+    "level": 0,
+    "counts": false,
+    "museum": "repeatable",
+    "whyNow": "Coincide con la ruta óptima y permite combinarlo con los objetivos de esta zona.",
+    "advanceWhen": "Puedes posponerla si queda marcada y no bloquea una dependencia inmediata.",
+    "sources": [
+      "https://jegged.com/Games/Final-Fantasy-X/Walkthrough/30-Final-Preparations-and-Endgame-Side-Quests.html",
+      "https://gamefaqs.gamespot.com/pc/190170-final-fantasy-x-x-2-hd-remaster/faqs/79145/exploring-spira"
+    ],
+    "versionNote": "La versión Switch 2 incluye alta velocidad, ausencia de encuentros y otras opciones oficiales. Esta ruta está diseñada para jugar sin activarlas, conservando la experiencia International/HD.",
+    "semanticKey": "minigame-cactuar-village",
+    "region": "Secundarias",
+    "subzone": "Bikanel",
+    "screen": "Bikanel",
+    "order": 500,
+    "exitGroup": "17-Bikanel",
+    "exitRisk": "none",
+    "description": "Venus Sigil y cofres según rendimiento.",
+    "chapterId": 17,
+    "countsForCompletion": false,
+    "missableStatus": "none",
+    "dependencies": [],
+    "tags": [
+      "Minijuegos",
+      "Secundarias",
+      "Bikanel"
+    ],
+    "defaultState": "pending"
+  },
+  {
+    "id": "minigame-belgemine-all",
+    "phase": "Secundarias",
+    "zone": "Templo de Remiem",
+    "category": "Minijuegos",
+    "title": "Derrotar todos los eones de Belgemine",
+    "detail": "Flower Scepter y Moon Sigil; despedirla al final.",
+    "chapter": 12,
+    "availabilityChapter": 12,
+    "recommendedChapter": 17,
+    "level": 1,
+    "counts": false,
+    "museum": "repeatable",
+    "whyNow": "Coincide con la ruta óptima y permite combinarlo con los objetivos de esta zona.",
+    "advanceWhen": "Puedes posponerla si queda marcada y no bloquea una dependencia inmediata.",
+    "sources": [
+      "https://jegged.com/Games/Final-Fantasy-X/Walkthrough/25-The-Calm-Lands.html",
+      "https://www.eliteguias.com/guias/f/ff10/final-fantasy-x-p28.php"
+    ],
+    "versionNote": "La versión Switch 2 incluye alta velocidad, ausencia de encuentros y otras opciones oficiales. Esta ruta está diseñada para jugar sin activarlas, conservando la experiencia International/HD.",
+    "semanticKey": "minigame-belgemine-all",
+    "region": "Secundarias",
+    "subzone": "Templo de Remiem",
+    "screen": "Templo de Remiem",
+    "order": 500,
+    "exitGroup": "12-Templo de Remiem",
+    "exitRisk": "none",
+    "description": "Flower Scepter y Moon Sigil; despedirla al final.",
+    "chapterId": 12,
+    "countsForCompletion": false,
+    "missableStatus": "none",
+    "dependencies": [],
+    "tags": [
+      "Minijuegos",
+      "Secundarias",
+      "Templo de Remiem"
+    ],
+    "defaultState": "pending"
+  },
+  {
+    "id": "cactuar-1",
+    "phase": "Postgame",
+    "zone": "Bikanel",
+    "category": "Minijuegos",
+    "title": "Guardián cactilio 1/10 · Tomay",
+    "detail": "Tomay está junto a la esfera de guardado del Oasis. Completa su prueba y devuelve la esfera al valle.",
+    "chapter": 17,
+    "counts": true,
+    "museum": "required",
+    "availabilityChapter": 17,
+    "recommendedChapter": 17,
+    "whyNow": "Coincide con la ruta óptima y permite combinarlo con los objetivos de esta zona.",
+    "advanceWhen": "Puedes posponerla si queda marcada y no bloquea una dependencia inmediata.",
+    "sources": [
+      "https://jegged.com/Games/Final-Fantasy-X/Walkthrough/30-Final-Preparations-and-Endgame-Side-Quests.html",
+      "https://gamefaqs.gamespot.com/pc/190170-final-fantasy-x-x-2-hd-remaster/faqs/79145/exploring-spira"
+    ],
+    "versionNote": "La versión Switch 2 incluye alta velocidad, ausencia de encuentros y otras opciones oficiales. Esta ruta está diseñada para jugar sin activarlas, conservando la experiencia International/HD.",
+    "semanticKey": "cactuar-1",
+    "region": "Postgame",
+    "subzone": "Bikanel",
+    "screen": "Bikanel",
+    "order": 500,
+    "exitGroup": "17-Bikanel",
+    "exitRisk": "none",
+    "description": "Oasis: encuentra a Tomay junto a la esfera de guardado.",
+    "chapterId": 17,
+    "countsForCompletion": true,
+    "missableStatus": "none",
+    "dependencies": [],
+    "tags": [
+      "Minijuegos",
+      "Postgame",
+      "Bikanel"
+    ],
+    "defaultState": "pending"
+  },
+  {
+    "id": "cactuar-2",
+    "phase": "Postgame",
+    "zone": "Bikanel",
+    "category": "Minijuegos",
+    "title": "Guardián cactilio 2/10 · Rovivea",
+    "detail": "Rovivea está en el extremo noroeste de Sanubia Este. Completa su prueba y devuelve la esfera.",
+    "chapter": 17,
+    "dependsOn": [
+      "cactuar-1"
+    ],
+    "counts": true,
+    "museum": "required",
+    "availabilityChapter": 17,
+    "recommendedChapter": 17,
+    "whyNow": "Coincide con la ruta óptima y permite combinarlo con los objetivos de esta zona.",
+    "advanceWhen": "Puedes posponerla si queda marcada y no bloquea una dependencia inmediata.",
+    "sources": [
+      "https://jegged.com/Games/Final-Fantasy-X/Walkthrough/30-Final-Preparations-and-Endgame-Side-Quests.html",
+      "https://gamefaqs.gamespot.com/pc/190170-final-fantasy-x-x-2-hd-remaster/faqs/79145/exploring-spira"
+    ],
+    "versionNote": "La versión Switch 2 incluye alta velocidad, ausencia de encuentros y otras opciones oficiales. Esta ruta está diseñada para jugar sin activarlas, conservando la experiencia International/HD.",
+    "semanticKey": "cactuar-2",
+    "region": "Postgame",
+    "subzone": "Bikanel",
+    "screen": "Bikanel",
+    "order": 500,
+    "exitGroup": "17-Bikanel",
+    "exitRisk": "none",
+    "description": "Sanubia Este: encuentra a Rovivea en el extremo noroeste.",
+    "chapterId": 17,
+    "countsForCompletion": true,
+    "missableStatus": "none",
+    "dependencies": [
+      "cactuar-1"
+    ],
+    "tags": [
+      "Minijuegos",
+      "Postgame",
+      "Bikanel"
+    ],
+    "defaultState": "pending"
+  },
+  {
+    "id": "cactuar-3",
+    "phase": "Postgame",
+    "zone": "Bikanel",
+    "category": "Minijuegos",
+    "title": "Guardián cactilio 3/10 · Chava",
+    "detail": "Chava se esconde en Sanubia Oeste, examinando el cartel de «20 % de descuento». Completa su prueba y devuelve la esfera.",
+    "chapter": 17,
+    "dependsOn": [
+      "cactuar-2"
+    ],
+    "counts": true,
+    "museum": "required",
+    "availabilityChapter": 17,
+    "recommendedChapter": 17,
+    "whyNow": "Coincide con la ruta óptima y permite combinarlo con los objetivos de esta zona.",
+    "advanceWhen": "Puedes posponerla si queda marcada y no bloquea una dependencia inmediata.",
+    "sources": [
+      "https://jegged.com/Games/Final-Fantasy-X/Walkthrough/30-Final-Preparations-and-Endgame-Side-Quests.html",
+      "https://gamefaqs.gamespot.com/pc/190170-final-fantasy-x-x-2-hd-remaster/faqs/79145/exploring-spira"
+    ],
+    "versionNote": "La versión Switch 2 incluye alta velocidad, ausencia de encuentros y otras opciones oficiales. Esta ruta está diseñada para jugar sin activarlas, conservando la experiencia International/HD.",
+    "semanticKey": "cactuar-3",
+    "region": "Postgame",
+    "subzone": "Bikanel",
+    "screen": "Bikanel",
+    "order": 500,
+    "exitGroup": "17-Bikanel",
+    "exitRisk": "none",
+    "description": "Sanubia Oeste: examina el cartel del 20 % para encontrar a Chava.",
+    "chapterId": 17,
+    "countsForCompletion": true,
+    "missableStatus": "none",
+    "dependencies": [
+      "cactuar-2"
+    ],
+    "tags": [
+      "Minijuegos",
+      "Postgame",
+      "Bikanel"
+    ],
+    "defaultState": "pending"
+  },
+  {
+    "id": "cactuar-4",
+    "phase": "Postgame",
+    "zone": "Bikanel",
+    "category": "Minijuegos",
+    "title": "Guardián cactilio 4/10 · Alek",
+    "detail": "Alek espera con Aloja en las ruinas del norte de Sanubia Central. Supera la prueba conjunta y devuelve su esfera.",
+    "chapter": 17,
+    "dependsOn": [
+      "cactuar-3"
+    ],
+    "counts": true,
+    "museum": "required",
+    "availabilityChapter": 17,
+    "recommendedChapter": 17,
+    "whyNow": "Coincide con la ruta óptima y permite combinarlo con los objetivos de esta zona.",
+    "advanceWhen": "Puedes posponerla si queda marcada y no bloquea una dependencia inmediata.",
+    "sources": [
+      "https://jegged.com/Games/Final-Fantasy-X/Walkthrough/30-Final-Preparations-and-Endgame-Side-Quests.html",
+      "https://gamefaqs.gamespot.com/pc/190170-final-fantasy-x-x-2-hd-remaster/faqs/79145/exploring-spira"
+    ],
+    "versionNote": "La versión Switch 2 incluye alta velocidad, ausencia de encuentros y otras opciones oficiales. Esta ruta está diseñada para jugar sin activarlas, conservando la experiencia International/HD.",
+    "semanticKey": "cactuar-4",
+    "region": "Postgame",
+    "subzone": "Bikanel",
+    "screen": "Bikanel",
+    "order": 500,
+    "exitGroup": "17-Bikanel",
+    "exitRisk": "none",
+    "description": "Sanubia Central: encuentra a Alek en las ruinas del norte.",
+    "chapterId": 17,
+    "countsForCompletion": true,
+    "missableStatus": "none",
+    "dependencies": [
+      "cactuar-3"
+    ],
+    "tags": [
+      "Minijuegos",
+      "Postgame",
+      "Bikanel"
+    ],
+    "defaultState": "pending"
+  },
+  {
+    "id": "cactuar-5",
+    "phase": "Postgame",
+    "zone": "Bikanel",
+    "category": "Minijuegos",
+    "title": "Guardián cactilio 5/10 · Aloja",
+    "detail": "Aloja aparece junto a Alek en las ruinas del norte de Sanubia Central. Registra a ambos guardianes de la prueba conjunta.",
+    "chapter": 17,
+    "dependsOn": [
+      "cactuar-4"
+    ],
+    "counts": true,
+    "museum": "required",
+    "availabilityChapter": 17,
+    "recommendedChapter": 17,
+    "whyNow": "Coincide con la ruta óptima y permite combinarlo con los objetivos de esta zona.",
+    "advanceWhen": "Puedes posponerla si queda marcada y no bloquea una dependencia inmediata.",
+    "sources": [
+      "https://jegged.com/Games/Final-Fantasy-X/Walkthrough/30-Final-Preparations-and-Endgame-Side-Quests.html",
+      "https://gamefaqs.gamespot.com/pc/190170-final-fantasy-x-x-2-hd-remaster/faqs/79145/exploring-spira"
+    ],
+    "versionNote": "La versión Switch 2 incluye alta velocidad, ausencia de encuentros y otras opciones oficiales. Esta ruta está diseñada para jugar sin activarlas, conservando la experiencia International/HD.",
+    "semanticKey": "cactuar-5",
+    "region": "Postgame",
+    "subzone": "Bikanel",
+    "screen": "Bikanel",
+    "order": 500,
+    "exitGroup": "17-Bikanel",
+    "exitRisk": "none",
+    "description": "Sanubia Central: registra a Aloja junto a Alek.",
+    "chapterId": 17,
+    "countsForCompletion": true,
+    "missableStatus": "none",
+    "dependencies": [
+      "cactuar-4"
+    ],
+    "tags": [
+      "Minijuegos",
+      "Postgame",
+      "Bikanel"
+    ],
+    "defaultState": "pending"
+  },
+  {
+    "id": "cactuar-6",
+    "phase": "Postgame",
+    "zone": "Bikanel",
+    "category": "Minijuegos",
+    "title": "Guardián cactilio 6/10 · Vachella",
+    "detail": "Vachella se oculta bajo la tienda cercana a la esfera de guardado de Sanubia Este. Examínala, completa la prueba y devuelve la esfera.",
+    "chapter": 17,
+    "dependsOn": [
+      "cactuar-5"
+    ],
+    "counts": true,
+    "museum": "required",
+    "availabilityChapter": 17,
+    "recommendedChapter": 17,
+    "whyNow": "Coincide con la ruta óptima y permite combinarlo con los objetivos de esta zona.",
+    "advanceWhen": "Puedes posponerla si queda marcada y no bloquea una dependencia inmediata.",
+    "sources": [
+      "https://jegged.com/Games/Final-Fantasy-X/Walkthrough/30-Final-Preparations-and-Endgame-Side-Quests.html",
+      "https://gamefaqs.gamespot.com/pc/190170-final-fantasy-x-x-2-hd-remaster/faqs/79145/exploring-spira"
+    ],
+    "versionNote": "La versión Switch 2 incluye alta velocidad, ausencia de encuentros y otras opciones oficiales. Esta ruta está diseñada para jugar sin activarlas, conservando la experiencia International/HD.",
+    "semanticKey": "cactuar-6",
+    "region": "Postgame",
+    "subzone": "Bikanel",
+    "screen": "Bikanel",
+    "order": 500,
+    "exitGroup": "17-Bikanel",
+    "exitRisk": "none",
+    "description": "Sanubia Este: examina la tienda junto a la esfera de guardado.",
+    "chapterId": 17,
+    "countsForCompletion": true,
+    "missableStatus": "none",
+    "dependencies": [
+      "cactuar-5"
+    ],
+    "tags": [
+      "Minijuegos",
+      "Postgame",
+      "Bikanel"
+    ],
+    "defaultState": "pending"
+  },
+  {
+    "id": "cactuar-7",
+    "phase": "Postgame",
+    "zone": "Bikanel",
+    "category": "Minijuegos",
+    "title": "Guardián cactilio 7/10 · Robeya",
+    "detail": "Robeya está dentro del cofre situado en el extremo oeste de Sanubia Central. Ábrelo, supera la prueba y devuelve la esfera.",
+    "chapter": 17,
+    "dependsOn": [
+      "cactuar-6"
+    ],
+    "counts": true,
+    "museum": "required",
+    "availabilityChapter": 17,
+    "recommendedChapter": 17,
+    "whyNow": "Coincide con la ruta óptima y permite combinarlo con los objetivos de esta zona.",
+    "advanceWhen": "Puedes posponerla si queda marcada y no bloquea una dependencia inmediata.",
+    "sources": [
+      "https://jegged.com/Games/Final-Fantasy-X/Walkthrough/30-Final-Preparations-and-Endgame-Side-Quests.html",
+      "https://gamefaqs.gamespot.com/pc/190170-final-fantasy-x-x-2-hd-remaster/faqs/79145/exploring-spira"
+    ],
+    "versionNote": "La versión Switch 2 incluye alta velocidad, ausencia de encuentros y otras opciones oficiales. Esta ruta está diseñada para jugar sin activarlas, conservando la experiencia International/HD.",
+    "semanticKey": "cactuar-7",
+    "region": "Postgame",
+    "subzone": "Bikanel",
+    "screen": "Bikanel",
+    "order": 500,
+    "exitGroup": "17-Bikanel",
+    "exitRisk": "none",
+    "description": "Sanubia Central: abre el cofre del extremo oeste para encontrar a Robeya.",
+    "chapterId": 17,
+    "countsForCompletion": true,
+    "missableStatus": "none",
+    "dependencies": [
+      "cactuar-6"
+    ],
+    "tags": [
+      "Minijuegos",
+      "Postgame",
+      "Bikanel"
+    ],
+    "defaultState": "pending"
+  },
+  {
+    "id": "cactuar-8",
+    "phase": "Postgame",
+    "zone": "Bikanel",
+    "category": "Minijuegos",
+    "title": "Guardián cactilio 8/10 · Isrra",
+    "detail": "Isrra aparece en el remolino de arena de Sanubia Oeste. Sal de la zona y vuelve a entrar si el remolino aún está vacío.",
+    "chapter": 17,
+    "dependsOn": [
+      "cactuar-7"
+    ],
+    "counts": true,
+    "museum": "required",
+    "availabilityChapter": 17,
+    "recommendedChapter": 17,
+    "whyNow": "Coincide con la ruta óptima y permite combinarlo con los objetivos de esta zona.",
+    "advanceWhen": "Puedes posponerla si queda marcada y no bloquea una dependencia inmediata.",
+    "sources": [
+      "https://jegged.com/Games/Final-Fantasy-X/Walkthrough/30-Final-Preparations-and-Endgame-Side-Quests.html",
+      "https://gamefaqs.gamespot.com/pc/190170-final-fantasy-x-x-2-hd-remaster/faqs/79145/exploring-spira"
+    ],
+    "versionNote": "La versión Switch 2 incluye alta velocidad, ausencia de encuentros y otras opciones oficiales. Esta ruta está diseñada para jugar sin activarlas, conservando la experiencia International/HD.",
+    "semanticKey": "cactuar-8",
+    "region": "Postgame",
+    "subzone": "Bikanel",
+    "screen": "Bikanel",
+    "order": 500,
+    "exitGroup": "17-Bikanel",
+    "exitRisk": "none",
+    "description": "Sanubia Oeste: revisa el remolino tras salir y volver a entrar.",
+    "chapterId": 17,
+    "countsForCompletion": true,
+    "missableStatus": "none",
+    "dependencies": [
+      "cactuar-7"
+    ],
+    "tags": [
+      "Minijuegos",
+      "Postgame",
+      "Bikanel"
+    ],
+    "defaultState": "pending"
+  },
+  {
+    "id": "cactuar-9",
+    "phase": "Postgame",
+    "zone": "Bikanel",
+    "category": "Minijuegos",
+    "title": "Guardián cactilio 9/10 · Elio",
+    "detail": "Vuelve al Oasis y avanza al norte para ver la escena de Elio. Después sube a la cubierta exterior de la nave para completar su prueba.",
+    "chapter": 17,
+    "dependsOn": [
+      "cactuar-8"
+    ],
+    "counts": true,
+    "museum": "required",
+    "availabilityChapter": 17,
+    "recommendedChapter": 17,
+    "whyNow": "Coincide con la ruta óptima y permite combinarlo con los objetivos de esta zona.",
+    "advanceWhen": "Puedes posponerla si queda marcada y no bloquea una dependencia inmediata.",
+    "sources": [
+      "https://jegged.com/Games/Final-Fantasy-X/Walkthrough/30-Final-Preparations-and-Endgame-Side-Quests.html",
+      "https://gamefaqs.gamespot.com/pc/190170-final-fantasy-x-x-2-hd-remaster/faqs/79145/exploring-spira"
+    ],
+    "versionNote": "La versión Switch 2 incluye alta velocidad, ausencia de encuentros y otras opciones oficiales. Esta ruta está diseñada para jugar sin activarlas, conservando la experiencia International/HD.",
+    "semanticKey": "cactuar-9",
+    "region": "Postgame",
+    "subzone": "Bikanel",
+    "screen": "Bikanel",
+    "order": 500,
+    "exitGroup": "17-Bikanel",
+    "exitRisk": "none",
+    "description": "Activa a Elio en el Oasis y encuéntralo en la cubierta exterior de la nave.",
+    "chapterId": 17,
+    "countsForCompletion": true,
+    "missableStatus": "none",
+    "dependencies": [
+      "cactuar-8"
+    ],
+    "tags": [
+      "Minijuegos",
+      "Postgame",
+      "Bikanel"
+    ],
+    "defaultState": "pending"
+  },
+  {
+    "id": "cactuar-10",
+    "phase": "Postgame",
+    "zone": "Bikanel",
+    "category": "Minijuegos",
+    "title": "Guardián cactilio 10/10 · Flaile",
+    "detail": "Flaile aparece automáticamente detrás de la roca al devolver la novena esfera. Completa la última prueba. El resultado total determina el cofre: 1–2 éxitos, Poción; 3–6, Elixir; 7–8, Omnielixir; 9–10, Esfera amiga. El Emblema de Venus se obtiene igualmente.",
+    "chapter": 17,
+    "dependsOn": [
+      "cactuar-9"
+    ],
+    "counts": true,
+    "museum": "required",
+    "availabilityChapter": 17,
+    "recommendedChapter": 17,
+    "whyNow": "Coincide con la ruta óptima y permite combinarlo con los objetivos de esta zona.",
+    "advanceWhen": "Puedes posponerla si queda marcada y no bloquea una dependencia inmediata.",
+    "sources": [
+      "https://jegged.com/Games/Final-Fantasy-X/Walkthrough/30-Final-Preparations-and-Endgame-Side-Quests.html",
+      "https://gamefaqs.gamespot.com/pc/190170-final-fantasy-x-x-2-hd-remaster/faqs/79145/exploring-spira"
+    ],
+    "versionNote": "La versión Switch 2 incluye alta velocidad, ausencia de encuentros y otras opciones oficiales. Esta ruta está diseñada para jugar sin activarlas, conservando la experiencia International/HD.",
+    "semanticKey": "cactuar-10",
+    "region": "Postgame",
+    "subzone": "Bikanel",
+    "screen": "Bikanel",
+    "order": 500,
+    "exitGroup": "17-Bikanel",
+    "exitRisk": "none",
+    "description": "Valle de los Cactilios: completa la prueba final de Flaile y cobra el premio por rendimiento.",
+    "chapterId": 17,
+    "countsForCompletion": true,
+    "missableStatus": "none",
+    "dependencies": [
+      "cactuar-9"
+    ],
+    "tags": [
+      "Minijuegos",
+      "Postgame",
+      "Bikanel"
+    ],
+    "defaultState": "pending"
+  },
+  {
+    "id": "remiem-reward-1",
+    "phase": "Secundarias",
+    "zone": "Templo de Remiem",
+    "category": "Minijuegos",
+    "title": "Carrera de Remiem: 1 cofre",
+    "detail": "Gana sin tocar postes tras abrir 1 cofre. Primera recompensa: Elixir.",
+    "chapter": 12,
+    "availabilityChapter": 12,
+    "recommendedChapter": 12,
+    "dependsOn": [
+      "mirror-celestial"
+    ],
+    "museum": "collector",
+    "counts": true,
+    "whyNow": "Coincide con la ruta óptima y permite combinarlo con los objetivos de esta zona.",
+    "advanceWhen": "Puedes posponerla si queda marcada y no bloquea una dependencia inmediata.",
+    "sources": [
+      "https://jegged.com/Games/Final-Fantasy-X/Walkthrough/25-The-Calm-Lands.html",
+      "https://www.eliteguias.com/guias/f/ff10/final-fantasy-x-p28.php"
+    ],
+    "versionNote": "La versión Switch 2 incluye alta velocidad, ausencia de encuentros y otras opciones oficiales. Esta ruta está diseñada para jugar sin activarlas, conservando la experiencia International/HD.",
+    "semanticKey": "remiem-reward-1",
+    "region": "Secundarias",
+    "subzone": "Templo de Remiem",
+    "screen": "Templo de Remiem",
+    "order": 500,
+    "exitGroup": "12-Templo de Remiem",
+    "exitRisk": "none",
+    "description": "Gana sin tocar postes tras abrir 1 cofre. Primera recompensa: Elixir.",
+    "chapterId": 12,
+    "countsForCompletion": true,
+    "missableStatus": "none",
+    "dependencies": [
+      "mirror-celestial"
+    ],
+    "tags": [
+      "Minijuegos",
+      "Secundarias",
+      "Templo de Remiem"
+    ],
+    "defaultState": "pending"
+  },
+  {
+    "id": "remiem-reward-2",
+    "phase": "Secundarias",
+    "zone": "Templo de Remiem",
+    "category": "Minijuegos",
+    "title": "Carrera de Remiem: 2 cofres",
+    "detail": "Gana sin tocar postes tras abrir 2 cofres. Primera recompensa: Megalixir.",
+    "chapter": 12,
+    "availabilityChapter": 12,
+    "recommendedChapter": 12,
+    "dependsOn": [
+      "remiem-reward-1"
+    ],
+    "museum": "collector",
+    "counts": true,
+    "whyNow": "Coincide con la ruta óptima y permite combinarlo con los objetivos de esta zona.",
+    "advanceWhen": "Puedes posponerla si queda marcada y no bloquea una dependencia inmediata.",
+    "sources": [
+      "https://jegged.com/Games/Final-Fantasy-X/Walkthrough/25-The-Calm-Lands.html",
+      "https://www.eliteguias.com/guias/f/ff10/final-fantasy-x-p28.php"
+    ],
+    "versionNote": "La versión Switch 2 incluye alta velocidad, ausencia de encuentros y otras opciones oficiales. Esta ruta está diseñada para jugar sin activarlas, conservando la experiencia International/HD.",
+    "semanticKey": "remiem-reward-2",
+    "region": "Secundarias",
+    "subzone": "Templo de Remiem",
+    "screen": "Templo de Remiem",
+    "order": 500,
+    "exitGroup": "12-Templo de Remiem",
+    "exitRisk": "none",
+    "description": "Gana sin tocar postes tras abrir 2 cofres. Primera recompensa: Megalixir.",
+    "chapterId": 12,
+    "countsForCompletion": true,
+    "missableStatus": "none",
+    "dependencies": [
+      "remiem-reward-1"
+    ],
+    "tags": [
+      "Minijuegos",
+      "Secundarias",
+      "Templo de Remiem"
+    ],
+    "defaultState": "pending"
+  },
+  {
+    "id": "remiem-reward-3",
+    "phase": "Secundarias",
+    "zone": "Templo de Remiem",
+    "category": "Minijuegos",
+    "title": "Carrera de Remiem: 3 cofres",
+    "detail": "Gana sin tocar postes tras abrir 3 cofres. Primera recompensa: Wings to Discovery ×30.",
+    "chapter": 12,
+    "availabilityChapter": 12,
+    "recommendedChapter": 12,
+    "dependsOn": [
+      "remiem-reward-2"
+    ],
+    "museum": "collector",
+    "counts": true,
+    "whyNow": "Coincide con la ruta óptima y permite combinarlo con los objetivos de esta zona.",
+    "advanceWhen": "Puedes posponerla si queda marcada y no bloquea una dependencia inmediata.",
+    "sources": [
+      "https://jegged.com/Games/Final-Fantasy-X/Walkthrough/25-The-Calm-Lands.html",
+      "https://www.eliteguias.com/guias/f/ff10/final-fantasy-x-p28.php"
+    ],
+    "versionNote": "La versión Switch 2 incluye alta velocidad, ausencia de encuentros y otras opciones oficiales. Esta ruta está diseñada para jugar sin activarlas, conservando la experiencia International/HD.",
+    "semanticKey": "remiem-reward-3",
+    "region": "Secundarias",
+    "subzone": "Templo de Remiem",
+    "screen": "Templo de Remiem",
+    "order": 500,
+    "exitGroup": "12-Templo de Remiem",
+    "exitRisk": "none",
+    "description": "Gana sin tocar postes tras abrir 3 cofres. Primera recompensa: Wings to Discovery ×30.",
+    "chapterId": 12,
+    "countsForCompletion": true,
+    "missableStatus": "none",
+    "dependencies": [
+      "remiem-reward-2"
+    ],
+    "tags": [
+      "Minijuegos",
+      "Secundarias",
+      "Templo de Remiem"
+    ],
+    "defaultState": "pending"
+  },
+  {
+    "id": "remiem-reward-4",
+    "phase": "Secundarias",
+    "zone": "Templo de Remiem",
+    "category": "Minijuegos",
+    "title": "Carrera de Remiem: 4 cofres",
+    "detail": "Gana sin tocar postes tras abrir 4 cofres. Primera recompensa: Pendulum ×30.",
+    "chapter": 12,
+    "availabilityChapter": 12,
+    "recommendedChapter": 17,
+    "dependsOn": [
+      "remiem-reward-3"
+    ],
+    "museum": "collector",
+    "counts": true,
+    "whyNow": "Coincide con la ruta óptima y permite combinarlo con los objetivos de esta zona.",
+    "advanceWhen": "Puedes posponerla si queda marcada y no bloquea una dependencia inmediata.",
+    "sources": [
+      "https://jegged.com/Games/Final-Fantasy-X/Walkthrough/25-The-Calm-Lands.html",
+      "https://www.eliteguias.com/guias/f/ff10/final-fantasy-x-p28.php"
+    ],
+    "versionNote": "La versión Switch 2 incluye alta velocidad, ausencia de encuentros y otras opciones oficiales. Esta ruta está diseñada para jugar sin activarlas, conservando la experiencia International/HD.",
+    "semanticKey": "remiem-reward-4",
+    "region": "Secundarias",
+    "subzone": "Templo de Remiem",
+    "screen": "Templo de Remiem",
+    "order": 500,
+    "exitGroup": "12-Templo de Remiem",
+    "exitRisk": "none",
+    "description": "Gana sin tocar postes tras abrir 4 cofres. Primera recompensa: Pendulum ×30.",
+    "chapterId": 12,
+    "countsForCompletion": true,
+    "missableStatus": "none",
+    "dependencies": [
+      "remiem-reward-3"
+    ],
+    "tags": [
+      "Minijuegos",
+      "Secundarias",
+      "Templo de Remiem"
+    ],
+    "defaultState": "pending"
+  },
+  {
+    "id": "remiem-reward-5",
+    "phase": "Secundarias",
+    "zone": "Templo de Remiem",
+    "category": "Minijuegos",
+    "title": "Carrera de Remiem: 5 cofres",
+    "detail": "Gana sin tocar postes tras abrir 5 cofres. Primera recompensa: Three Stars ×60.",
+    "chapter": 12,
+    "availabilityChapter": 12,
+    "recommendedChapter": 17,
+    "dependsOn": [
+      "remiem-reward-4"
+    ],
+    "museum": "collector",
+    "counts": true,
+    "whyNow": "Coincide con la ruta óptima y permite combinarlo con los objetivos de esta zona.",
+    "advanceWhen": "Puedes posponerla si queda marcada y no bloquea una dependencia inmediata.",
+    "sources": [
+      "https://jegged.com/Games/Final-Fantasy-X/Walkthrough/25-The-Calm-Lands.html",
+      "https://www.eliteguias.com/guias/f/ff10/final-fantasy-x-p28.php"
+    ],
+    "versionNote": "La versión Switch 2 incluye alta velocidad, ausencia de encuentros y otras opciones oficiales. Esta ruta está diseñada para jugar sin activarlas, conservando la experiencia International/HD.",
+    "semanticKey": "remiem-reward-5",
+    "region": "Secundarias",
+    "subzone": "Templo de Remiem",
+    "screen": "Templo de Remiem",
+    "order": 500,
+    "exitGroup": "12-Templo de Remiem",
+    "exitRisk": "none",
+    "description": "Gana sin tocar postes tras abrir 5 cofres. Primera recompensa: Three Stars ×60.",
+    "chapterId": 12,
+    "countsForCompletion": true,
+    "missableStatus": "none",
+    "dependencies": [
+      "remiem-reward-4"
+    ],
+    "tags": [
+      "Minijuegos",
+      "Secundarias",
+      "Templo de Remiem"
+    ],
+    "defaultState": "pending"
+  }
+]

@@ -1,0 +1,7 @@
+dist/
+node_modules/
+.DS_Store
+coverage/
+*.log
+evidence/playwright-report/
+evidence/test-results/

@@ -1,0 +1,95 @@
+.app-dialog {
+  width: min(520px, calc(100% - 2rem));
+  border: 1px solid var(--line);
+  border-radius: 16px;
+  background: #0a2032;
+  color: var(--text);
+  padding: 0;
+  box-shadow: var(--shadow);
+  max-height: calc(100dvh - env(safe-area-inset-top) - env(safe-area-inset-bottom) - 2rem);
+}
+.app-dialog form {
+  display: flex;
+  flex-direction: column;
+  max-height: inherit;
+}
+.app-dialog::backdrop {
+  background: #020811c7;
+  backdrop-filter: blur(3px);
+}
+.app-dialog form > header,
+.app-dialog form > footer {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.7rem;
+  padding: 1rem;
+  border-bottom: 1px solid var(--line);
+}
+.app-dialog form > footer {
+  border: 0;
+  border-top: 1px solid var(--line);
+  justify-content: flex-end;
+}
+.app-dialog header button {
+  min-width: 44px;
+  padding: 0;
+  font-size: 1.5rem;
+}
+.app-dialog #dialog-content {
+  padding: 1rem;
+  color: #c3d3d9;
+  overflow: auto;
+}
+.toast-region {
+  position: fixed;
+  z-index: 80;
+  right: max(1rem, env(safe-area-inset-right));
+  bottom: max(1rem, env(safe-area-inset-bottom));
+  display: grid;
+  gap: 0.5rem;
+}
+.toast {
+  max-width: 360px;
+  background: #12374a;
+  border: 1px solid var(--aqua);
+  border-radius: 10px;
+  padding: 0.8rem 1rem;
+  box-shadow: var(--shadow);
+  font-size: 0.8rem;
+}
+.offline-banner {
+  position: fixed;
+  z-index: 60;
+  left: 50%;
+  bottom: max(1rem, env(safe-area-inset-bottom));
+  transform: translateX(-50%);
+  padding: 0.55rem 0.85rem;
+  border-radius: 99px;
+  background: #5d402b;
+  color: #ffe0b9;
+  border: 1px solid var(--gold);
+  font-size: 0.72rem;
+}
+.update-banner {
+  position: fixed;
+  z-index: 65;
+  right: max(1rem, env(safe-area-inset-right));
+  bottom: max(4.5rem, calc(env(safe-area-inset-bottom) + 4.5rem));
+  left: max(1rem, env(safe-area-inset-left));
+  width: min(430px, calc(100% - 2rem));
+  margin-left: auto;
+  padding: 0.7rem;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.7rem;
+  border: 1px solid var(--aqua);
+  border-radius: 12px;
+  background: #12374a;
+  color: var(--text);
+  box-shadow: var(--shadow);
+}
+.update-banner button {
+  flex: none;
+}

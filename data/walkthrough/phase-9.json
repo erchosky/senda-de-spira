@@ -1,0 +1,357 @@
+{
+  "phase": 9,
+  "title": "Macalania",
+  "lead": "Macalania es un punto de inflexión: bosque de cristal, lago helado, el templo del hielo y el enfrentamiento decisivo con Seymour, que invoca a Ánima. Es una de las fases más largas y con más perdibles del juego. Aquí está el SEXTO y último cofre de destrucción (necesario para Ánima), el Buckler con Contraataque mágico del bosque, varias esferas de Jecht y la caza de mariposas. Además, tras el templo empieza la huida por el lago hacia el desierto: un punto casi sin retorno. No corras.",
+  "estimatedTime": "70–100 min",
+  "newMechanics": [
+    "Caza de mariposas del bosque (recompensas por circuito)",
+    "Esferas de Jecht (grabaciones repartidas por Spira)",
+    "Shiva y su turbo Diamond Dust",
+    "Cristal elemental (Spherimorph: cambia de elemento)"
+  ],
+  "gridNote": "Con tablero estándar, Lulu ya debería tener las tres magias de -a (Fira/Blizzara/Thundara) o estar cerca: son claves contra Spherimorph, Crawler y Seymour. Si te faltan, usa las Esferas de nivel acumuladas para llegar a ellas antes del templo.",
+  "sections": [
+    {
+      "id": "macalania-bosque",
+      "area": "Bosque de Macalania · Cristal y mariposas",
+      "map": "macalania-route",
+      "body": [
+        "El bosque brilla con senderos de cristal. Aquí hay dos joyas fáciles de perder: el Buckler con Contraataque mágico y la primera esfera de Jecht."
+      ],
+      "objectives": [
+        {
+          "title": "Cofres del bosque",
+          "kind": "get",
+          "reward": "Cait Sith dormilón · 2.000 guiles · 3 Colas de fénix · Panacea",
+          "linkTask": "route-macalania-sleepy-cait",
+          "steps": [
+            "En el recodo oculto del bosque sur, abre el cofre del Cait Sith dormilón.",
+            "En el sendero principal, abre el cofre de 2.000 guiles.",
+            "Detrás del árbol del bosque norte, abre el cofre de 3 Colas de fénix.",
+            "En el sendero lineal, abre el cofre de la Panacea.",
+            "Coge el Diccionario Al Bhed 15 del bosque."
+          ]
+        },
+        {
+          "title": "O'aka: responde que sus precios son caros",
+          "kind": "shop",
+          "linkTask": "route-macalania-oaka-discount-choice",
+          "steps": [
+            "En el campamento de O'aka del bosque norte, habla con él.",
+            "Responde que sus precios son demasiado caros para mantener su favor y sus rebajas."
+          ]
+        },
+        {
+          "title": "Guarda antes de Spherimorph",
+          "kind": "save",
+          "linkTask": "route-save-before-spherimorph",
+          "steps": [
+            "En el manantial, guarda antes del jefe."
+          ]
+        },
+        {
+          "title": "Spherimorph",
+          "kind": "boss",
+          "stat": "≈12.000 HP · débil al elemento OPUESTO al que revela · roba: Star Curtain",
+          "linkTask": "boss-spherimorph",
+          "intro": "Cambia de elemento tras cada golpe y te avisa de cuál absorbe.",
+          "steps": [
+            "Golpéalo y fíjate en el mensaje: te dice qué elemento absorbe o refleja.",
+            "Atácalo con el elemento OPUESTO (fuego↔hielo, rayo↔agua).",
+            "Si dudas, pégale con físicos sin elemento: nunca fallarás.",
+            "NUNCA uses su elemento actual: lo absorbe y se cura.",
+            "Al morir deja la Esfera de Jecht 1/10: recógela."
+          ]
+        },
+        {
+          "title": "Buckler con Contraataque mágico",
+          "kind": "get",
+          "reward": "Buckler (Contraataque mágico)",
+          "linkTask": "route-macalania-lucid-ring",
+          "steps": [
+            "Tras la escena, en la salida del bosque revisitado, abre el cofre del Anillo lúcido.",
+            "Busca por el bosque el Buckler con Contraataque mágico: es uno de los mejores escudos tempranos.",
+            "No salgas del bosque sin él si buscas el 100 %."
+          ],
+          "note": "Se pasa por alto con muchísima facilidad."
+        },
+        {
+          "title": "Caza de mariposas",
+          "kind": "tip",
+          "reward": "Éter · 2 Elixires · 2 Omnielixires",
+          "linkTask": "minigame-butterflies-1",
+          "steps": [
+            "Completa el primer circuito de mariposas del bosque.",
+            "Completa el segundo circuito inicial para el Éter.",
+            "Tras derrotar a Spherimorph, vuelve y completa el primer circuito post-jefe (2 Elixires).",
+            "Completa también el segundo circuito post-jefe (2 Omnielixires)."
+          ],
+          "note": "Las recompensas se pierden por tramos si avanzas sin completarlos. Además, COMPLETAR la caza de mariposas otorga el Jupiter Sigil de KIMAHRI (arma Celestial Longinus): puedes rematarlo más tarde con la nave."
+        }
+      ],
+      "callouts": [
+        {
+          "type": "missable",
+          "text": "Buckler con Contraataque mágico y los circuitos de mariposas: ambos perdibles si dejas el bosque atrás."
+        }
+      ]
+    },
+    {
+      "id": "macalania-lago",
+      "area": "Lago Macalania · Agencia y Crawler",
+      "body": [
+        "En el lago están la Agencia de Rin, una decisión sobre Clasko y la emboscada de la máquina Al Bhed."
+      ],
+      "objectives": [
+        {
+          "title": "Cofres y Clasko",
+          "kind": "get",
+          "reward": "Megapoción · 4.000 guiles · Primer 16",
+          "linkTask": "route-lake-mega-potion",
+          "steps": [
+            "Camino de la agencia: abre el cofre de la Megapoción.",
+            "En el exterior de la agencia, recoge el cofre de 4.000 guiles.",
+            "Habla con Clasko y recomiéndale ser CRIADOR DE CHOCOBOS (desbloquea contenido de cría más adelante).",
+            "Coge el Diccionario Al Bhed 16 del lago y la Esfera de Jecht de la agencia."
+          ]
+        },
+        {
+          "title": "Crawler + Negator",
+          "kind": "boss",
+          "stat": "Crawler 16.000 (débil RAYO) · Negator 1.000 · roba: Lunar Curtain",
+          "linkTask": "boss-crawler",
+          "intro": "El Negator bloquea toda tu magia y eones mientras esté vivo.",
+          "steps": [
+            "Mata PRIMERO al Negator (1.000 HP): mientras viva no puedes usar magia ni invocar.",
+            "Con el Negator fuera, castiga al Crawler con Thundara: es débil al rayo.",
+            "Wakka con balón de rayo y Auron también rinden bien.",
+            "Ojo: el Crawler inicia una CUENTA ATRÁS hacia un ataque devastador.",
+            "Hazle daño rápido y remátalo antes de que termine de cargar."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "macalania-templo",
+      "area": "Templo de Macalania · Shiva, destrucción y Seymour",
+      "body": [
+        "El templo esconde el último cofre de destrucción y varios cofres con riesgo de Eón Oscuro (Dark Shiva lo custodia después)."
+      ],
+      "objectives": [
+        {
+          "title": "Cofres del templo (riesgo Eón Oscuro)",
+          "kind": "get",
+          "reward": "400 guiles · Pelta de coraza · Megapoción · 5.000 guiles · 2 Pociones X · 2 Panaceas · Ultrapociones · Éter · Elixir · 3 Colas de fénix",
+          "linkTask": "route-macalania-temple-5000-gil",
+          "steps": [
+            "En la escalinata exterior, recibe 400 guiles del soldado.",
+            "En la entrada, recibe la Pelta de coraza.",
+            "En el vestíbulo, abre los cofres de Megapoción, 5.000 guiles y 2 Pociones X.",
+            "Habitación lateral 1: cofre de 2 Panaceas y 2 Ultrapociones del NPC.",
+            "Habitación lateral 2: Éter, Elixir y el cofre de 3 Colas de fénix."
+          ],
+          "note": "Varios tienen riesgo de Eón Oscuro: Dark Shiva bloquea el templo tras la nave. Vacíalos ahora."
+        },
+        {
+          "title": "Cofre de destrucción de Macalania (¡el 6.º!)",
+          "kind": "puzzle",
+          "reward": "Tesoro de destrucción · completa el requisito de Ánima",
+          "linkTask": "macalania-destruction",
+          "steps": [
+            "Entra en el Claustro de los Ritos del templo de hielo.",
+            "Resuelve el recorrido de esferas hasta habilitar el compartimento de la Esfera de destrucción.",
+            "Usa la Esfera de destrucción en su hueco ANTES de completar el pedestal final.",
+            "Abre el cofre revelado."
+          ],
+          "note": "Es el SEXTO y último cofre de destrucción necesario para el eón oculto Ánima. Sin él, no hay Ánima en esta partida."
+        },
+        {
+          "title": "Obtén a Shiva",
+          "kind": "story",
+          "reward": "Shiva + turbo Diamond Dust",
+          "linkTask": "aeon-shiva",
+          "steps": [
+            "Completa el Claustro y entra en la cámara del eón: Yuna consigue a Shiva."
+          ]
+        },
+        {
+          "title": "Roba a los guardias de Seymour",
+          "kind": "get",
+          "reward": "Ultrapociones",
+          "linkTask": "route-seymour-guards-steal",
+          "steps": [
+            "Durante el combate con Seymour, usa Robar con Rikku sobre los guardias Guado para llevarte sus Ultrapociones."
+          ]
+        },
+        {
+          "title": "Seymour + Ánima + Guardianes",
+          "kind": "boss",
+          "stat": "Seymour 6.000 · Ánima 18.000 · Guardián 2.000 · roba: Turbo Ether",
+          "linkTask": "boss-seymour-1",
+          "steps": [
+            "Convoca a Shiva para tanquear y castigar: aguanta muy bien este combate.",
+            "Envenena a Seymour con Bio (Lulu).",
+            "Mantén Prisa (Haste) en Yuna para encadenar turnos.",
+            "Cuando Seymour invoque a Ánima, despáchala cuanto antes: pega durísimo (Pain) pero cae con daño concentrado.",
+            "Controla a los Guardianes Guado para que no acumulen daño."
+          ]
+        },
+        {
+          "title": "Cofres del fondo del lago",
+          "kind": "get",
+          "reward": "Esfera llave nv. 2 · Vengadora",
+          "linkTask": "route-lake-bottom-avenger",
+          "steps": [
+            "Tras el combate, junto a Kimahri, abre el cofre de la Esfera llave nv. 2.",
+            "Junto a Auron, abre el cofre de la Vengadora."
+          ]
+        }
+      ],
+      "callouts": [
+        {
+          "type": "missable",
+          "text": "Cofre de destrucción de Macalania: el 6.º y ÚLTIMO para Ánima. Úsalo antes del pedestal final."
+        }
+      ]
+    },
+    {
+      "id": "macalania-huida-jecht",
+      "area": "Huida del templo · Wendigo y esferas de Jecht",
+      "body": [
+        "Comienza la huida por el hielo. Es el momento ideal para replantear el backtrack de esferas de Jecht."
+      ],
+      "objectives": [
+        {
+          "title": "Wendigo",
+          "kind": "boss",
+          "stat": "18.000 HP · débil a FUEGO · roba: Ultrapoción",
+          "linkTask": "boss-wendigo",
+          "steps": [
+            "Recoge antes la Esfera llave nv. 1 del sendero de hielo.",
+            "Débil al fuego: Fira de Lulu e Ifrit rinden mucho.",
+            "Puede poner Furia (Berserk) a un aliado: quítala con Esuna u objetos.",
+            "Controla a los dos Guado que lo acompañan para que no te acumulen daño."
+          ]
+        },
+        {
+          "title": "Backtrack de esferas de Jecht (si buscas el 100 %)",
+          "kind": "tip",
+          "reward": "Grabaciones de Jecht pendientes",
+          "linkTask": "backtrack-jecht",
+          "intro": "Varias grabaciones (Besaid entre ellas) requieren volver ANTES de conseguir la nave.",
+          "steps": [
+            "Revisa qué esferas de Jecht te faltan (Besaid, S.S. Liki, Luca, Mi'ihen, Rocas Hongo, Río de la Luna, Rayos, Macalania).",
+            "Si vas a por el 100 %, plantéate el regreso a Besaid ahora.",
+            "Después de este punto el acceso a pie a varias zonas se complica."
+          ]
+        },
+        {
+          "title": "Guarda antes de Bikanel",
+          "kind": "save",
+          "linkTask": "route-save-before-home",
+          "steps": [
+            "En la última esfera de la huida, crea un guardado antes de Bikanel y Hogar: se acerca un punto de no retorno importante."
+          ]
+        }
+      ]
+    }
+  ],
+  "checklistTitle": "CHECKLIST ANTES DE BIKANEL Y HOGAR",
+  "checklist": [
+    "Cofres del bosque (Cait Sith, 2.000 guiles, 3 Colas de fénix, Panacea)",
+    "Diccionarios Al Bhed 15 y 16",
+    "Spherimorph derrotado + Esfera de Jecht 1/10",
+    "Buckler con Contraataque mágico ⚠ PERDIBLE",
+    "Circuitos de mariposas completados (Éter, Elixires, Omnielixires)",
+    "Clasko recomendado como criador de chocobos",
+    "Crawler + Negator derrotados",
+    "Cofres del templo (riesgo Eón Oscuro) vaciados",
+    "Cofre de destrucción de Macalania (6.º y último para Ánima) ⚠",
+    "Shiva conseguida",
+    "Ultrapociones robadas a los guardias",
+    "Seymour + Ánima derrotados",
+    "Cofres del fondo del lago (Esfera llave nv.2, Vengadora)",
+    "Wendigo derrotado",
+    "Backtrack de esferas de Jecht valorado",
+    "Guardado antes de Bikanel"
+  ],
+  "bosses": [
+    {
+      "name": "Spherimorph",
+      "taskId": "boss-spherimorph",
+      "hp": "≈12.000",
+      "ap": "3.200",
+      "weak": "El elemento OPUESTO al que revela",
+      "steal": "Star Curtain",
+      "drop": "—",
+      "overdrive": "—",
+      "strategy": [
+        "Tras golpearlo, cambia de elemento y te dice qué absorbe: atácalo con el opuesto (o físico sin elemento).",
+        "Nunca uses su elemento actual: lo absorbe y se cura.",
+        "Deja la Esfera de Jecht 1/10 al morir; recógela."
+      ]
+    },
+    {
+      "name": "Crawler + Negator",
+      "taskId": "boss-crawler",
+      "hp": "Crawler 16.000 · Negator 1.000",
+      "ap": "4.400",
+      "weak": "Crawler: Rayo · Negator: —",
+      "steal": "Crawler: Lunar Curtain · Negator: Ultrapoción",
+      "drop": "—",
+      "overdrive": "Cuenta atrás a golpe masivo",
+      "strategy": [
+        "Mata al Negator PRIMERO: mientras vive, no hay magia ni eones.",
+        "Luego Crawler con Thundara y Wakka/Auron; es débil al rayo.",
+        "Tiene una cuenta atrás hacia un ataque letal: hazle daño rápido y remata antes."
+      ]
+    },
+    {
+      "name": "Seymour (+ Ánima + Guardianes)",
+      "taskId": "boss-seymour-1",
+      "hp": "Seymour 6.000 · Ánima 18.000 · Guardián 2.000",
+      "ap": "2.000",
+      "weak": "—",
+      "steal": "Seymour: Turbo Ether · Guardián: Ultrapoción",
+      "drop": "—",
+      "overdrive": "Ánima: Pain / Oblivion",
+      "strategy": [
+        "Roba las Ultrapociones a los guardias antes de empezar.",
+        "Convoca a Shiva para tanquear y golpear fuerte; Bio (Lulu) a Seymour; Prisa en Yuna.",
+        "Despacha a Ánima en cuanto aparezca: pega durísimo pero cae con daño concentrado."
+      ]
+    },
+    {
+      "name": "Wendigo",
+      "taskId": "boss-wendigo",
+      "hp": "18.000",
+      "ap": "2.000",
+      "weak": "Fuego",
+      "steal": "Ultrapoción",
+      "drop": "—",
+      "overdrive": "—",
+      "strategy": [
+        "Débil al fuego: Fira de Lulu e Ifrit rinden mucho.",
+        "Puede poner Furia (Berserk) a un aliado: quítala con Esuna/objetos.",
+        "Controla a los dos Guado que lo acompañan para que no te acumulen daño."
+      ]
+    }
+  ],
+  "farming": [
+    "Nueve especies capturables entre bosque y lago: vuelve con armas de Captura para la Arena.",
+    "La caza de mariposas es una fuente temprana de Elixires/Omnielixires: complétala por tramos.",
+    "Si buscas el 100 %, coordina aquí el repaso de Esferas de Jecht y el Buckler con Contraataque mágico."
+  ],
+  "altRoutes": [
+    "Backtrack de Esferas de Jecht: varias grabaciones (Besaid incluida) requieren volver ANTES de conseguir la nave. Planifícalo en Macalania.",
+    "Si vas de velocidad, puedes saltarte la caza de mariposas, pero pierdes objetos de recuperación valiosos."
+  ],
+  "versionNotes": [
+    "El bloqueo por Dark Shiva del templo es propio de International/HD/Switch 2: por eso los cofres del templo son sensibles.",
+    "Contenido y datos de jefes idénticos al International/HD."
+  ],
+  "community": [
+    "Aviso muy repetido: no salgas de Macalania sin el cofre de destrucción (6.º para Ánima) ni sin el Buckler con Contraataque mágico.",
+    "Truco clásico contra Spherimorph: si dudas del elemento, pégale físico sin elemento y evita magia hasta ver qué revela."
+  ]
+}

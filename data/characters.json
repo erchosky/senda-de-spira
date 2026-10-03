@@ -1,0 +1,86 @@
+[
+  {
+    "name": "Tidus",
+    "role": "Atacante veloz y apoyo temporal",
+    "route": "Ruta propia → Wakka/Auron",
+    "skills": "Haste, Hastega, Quick Hit, Cheer",
+    "overdrive": "Swordplay: usa overdrives 10/30/80 veces para Slice & Dice, Energy Rain y Blitz Ace.",
+    "weapon": "Caladbolg · Sun Crest · Sun Sigil",
+    "minigame": "Chocobo Catcher 0:0:0",
+    "story": "Fuerza, Agilidad",
+    "endgame": "Quick Hit y daño físico; uno de los tres pilares del postgame.",
+    "gear": "Historia: fuerza/estados. Final: arma celestial + Auto-Haste/Auto-Protect/Auto-Phoenix."
+  },
+  {
+    "name": "Yuna",
+    "role": "Sanadora, magia blanca e invocadora",
+    "route": "Ruta propia → Lulu",
+    "skills": "Cura, Life, Dispel, Reflect, Holy",
+    "overdrive": "Grand Summon: invoca un eón con la barra llena.",
+    "weapon": "Nirvana · Moon Crest · Moon Sigil",
+    "minigame": "Duelos de eones de Belgemine",
+    "story": "Magia, Defensa mágica",
+    "endgame": "Sus estadísticas alimentan a los eones; excelente maga con 1 MP Cost.",
+    "gear": "Historia: Magic Booster/MP. Final: Nirvana; armadura defensiva."
+  },
+  {
+    "name": "Auron",
+    "role": "Atacante pesado y rompe-defensas",
+    "route": "Ruta propia → Tidus",
+    "skills": "Power Break, Armor Break, Sentinel",
+    "overdrive": "Bushido: las 10 Esferas de Jecht desbloquean Shooting Star, Banishing Blade y Tornado.",
+    "weapon": "Masamune · Saturn Crest · Saturn Sigil (Switch)",
+    "minigame": "Monster Arena: 10 creaciones de zona/especie",
+    "story": "Fuerza, Defensa",
+    "endgame": "Golpes potentes; Masamune escala con PV bajos.",
+    "gear": "Historia: Piercing/Strength. Final: Masamune + armadura de superboss."
+  },
+  {
+    "name": "Wakka",
+    "role": "Ataque a distancia y estados",
+    "route": "Ruta propia → Auron/Tidus",
+    "skills": "Dark/Silence/Sleep Attack y Buster",
+    "overdrive": "Slots: Attack Reels, Status Reels y Aurochs Reels mediante copas/ligas y 250/450 batallas.",
+    "weapon": "World Champion · Mercury Crest · Mercury Sigil (Switch)",
+    "minigame": "Blitzball",
+    "story": "Fuerza, Puntería",
+    "endgame": "Attack Reels es el ataque multigolpe más eficiente.",
+    "gear": "Historia: estados. Final: World Champion + armadura específica."
+  },
+  {
+    "name": "Lulu",
+    "role": "Magia negra elemental",
+    "route": "Ruta propia → Yuna",
+    "skills": "-ra/-ga, Bio, Flare, Doublecast",
+    "overdrive": "Fury: gira el stick; el número depende de Magia y dificultad del hechizo.",
+    "weapon": "Onion Knight · Mars Crest · Mars Sigil (Switch)",
+    "minigame": "200 rayos consecutivos",
+    "story": "Magia, Defensa mágica",
+    "endgame": "Pierde eficiencia frente a ataques físicos rápidos, pero sigue siendo viable.",
+    "gear": "Historia: Magic Booster/elementos. Final: Onion Knight + 1 MP Cost."
+  },
+  {
+    "name": "Kimahri",
+    "role": "Híbrido flexible y Lanceta",
+    "route": "Tidus temprano → Auron o Rikku",
+    "skills": "Steal/Use o Haste según ruta",
+    "overdrive": "Ronso Rage aprendida con Lanceta; prioriza Mighty Guard, White Wind y Nova.",
+    "weapon": "Spirit Lance · Jupiter Crest · Jupiter Sigil (Switch)",
+    "minigame": "Mariposas de Macalania",
+    "story": "Agilidad/Fuerza",
+    "endgame": "Flexible; comparte el techo físico si completas el tablero.",
+    "gear": "Historia: Piercing. Final: Spirit Lance + armadura defensiva."
+  },
+  {
+    "name": "Rikku",
+    "role": "Ladrona, objetos y soporte",
+    "route": "Ruta propia → Tidus",
+    "skills": "Steal, Use, Bribe, Mug",
+    "overdrive": "Mix: combina dos objetos; Hyper Mighty G, Trio of 9999 y Ultra NulAll son mezclas clave.",
+    "weapon": "Godhand · Venus Crest · Venus Sigil (Switch)",
+    "minigame": "Aldea de Cactilios",
+    "story": "Agilidad",
+    "endgame": "Mix y Use la hacen esencial en estrategias de bajo nivel y Penance.",
+    "gear": "Historia: estados/Alchemy. Final: Godhand + armadura específica."
+  }
+]

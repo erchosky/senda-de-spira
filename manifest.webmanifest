@@ -1,0 +1,19 @@
+{
+  "id": "./",
+  "name": "Senda de Spira · Partida de Museo de Chosky",
+  "short_name": "Senda de Spira",
+  "description": "Guía interactiva completista de Final Fantasy X con progreso local y funcionamiento sin conexión.",
+  "lang": "es",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#071827",
+  "theme_color": "#0d3448",
+  "categories": ["games", "education", "utilities"],
+  "icons": [
+    {"src": "./assets/icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any"},
+    {"src": "./assets/icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any"},
+    {"src": "./assets/icons/icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable"}
+  ]
+}

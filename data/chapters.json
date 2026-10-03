@@ -1,0 +1,155 @@
+[
+  {
+    "n": 1,
+    "name": "Zanarkand y Ruinas",
+    "objective": "Sobrevive al prólogo y aprende el sistema de turnos.",
+    "save": "Guarda antes de entrar en el templo sumergido.",
+    "enemies": "Sinscale, Klikk, Tros",
+    "capture": "Nada: Captura aún no está disponible.",
+    "shop": "No compres; conserva granadas y objetos curativos."
+  },
+  {
+    "n": 2,
+    "name": "Besaid",
+    "objective": "Conoce al grupo, completa el templo y parte hacia Kilika.",
+    "save": "Guardado separado antes de abandonar Besaid en el S.S. Liki.",
+    "enemies": "Dingo, Cóndor, Flan de agua",
+    "capture": "Dingo · Cóndor · Flan de agua (más adelante).",
+    "shop": "Balón con estados para Wakka si te sobra gil."
+  },
+  {
+    "n": 3,
+    "name": "Kilika",
+    "objective": "Explora el bosque, completa la prueba y obtén a Ifrit.",
+    "save": "Antes del claustro y antes de embarcar hacia Luca.",
+    "enemies": "Abeja asesina, Ragora, Dinonix, Elemento amarillo",
+    "capture": "Los cuatro serán necesarios para la Arena.",
+    "shop": "Antídotos y protección contra fuego si la necesitas."
+  },
+  {
+    "n": 4,
+    "name": "Luca",
+    "objective": "Completa el torneo, explora los muelles y habilita Blitzball.",
+    "save": "Antes del partido de los Goers y antes de salir de Luca.",
+    "enemies": "Trabajadores, Oblitzerator",
+    "capture": "No hay capturas de Arena.",
+    "shop": "No renueves contratos todavía; ficha tras salir de Luca."
+  },
+  {
+    "n": 5,
+    "name": "Camino de Mi’ihen",
+    "objective": "Avanza hacia la operación y abre ambas rutas del camino.",
+    "save": "Antes del Comechocobos y antes de la posada de Rin.",
+    "enemies": "Raldo, Ojo flotante, Fang, Elemento blanco, Bomba, Dual Horn, Vouivre, Ipiria",
+    "capture": "Ocho especies; vuelve con armas Captura.",
+    "shop": "Prioriza armas con Penetración para Auron/Kimahri."
+  },
+  {
+    "n": 6,
+    "name": "Rocas Hongo y Djose",
+    "objective": "Supera la operación, cruza Djose y obtén a Ixion.",
+    "save": "Antes de Sinspawn Gui y antes del claustro de Djose.",
+    "enemies": "Raptor, Gandarewa, Flan eléctrico, Elemento rojo, Lamashtu, Funguar, Garuda",
+    "capture": "Todos forman la región Rocas Hongo.",
+    "shop": "Protecciones elementales ayudan contra Gui."
+  },
+  {
+    "n": 7,
+    "name": "Río de la Luna y Guadosalam",
+    "objective": "Cruza el río, reúne al grupo y visita el Etéreo.",
+    "save": "Antes del Shoopuf y antes de salir de Guadosalam.",
+    "enemies": "Ochu, Bite Bug y enemigos de Djose",
+    "capture": "Termina Djose más tarde con arma Captura.",
+    "shop": "Revisa equipo antiestado; no vendas armas con huecos útiles."
+  },
+  {
+    "n": 8,
+    "name": "Llanura de los Rayos",
+    "objective": "Cruza ambas mitades y visita la agencia de Rin.",
+    "save": "En la agencia, antes de la segunda mitad.",
+    "enemies": "Melusine, Aerouge, Buer, Qactuar, Elemento dorado, Kusariqqu, Larva, Gigante de hierro",
+    "capture": "Ocho especies de la Llanura.",
+    "shop": "Protección contra Rayo simplifica el trayecto."
+  },
+  {
+    "n": 9,
+    "name": "Macalania",
+    "objective": "Atraviesa bosque, lago y templo; inicia las Esferas de Jecht.",
+    "save": "Antes de Spherimorph, Seymour y la huida del templo.",
+    "enemies": "Lobo de nieve, Iguion, Avispa, Elemento azul, Murussu, Mafdet, Xiphos, Quimera, Ojo diabólico",
+    "capture": "Nueve especies entre bosque y lago.",
+    "shop": "O’aka puede vender equipo útil; conserva gil para más adelante."
+  },
+  {
+    "n": 10,
+    "name": "Bikanel y Hogar",
+    "objective": "Reúne al grupo y registra todo antes de evacuar Hogar.",
+    "save": "En un archivo aparte al entrar en Hogar.",
+    "enemies": "Lobo del desierto, Alcyone, Gusano de arena, Zu, Cactilio",
+    "capture": "Cinco especies de Bikanel.",
+    "shop": "No hay retorno a Hogar: revisa el checklist antes de cada puerta."
+  },
+  {
+    "n": 11,
+    "name": "Bevelle",
+    "objective": "Completa los eventos de Bevelle y la Vía Purificadora.",
+    "save": "Antes del claustro y antes de cada Seymour.",
+    "enemies": "Robots YKT, guardianes, Isaaru",
+    "capture": "Los robots de Bevelle no forman una región de Arena.",
+    "shop": "Ajusta resistencias elementales y Piedra."
+  },
+  {
+    "n": 12,
+    "name": "Llanura de la Calma",
+    "objective": "Abre la Arena, entrena el chocobo y prepara las secundarias.",
+    "save": "Antes de Defender X y antes de bajar a la caverna.",
+    "enemies": "Skoll, Nebiros, Flan de fuego, Shred, Anacondaur, Ogro, Coeurl, Molbol, Quimera cerebro",
+    "capture": "Captura uno de cada para abrir la Arena; luego sube a 10.",
+    "shop": "Compra Captura para Tidus, Wakka, Auron y Kimahri."
+  },
+  {
+    "n": 13,
+    "name": "Caverna del Orador Robado",
+    "objective": "Obtén a Yojimbo y registra los monstruos de la caverna.",
+    "save": "Antes de negociar con Yojimbo.",
+    "enemies": "Yowie, Diablillo, Elemento oscuro, Nidhogg, Thorn, Valaha, Epaaj, Fantasma, Tomberi",
+    "capture": "Nueve especies de la caverna.",
+    "shop": "Lleva protección contra Piedra y Muerte."
+  },
+  {
+    "n": 14,
+    "name": "Monte Gagazet",
+    "objective": "Supera las pruebas Ronso y llega a Zanarkand.",
+    "save": "Antes de Biran/Yenke, Seymour Flux y el jefe de la cueva.",
+    "enemies": "Bandersnatch, Grat, Granada, Bashura, Grendel, Flan oscuro, Ahriman, Mandrágora, Bégimo, Splasher, Achelous, Maelspike",
+    "capture": "Doce especies; tres son acuáticas en la cueva.",
+    "shop": "Habla con Wantz obligatoriamente."
+  },
+  {
+    "n": 15,
+    "name": "Zanarkand",
+    "objective": "Completa la cúpula, derrota a Yunalesca y obtén la nave.",
+    "save": "Archivo separado antes de Yunalesca y antes de salir de su arena.",
+    "enemies": "Fallen Monk, Defender Z, Behemoth, Spectral Keeper",
+    "capture": "Las capturas se completan en Gagazet/Interior de Sinh.",
+    "shop": "Zombieproof o agua bendita facilitan Yunalesca."
+  },
+  {
+    "n": 16,
+    "name": "Interior de Sinh",
+    "objective": "Llega al punto de no retorno y conserva un guardado de postgame.",
+    "save": "En la última esfera de guardado, antes de la Torre de los Muertos.",
+    "enemies": "Exoray, Géminis A/B, Adamantoise, Rey Bégimo, Gran Molbol, Barbatos, Wraith",
+    "capture": "Ocho registros de Interior de Sinh.",
+    "shop": "No hay vuelta tras el punto indicado: duplica el guardado."
+  },
+  {
+    "n": 17,
+    "name": "Postgame",
+    "objective": "Completa eones, armas, Arena, Omega, Dark Aeons y Penance.",
+    "save": "Mantén guardados antes de Dark Yojimbo y antes de Penance.",
+    "enemies": "Omega, Ultima, creaciones y eones oscuros",
+    "capture": "Completa 10 de cada monstruo capturable.",
+    "shop": "Wantz vende protecciones vacías de cuatro huecos en Macalania."
+  }
+]

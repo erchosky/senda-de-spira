@@ -1,0 +1,58 @@
+[
+  {
+    "name": "Valefor",
+    "get": "Historia: Templo de Besaid.",
+    "overdrive": "Energy Ray; Energy Blast se obtiene con el perro de Besaid.",
+    "use": "Eón volador; muchos enemigos terrestres no pueden alcanzarlo.",
+    "block": "Volver tarde a Besaid implica Dark Valefor."
+  },
+  {
+    "name": "Ifrit",
+    "get": "Historia: Templo de Kilika.",
+    "overdrive": "Hellfire.",
+    "use": "Absorbe fuego; útil para curarse lanzándose magia de fuego.",
+    "block": "Dark Ifrit aparece en Bikanel postgame."
+  },
+  {
+    "name": "Ixion",
+    "get": "Historia: Templo de Djose.",
+    "overdrive": "Thor's Hammer.",
+    "use": "Absorbe rayo y tiene buena defensa.",
+    "block": "Dark Ixion se combate dos veces en Llanuras del Rayo."
+  },
+  {
+    "name": "Shiva",
+    "get": "Historia: Templo de Macalania.",
+    "overdrive": "Diamond Dust.",
+    "use": "Muy rápida; puede curarse con hielo.",
+    "block": "Dark Shiva bloquea el templo postgame."
+  },
+  {
+    "name": "Bahamut",
+    "get": "Historia: Templo de Bevelle.",
+    "overdrive": "Mega Flare.",
+    "use": "Rompe el límite de daño desde su obtención; gran finalizador de historia.",
+    "block": "Dark Bahamut custodia el Sun Crest si lo omitiste."
+  },
+  {
+    "name": "Yojimbo",
+    "get": "Caverna del Orador Robado; derrota y negocia.",
+    "overdrive": "No usa barra normal; Zanmato depende de pago, compatibilidad, motivación y azar.",
+    "use": "Págale con frecuencia y evita que muera o sea retirado. Zanmato es un recurso, no la única estrategia.",
+    "block": "Dark Yojimbo requiere cinco victorias seguidas sin salir de la caverna."
+  },
+  {
+    "name": "Ánima",
+    "get": "Baaj tras obtener los seis tesoros de destrucción.",
+    "overdrive": "Oblivion, multigolpe en HD.",
+    "use": "Daño enorme y Pain provoca muerte instantánea a enemigos vulnerables.",
+    "block": "Depende de todos los templos; Besaid/Macalania pueden quedar custodiados."
+  },
+  {
+    "name": "Hermanas Magus",
+    "get": "Remiem con Blossom Crown y Flower Scepter; requiere Yojimbo y Ánima.",
+    "overdrive": "Delta Attack.",
+    "use": "Tres eones simultáneos con órdenes indirectas; muy poderosas.",
+    "block": "Requiere completar los duelos de Belgemine y parte de la Arena."
+  }
+]

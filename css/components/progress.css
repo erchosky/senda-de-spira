@@ -1,0 +1,77 @@
+.progress-panel {
+  max-width: var(--content);
+  margin: 0.5rem auto 1rem;
+  padding: 1rem 1.75rem;
+  padding-left: max(1.75rem, env(safe-area-inset-left));
+  padding-right: max(1.75rem, env(safe-area-inset-right));
+  display: grid;
+  grid-template-columns: auto 1fr auto;
+  gap: 1rem;
+  align-items: center;
+  background: linear-gradient(110deg, #12384e, #172d3a 62%, #30271d);
+  border-block: 1px solid #745f3c;
+}
+.progress-ring {
+  width: 84px;
+  height: 84px;
+  border-radius: 50%;
+  display: grid;
+  place-content: center;
+  text-align: center;
+  background: #173548;
+  border: 7px solid var(--aqua-deep);
+  position: relative;
+}
+.progress-ring::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  border-radius: 50%;
+  background: #0b2235;
+}
+.progress-ring strong,
+.progress-ring small {
+  z-index: 1;
+}
+.progress-ring strong {
+  font: 1.45rem var(--font-display);
+}
+.progress-ring small {
+  font-size: 0.75rem;
+  color: var(--muted);
+}
+.progress-copy h2 {
+  font-family: var(--font-ui);
+  font-size: 1.5rem;
+}
+.progress-copy h2 span {
+  color: var(--muted);
+  font-size: 0.85rem;
+  font-weight: 500;
+}
+.progress-track {
+  display: block;
+  width: 100%;
+  height: 7px;
+  appearance: none;
+  border: 0;
+  border-radius: 99px;
+  background: #071827;
+  overflow: hidden;
+  margin: 0.55rem 0;
+}
+.progress-track::-webkit-progress-bar {
+  background: #071827;
+  border-radius: inherit;
+}
+.progress-track::-webkit-progress-value {
+  background: linear-gradient(90deg, var(--aqua-deep), var(--aqua));
+  border-radius: inherit;
+}
+.progress-track::-moz-progress-bar {
+  background: linear-gradient(90deg, var(--aqua-deep), var(--aqua));
+  border-radius: inherit;
+}
+.progress-copy small {
+  color: var(--muted);
+}
