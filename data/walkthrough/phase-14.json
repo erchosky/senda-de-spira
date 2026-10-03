@@ -1,0 +1,179 @@
+{
+  "phase": 14,
+  "title": "Monte Gagazet",
+  "lead": "El ascenso a Monte Gagazet es el último gran filtro antes de Zanarkand. Kimahri se mide con Biran y Yenke (y aprende Ronso Rages), Seymour vuelve más letal que nunca (Seymour Flux), y el guardián del santuario cierra la montaña. Ojo con dos perdibles: hablar con Wantz (su tienda) y el Jupiter Crest (arma Celestial de KIMAHRI). Aquí también está la esfera de Jecht 10/10.",
+  "estimatedTime": "60–85 min",
+  "newMechanics": [
+    "Ronso Rages (Kimahri aprende técnicas con Lancet)",
+    "Pruebas acuáticas de la caverna sagrada (puntería y colores)",
+    "Punto de no retorno hacia Zanarkand"
+  ],
+  "gridNote": "Llega con la rejilla y el equipo a punto: Seymour Flux (70.000 HP) y el Sanctuary Keeper (40.000) pegan fuerte. Ten Prisa, curación de área y, si puedes, resistencia a estados. Es buen momento para que Kimahri complete Ronso Rages con Lancet.",
+  "sections": [
+    {
+      "id": "gagazet-ronso",
+      "area": "Paso Ronso · Biran y Yenke",
+      "map": "gagazet-route",
+      "body": [
+        "Al empezar el ascenso, Biran y Yenke retan a Kimahri a un dos-contra-uno. Es tu oportunidad para robarles y para que Kimahri aprenda Ronso Rages."
+      ],
+      "objectives": [
+        {
+          "title": "Biran y Yenke",
+          "kind": "boss",
+          "stat": "HP variable · débil: — · roba: Esfera llave nv.3 (Biran)",
+          "linkTask": "boss-biran-yenke",
+          "intro": "Cuanto más los golpee Kimahri, más aprende. Reparte daño: si te ensañas con uno, el otro se potencia (Aullido).",
+          "steps": [
+            "Roba una Esfera llave nv.3 a Biran (y comprueba los drops de ambos).",
+            "Usa Lancet de Kimahri sobre Biran y Yenke para aprender Ronso Rages (p. ej. Aliento de fuego, Aliento pétreo, Perdición).",
+            "Reparte el daño entre los dos para que no se buffen en exceso.",
+            "Remátalos con Kimahri para maximizar lo aprendido."
+          ],
+          "note": "Registra si te llevas Esfera de retorno o Esfera amiga de cada uno."
+        }
+      ]
+    },
+    {
+      "id": "gagazet-ascenso",
+      "area": "Ascenso · Cofres, Wantz y Jupiter Crest",
+      "body": [
+        "Sube la montaña recogiendo cofres. Dos perdibles clave: Wantz y, tras Seymour, el Jupiter Crest."
+      ],
+      "objectives": [
+        {
+          "title": "Cofres del sendero",
+          "kind": "get",
+          "reward": "Esfera llave nv.4 · 20.000 guiles · 2 Megapociones · Protector defensivo · Esfera de VIT",
+          "linkTask": "route-gagazet-20000-gil",
+          "steps": [
+            "Abre los cofres del sendero: Esfera llave nv.4, 20.000 guiles, 2 Megapociones, Protector defensivo y Esfera de VIT.",
+            "Ve subiendo por las mesetas y cornisas sin dejar ninguno."
+          ]
+        },
+        {
+          "title": "Habla con Wantz",
+          "kind": "story",
+          "reward": "Tienda de Wantz (perdible)",
+          "linkTask": "wantz",
+          "steps": [
+            "En el sendero, antes de Seymour Flux, habla con Wantz.",
+            "Si no hablas con él aquí, pierdes su tienda: es uno de los 15 controles críticos."
+          ],
+          "note": "Perdible permanente: confirma la conversación con Wantz."
+        },
+        {
+          "title": "Jupiter Crest (arma Celestial de Kimahri)",
+          "kind": "get",
+          "reward": "Jupiter Crest",
+          "linkTask": "route-gagazet-jupiter-crest",
+          "steps": [
+            "Después de Seymour Flux, busca el cofre entre las columnas.",
+            "Ábrelo para conseguir el Jupiter Crest (necesario para potenciar el Longinus/Spirit Lance de Kimahri)."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "gagazet-seymour-flux",
+      "area": "Seymour Flux",
+      "body": [
+        "En lo alto de la montaña, Seymour vuelve transformado. Es uno de los combates más duros de la historia."
+      ],
+      "objectives": [
+        {
+          "title": "Seymour Flux",
+          "kind": "boss",
+          "stat": "70.000 HP · débil: — · roba: Elixir",
+          "linkTask": "boss-seymour-flux",
+          "intro": "Viene con su apéndice Mortibody, que le drena vida al grupo y reduce tu contador de acciones. Sus golpes fuertes son Lanza de la Atrofia (Zombi) y Cruz Cortante (~2.500 a todos).",
+          "steps": [
+            "Gestiona el Zombi de Lanza de la Atrofia: o lo curas, o lo aprovechas (un aliado zombi recibe curación como daño... úsalo con cabeza).",
+            "Mantén Concha (Shell) y la vida alta del grupo para aguantar Cruz Cortante.",
+            "El Mortibody reduce tus acciones y drena vida: no lo ignores, pero el objetivo principal es Seymour.",
+            "Prisa en tus atacantes, físicos fuertes (Auron) y Límites de eón; róbale un Elixir si quieres.",
+            "Cuida los estados que inflige y no te quedes sin curación de área."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "gagazet-caverna",
+      "area": "Caverna sagrada · Pruebas, Jecht 10/10 y Sanctuary Keeper",
+      "body": [
+        "Dentro de la montaña hay pruebas acuáticas, la última esfera de Jecht y el guardián del santuario antes de Zanarkand."
+      ],
+      "objectives": [
+        {
+          "title": "Pruebas acuáticas y cofres",
+          "kind": "puzzle",
+          "reward": "Esfera llave nv.1 · Esfera de fortuna · Esfera de retorno · Anillo de recuperación · Arenga",
+          "linkTask": "route-gagazet-second-trial",
+          "steps": [
+            "Completa la prueba de puntería de Wakka (prueba acuática 1) y abre el cofre de la Esfera llave nv.1.",
+            "Completa la prueba de colores (prueba acuática 2) y abre el cofre de la Esfera de fortuna.",
+            "En la piscina lateral, abre los cofres de Esfera de retorno y Anillo de recuperación.",
+            "En la grieta reparada, abre el cofre de la Arenga."
+          ]
+        },
+        {
+          "title": "Esfera de Jecht 10/10",
+          "kind": "get",
+          "reward": "Grabación 10/10 (completa la colección de esferas de Jecht)",
+          "linkTask": "jecht-gagazet",
+          "steps": [
+            "Recoge la última esfera de Jecht (10/10) en Monte Gagazet para completar la colección."
+          ]
+        },
+        {
+          "title": "Sanctuary Keeper",
+          "kind": "boss",
+          "stat": "40.000 HP · débil: — · se cura con Curaga a media vida",
+          "linkTask": "boss-sanctuary-keeper",
+          "intro": "El guardián del santuario cierra Gagazet. Contraataca y usa Alas de fotón (estados) y Aliento mágico.",
+          "steps": [
+            "Mantén Prisa y físicos fuertes; cuidado con sus contraataques.",
+            "Cuando baje de la mitad, empieza a curarse con Curaga: sube tu daño por turno para superar su curación.",
+            "Limpia los estados de Alas de fotón (Confusión, etc.) de inmediato.",
+            "Los Límites de eón y Overdrives ayudan a romper su vida rápido."
+          ]
+        },
+        {
+          "title": "Guarda antes de Zanarkand",
+          "kind": "save",
+          "linkTask": "route-save-before-zanarkand",
+          "steps": [
+            "A la salida de la caverna, guarda antes de entrar en Zanarkand: a partir de aquí la vuelta atrás se complica."
+          ]
+        }
+      ]
+    }
+  ],
+  "checklistTitle": "CHECKLIST ANTES DE ENTRAR EN ZANARKAND",
+  "checklist": [
+    "Biran y Yenke derrotados (roba Esfera llave nv.3)",
+    "Ronso Rages aprendidas por Kimahri (Lancet)",
+    "Cofres del sendero (Esfera llave nv.4, 20.000 guiles, Protector defensivo, Esfera de VIT)",
+    "Wantz (perdible) confirmado",
+    "Jupiter Crest recogido (arma Celestial de Kimahri)",
+    "Seymour Flux derrotado",
+    "Pruebas acuáticas y cofres de la caverna",
+    "Esfera de Jecht 10/10 (colección completa)",
+    "Sanctuary Keeper derrotado",
+    "Guardado antes de Zanarkand"
+  ],
+  "bosses": [],
+  "farming": [
+    "Gagazet es ideal para que Kimahri complete Ronso Rages con Lancet (Aliento de fuego, Aliento pétreo, Perdición, Aqua Breath, etc.).",
+    "Las creaciones de zona de la Arena empiezan a rendir de verdad: captura especies de Gagazet al pasar.",
+    "Con la esfera de Jecht 10/10 tienes lista una parte del contenido de coleccionables."
+  ],
+  "versionNotes": [
+    "Contenido International/HD idéntico en Switch 2.",
+    "Wantz aparece también en Gagazet en las versiones HD; su tienda es perdible si no hablas con él."
+  ],
+  "community": [
+    "Perdibles nº1 de Gagazet: Wantz y el Jupiter Crest. Ambos fáciles de pasar por alto con la tensión de los jefes.",
+    "Contra Seymour Flux, el consenso: gestiona el Zombi, mantén Concha y vida alta, y no dejes que el Mortibody te ahogue el ritmo."
+  ]
+}

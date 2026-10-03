@@ -1,0 +1,292 @@
+{
+  "creations": {
+    "zone": [
+      "Stratoavis",
+      "Malboro Menace",
+      "Kottos",
+      "Coeurlregina",
+      "Jormungand",
+      "Cactuar King",
+      "Espada",
+      "Abyss Worm",
+      "Chimerageist",
+      "Don Tonberry",
+      "Catoblepas",
+      "Abaddon",
+      "Vorban"
+    ],
+    "species": [
+      "Fenrir",
+      "Ornitholestes",
+      "Pteryx",
+      "Hornet",
+      "Vidatu",
+      "One-Eye",
+      "Jumbo Flan",
+      "Nega Element",
+      "Tanket",
+      "Fafnir",
+      "Sleep Sprout",
+      "Bomb King",
+      "Juggernaut",
+      "Ironclad"
+    ],
+    "original": [
+      "Earth Eater",
+      "Greater Sphere",
+      "Catastrophe",
+      "Th’uban",
+      "Neslug",
+      "Ultima Buster",
+      "Shinryu",
+      "Nemesis"
+    ]
+  },
+  "details": [
+    [
+      "Stratoavis",
+      "Zona",
+      "Captura 1 de cada especie de Besaid",
+      "Stamina Tonic ×99",
+      "Ciega sus ataques físicos; sirve como primera creación."
+    ],
+    [
+      "Malboro Menace",
+      "Zona",
+      "Captura 1 de cada especie de Kilika",
+      "Poison Fang ×99",
+      "Abre con protección contra estados y elimina rápido sus tentáculos de estado."
+    ],
+    [
+      "Kottos",
+      "Zona",
+      "Captura 1 de cada especie de Mi’ihen",
+      "Soul Spring ×99",
+      "Counterattack castiga cada golpe; usa Protect y daño alto. Suelta Healing Spring para esferas."
+    ],
+    [
+      "Coeurlregina",
+      "Zona",
+      "Captura 1 de cada especie de Rocas Hongo",
+      "Candle of Life ×99",
+      "Prioriza inmunidad a muerte y daño rápido."
+    ],
+    [
+      "Jormungand",
+      "Zona",
+      "Captura 1 de cada especie de Djose",
+      "Petrify Grenade ×99",
+      "Stoneproof evita que su mirada termine la pelea."
+    ],
+    [
+      "Cactuar King",
+      "Zona",
+      "Captura 1 de cada especie de Llanura de los Rayos",
+      "Chocobo Wing ×99",
+      "Mucha evasión: Suerte/Puntería, overdrives o magia fiable."
+    ],
+    [
+      "Espada",
+      "Zona",
+      "Captura 1 de cada especie de Macalania",
+      "Shining Gem ×60",
+      "Resiste su daño físico y usa celestiales/Quick Hit."
+    ],
+    [
+      "Abyss Worm",
+      "Zona",
+      "Captura 1 de cada especie de Bikanel",
+      "Shadow Gem ×99",
+      "Lento y con muchos PV; Hastega y daño físico sostenido."
+    ],
+    [
+      "Chimerageist",
+      "Zona",
+      "Captura 1 de cada especie de Llanura de la Calma",
+      "Farplane Wind ×60 + cofre de Nirvana",
+      "Usa Nul-elementos o armadura elemental; primera prueba de la Arena."
+    ],
+    [
+      "Don Tonberry",
+      "Zona",
+      "Captura 1 de cada especie de la Caverna del Orador Robado",
+      "Silver Hourglass ×40",
+      "Base del truco AP: Overdrive→AP + Triple AP + Triple Overdrive."
+    ],
+    [
+      "Catoblepas",
+      "Zona",
+      "Captura 1 de cada especie de Monte Gagazet",
+      "Blossom Crown",
+      "Necesario para Hermanas Magus; usa Stoneproof y un eón ante su ataque final."
+    ],
+    [
+      "Abaddon",
+      "Zona",
+      "Captura 1 de cada especie del Interior de Sinh",
+      "Lunar Curtain ×99",
+      "Disipa sus barreras y usa daño que atraviese defensas."
+    ],
+    [
+      "Vorban",
+      "Zona",
+      "Captura 1 de cada especie de Ruinas Omega",
+      "Designer Wallet ×60",
+      "Alta defensa física; rompe defensa o usa celestiales."
+    ],
+    [
+      "Fenrir",
+      "Especie",
+      "Captura 3 de cada lupino",
+      "Chocobo Feather ×99",
+      "Muy rápido; farmea Agility Spheres con golpes fiables."
+    ],
+    [
+      "Ornitholestes",
+      "Especie",
+      "Captura 3 de cada reptil",
+      "Stamina Spring ×99",
+      "Alta evasión; overdrives y Suerte reducen fallos."
+    ],
+    [
+      "Pteryx",
+      "Especie",
+      "Captura 5 de cada ave",
+      "Mega Phoenix ×99",
+      "Ciega y usa ataques precisos; fuente de Evasion Spheres."
+    ],
+    [
+      "Hornet",
+      "Especie",
+      "Captura 4 de cada avispa",
+      "Mana Tonic ×60",
+      "Stoneproof y precisión alta; fuente de Accuracy Spheres."
+    ],
+    [
+      "Vidatu",
+      "Especie",
+      "Captura 4 de cada diablillo",
+      "Mana Spring ×99",
+      "Absorbe elementos; usa daño físico o no elemental."
+    ],
+    [
+      "One-Eye",
+      "Especie",
+      "Captura 4 de cada ojo",
+      "Stamina Tablet ×60",
+      "Mátalo antes de sus estados; mejor fuente de Triple AP y Magic Defense Spheres."
+    ],
+    [
+      "Jumbo Flan",
+      "Especie",
+      "Captura 3 de cada flan",
+      "Twin Stars ×60",
+      "Inmune al físico: Reflect + Flare/Ultima o Ánima; fuente de Magic Spheres."
+    ],
+    [
+      "Nega Element",
+      "Especie",
+      "Captura 3 de cada elemental",
+      "Star Curtain ×99",
+      "Contrarresta magia; usa físico celestial y protección mágica."
+    ],
+    [
+      "Tanket",
+      "Especie",
+      "Captura 3 de cada enemigo acorazado",
+      "Gold Hourglass ×99",
+      "Golpea muy fuerte; Protect y Auto-Phoenix. Fuente de Defense Spheres."
+    ],
+    [
+      "Fafnir",
+      "Especie",
+      "Captura 4 de cada dragón",
+      "Purifying Salt ×99",
+      "Sus tres fases cambian ataques; fuente de Light Curtains y Defense mágica útil."
+    ],
+    [
+      "Sleep Sprout",
+      "Especie",
+      "Captura 5 de cada hongo",
+      "Healing Spring ×99",
+      "Su contraataque mata; vence de un golpe. Fuente rápida de Teleport Spheres."
+    ],
+    [
+      "Bomb King",
+      "Especie",
+      "Captura 5 de cada bomba",
+      "Turbo Ether ×60",
+      "Crece al recibir golpes; remata antes de que sus contraataques escalen."
+    ],
+    [
+      "Juggernaut",
+      "Especie",
+      "Captura 5 de cada rumiante",
+      "Light Curtain ×99",
+      "Invoca un eón ante Salvo; fuente de Strength Spheres."
+    ],
+    [
+      "Ironclad",
+      "Especie",
+      "Captura 10 de cada gigante de hierro",
+      "Mana Tablet ×60",
+      "Alta defensa y contraataques; Armor Break/celestiales. Fuente de HP Spheres."
+    ],
+    [
+      "Earth Eater",
+      "Original",
+      "Desbloquea 2 creaciones de zona",
+      "Three Stars ×60",
+      "Derríbalo y controla su contraataque; fuente de Fortune Spheres."
+    ],
+    [
+      "Greater Sphere",
+      "Original",
+      "Desbloquea 2 creaciones de especie",
+      "Supreme Gem ×60",
+      "Contraataca según la acción; usa overdrives medidos. Fuente de Luck Spheres."
+    ],
+    [
+      "Catastrophe",
+      "Original",
+      "Desbloquea 6 creaciones de zona",
+      "Door to Tomorrow ×99",
+      "Rompe la coraza y evita estados; desbloquea material de Overdrive→AP."
+    ],
+    [
+      "Th’uban",
+      "Original",
+      "Desbloquea 6 creaciones de especie",
+      "Gambler’s Spirit ×99",
+      "Disipa y usa armadura endgame; su aliento elimina protecciones."
+    ],
+    [
+      "Neslug",
+      "Original",
+      "Captura 1 de cada especie capturable",
+      "Winning Formula ×99",
+      "Ataque Reels o ráfaga multigolpe antes de que regenere dentro de la concha."
+    ],
+    [
+      "Ultima Buster",
+      "Original",
+      "Captura 5 de cada especie capturable",
+      "Dark Matter ×99",
+      "Protección contra estados y estadísticas altas; destruye apéndices con multigolpes."
+    ],
+    [
+      "Shinryu",
+      "Original",
+      "Captura 2 de Splasher, Achelous y Maelspike",
+      "Megalixir ×30",
+      "Solo Tidus, Wakka y Rikku; Stoneproof y Attack Reels."
+    ],
+    [
+      "Nemesis",
+      "Original",
+      "Captura 10 de cada especie y derrota todas las demás creaciones",
+      "Master Sphere ×10",
+      "Quick Hit; invoca un eón antes de Armageddon. Mug evita la contra de Ultima de Steal."
+    ]
+  ]
+}

@@ -1,0 +1,94 @@
+{
+  "phase": 13,
+  "title": "Caverna del Orador Robado",
+  "lead": "La Caverna del Orador Robado (Cueva Sumergida) es una mazmorra opcional pero muy valiosa que sale de la Llanura de la Calma. Dentro consigues al eón Yojimbo mediante una negociación de precio, además de cofres jugosos y enemigos oscuros. No es obligatoria para la historia, pero sí para el 100 % (y Yojimbo, con su técnica Zanmato, es un salvavidas contra los superjefes del postgame).",
+  "estimatedTime": "30–45 min",
+  "newMechanics": [
+    "Eón de pago: Yojimbo se contrata negociando gil",
+    "Afinidad de Yojimbo (motivo + trato influyen en sus técnicas)"
+  ],
+  "gridNote": "Lleva curación abundante y, si puedes, resistencia a la oscuridad: los enemigos elementales oscuros de aquí pegan fuerte. No necesitas nada especial del tablero para Yojimbo (se contrata, no se derrota a lo bruto).",
+  "sections": [
+    {
+      "id": "cavern-galerias",
+      "area": "Caverna · Galerías y cofres",
+      "map": "cavern-route",
+      "body": ["Baja por las galerías recogiendo todos los cofres antes de llegar a la cámara del Orador."],
+      "objectives": [
+        {
+          "title": "Cofres de las galerías",
+          "kind": "get",
+          "reward": "Elixir mágico · Esfera llave nv.2 · 2 Megapociones · Brazo flexible · Esfera de PM · 2 Pociones X · Esfera de fortuna",
+          "linkTask": "route-cavern-fortune-sphere",
+          "steps": [
+            "En el primer ramal, abre el cofre del Elixir mágico.",
+            "En el ramal oriental, abre el cofre de la Esfera llave nv.2.",
+            "En las galerías, abre los cofres de 2 Megapociones, Brazo flexible, Esfera de PM y 2 Pociones X.",
+            "En el ramal occidental, abre el cofre de la Esfera de fortuna (¡objeto de tablero muy escaso!).",
+            "Coge el Diccionario Al Bhed 25 de la caverna."
+          ],
+          "note": "La Esfera de fortuna es rarísima: no te la dejes."
+        }
+      ]
+    },
+    {
+      "id": "cavern-yojimbo",
+      "area": "Cámara del Orador · Contratar a Yojimbo",
+      "body": ["En la cámara del Orador negocias con Yojimbo. No es un combate a muerte clásico: se une si la negociación va bien, y lo que ofrezcas ahora influye en lo que pagarás después por sus técnicas."],
+      "objectives": [
+        {
+          "title": "Guarda antes de negociar",
+          "kind": "save",
+          "linkTask": "route-save-before-yojimbo-contract",
+          "steps": ["Guarda en la esfera antes de la negociación: si el trato no sale como quieres, puedes recargar."]
+        },
+        {
+          "title": "Negocia y contrata a Yojimbo",
+          "kind": "boss",
+          "reward": "Eón Yojimbo (+ acceso a Zanmato)",
+          "linkTask": "yojimbo",
+          "intro": "Cuando te pregunte el MOTIVO, elige la opción honorable ('para derrotar al enemigo más poderoso'): sube su afinidad inicial.",
+          "steps": [
+            "Responde al motivo con la opción más honorable (mejor afinidad).",
+            "En el precio, ofrece un trato JUSTO: ni tacaño (se ofende) ni excesivo (malgastas gil).",
+            "Una referencia útil es rondar la mitad de lo que te pide de salida y subir poco a poco.",
+            "Un buen primer trato + buena afinidad abaratan sus técnicas (incluida Zanmato) más adelante.",
+            "Registra el motivo y el precio final elegidos."
+          ],
+          "note": "Yojimbo ataca según su afinidad y el pago de cada invocación: cuanto mejor lo trates, mejores técnicas (Daigoro → Kozuka → Wakizashi → Zanmato)."
+        },
+        {
+          "title": "Registra el trato de Yojimbo",
+          "kind": "story",
+          "linkTask": "route-yojimbo-contract-choice",
+          "steps": ["Anota el motivo y el precio final: sirven de referencia para gestionar su afinidad en el postgame."]
+        }
+      ]
+    }
+  ],
+  "checklistTitle": "CHECKLIST ANTES DE VOLVER A LA RUTA PRINCIPAL",
+  "checklist": [
+    "Cofres de las galerías (incl. Esfera de fortuna)",
+    "Diccionario Al Bhed 25",
+    "Guardado antes de la negociación",
+    "Yojimbo contratado (motivo honorable + trato justo)",
+    "Motivo y precio de Yojimbo registrados"
+  ],
+  "bosses": [],
+  "farming": [
+    "La caverna es un buen sitio para AP contra los enemigos oscuros si vas equipado contra oscuridad.",
+    "Yojimbo con Zanmato será tu recurso estrella contra Eones Oscuros y Penance en el postgame: cuida su afinidad desde ya."
+  ],
+  "altRoutes": [
+    "Es una mazmorra totalmente opcional: puedes ignorarla para la historia, pero Yojimbo es casi imprescindible para el 100 %.",
+    "Si vas justo de gil, farmea un poco en la Llanura antes de negociar para poder pagar un trato decente."
+  ],
+  "versionNotes": [
+    "Contenido International/HD idéntico en Switch 2.",
+    "La mecánica de afinidad/pago de Yojimbo (y Zanmato) es la misma en todas las versiones."
+  ],
+  "community": [
+    "Consejo muy repetido: elige el motivo honorable y ofrece un precio razonable; así Yojimbo sale más barato y con mejor afinidad para Zanmato.",
+    "No malgastes gil sobrepagando en el primer trato: la afinidad sube más con buen trato continuado que con un pago enorme puntual."
+  ]
+}

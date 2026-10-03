@@ -1,0 +1,251 @@
+{
+  "phase": 3,
+  "title": "Kilika",
+  "lead": "Kilika arde tras el paso de Sinh. Aquí rescatas a una niña, recorres el bosque (con el opcional Lord Ochu), superas el segundo Claustro de los Ritos y consigues a Ifrit. También está el cofre de destrucción de Kilika, otro de los necesarios para el eón oculto Ánima. Sigue el orden de abajo y no te dejarás nada antes de embarcar hacia Luca.",
+  "estimatedTime": "45–65 min",
+  "newMechanics": [
+    "Lancet de Kimahri (aprender técnicas de enemigos)",
+    "Segundo Claustro de los Ritos (puzle de esferas de Kilika)",
+    "Jefe opcional (Lord Ochu) con estrategia de sueño/regeneración"
+  ],
+  "gridNote": "En estándar, con Ifrit el grupo gana un pegador de fuego potente. Sube a Lulu hacia Fira si puedes: el fuego domina toda esta fase (Ochu y Geneaux son débiles al fuego).",
+  "sections": [
+    {
+      "id": "kilika-pueblo",
+      "area": "Pueblo de Kilika · Haz esto antes del bosque",
+      "map": "kilika-route",
+      "body": [
+        "Tras el envío de los difuntos y las escenas, Tidus despierta en la posada. Resuelve el pueblo entero antes de ir con Wakka al muelle."
+      ],
+      "objectives": [
+        {
+          "title": "Guarda primero",
+          "kind": "save",
+          "steps": ["Usa la esfera de viaje de la posada para guardar y recuperar PV/PM."]
+        },
+        {
+          "title": "Cofre de 3 Pociones",
+          "kind": "get",
+          "reward": "3 Pociones",
+          "linkTask": "route-kilika-hut-potions",
+          "steps": [
+            "Sal de la posada.",
+            "Entra en la cabaña de la zona superior izquierda del área residencial (al norte de la posada).",
+            "Abre el cofre con 3 Pociones."
+          ]
+        },
+        {
+          "title": "Salva a la niña del derrumbe",
+          "kind": "story",
+          "reward": "Se cobra en la taberna (Éter)",
+          "linkTask": "route-kilika-save-child",
+          "steps": [
+            "Desde la posada, ve hacia el oeste, hacia los muelles.",
+            "Verás una casa dañada con una niña dentro.",
+            "Acércate rápido y pulsa el botón de acción para sacarla antes de que se derrumbe."
+          ],
+          "note": "Hazlo en cuanto la veas; la recompensa se recoge en la taberna."
+        },
+        {
+          "title": "Taberna: Éter del rescate",
+          "kind": "get",
+          "reward": "Éter",
+          "linkTask": "route-kilika-child-ether",
+          "steps": [
+            "Entra en la taberna, a la derecha de la cabaña donde despertaste.",
+            "Abre el cofre con el Éter (recompensa por salvar a la niña)."
+          ]
+        },
+        {
+          "title": "Diccionario Al Bhed IV",
+          "kind": "get",
+          "reward": "Diccionario Al Bhed 04",
+          "linkTask": "primer-4",
+          "steps": ["En la misma taberna, coge el Diccionario Al Bhed IV del mostrador."],
+          "note": "No salgas al bosque sin el Éter y el diccionario."
+        },
+        {
+          "title": "Compras (opcional)",
+          "kind": "shop",
+          "steps": [
+            "La comerciante mayor (junto al cofre del sur) vende armas y armaduras para todo el grupo.",
+            "No compres arma para Wakka: hay una gratis en el bosque (Cazatalentos).",
+            "Gasta solo en quien no haya mejorado equipo todavía."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "kilika-bosque",
+      "area": "Bosque de Kilika · Ruta completa",
+      "body": ["Habla con Wakka en el muelle este para partir; luego vuelve al oeste y sube al norte, al bosque. Guarda en la esfera de la entrada."],
+      "objectives": [
+        {
+          "title": "Aprende el turbo de Kimahri (Cañón de semillas)",
+          "kind": "boss",
+          "reward": "Kimahri aprende Cañón de semillas",
+          "steps": [
+            "En el primer combate guiado contra una Ragora, mete a Kimahri en el grupo.",
+            "Usa Alma de dragón (Lancet) sobre la Ragora.",
+            "Confirma que aparece el mensaje de aprendizaje de Cañón de semillas."
+          ],
+          "note": "Haz Lancet a cada enemigo nuevo: así vas coleccionando técnicas de Kimahri."
+        },
+        {
+          "title": "Cofre del camino derecho",
+          "kind": "get",
+          "reward": "2 Esferas de magia",
+          "linkTask": "route-kilika-mana-spheres",
+          "steps": [
+            "Desde la entrada, ve hacia el este (derecha).",
+            "Sigue hasta el final del ramal.",
+            "Abre el cofre con 2 Esferas de magia y regresa a la entrada."
+          ]
+        },
+        {
+          "title": "Arma gratis para Wakka",
+          "kind": "get",
+          "reward": "Cazatalentos (Golpe frío + Ojo penetrante)",
+          "linkTask": "route-kilika-scout",
+          "steps": [
+            "Desde la entrada, toma el camino oeste (izquierda).",
+            "En la primera bifurcación, busca un sendero estrecho que sube hacia el norte.",
+            "Sigue ese sendero oculto y abre el cofre con el Cazatalentos.",
+            "Equípalo a Wakka: viene de lujo contra las abejas del bosque."
+          ]
+        },
+        {
+          "title": "Regalos de los legionarios",
+          "kind": "get",
+          "reward": "Panacea · Ultrapoción · Esfera de suerte",
+          "linkTask": "route-kilika-luck-sphere",
+          "steps": [
+            "Sigue el recorrido exterior hacia el norte.",
+            "Habla dos veces con la primera legionaria para recibir una Panacea.",
+            "Continúa al norte y habla con la siguiente legionaria para una Ultrapoción.",
+            "Toma el camino central hacia el norte y abre el cofre con la Esfera de suerte."
+          ],
+          "note": "No uses aún la Esfera de suerte: crea una casilla de Suerte +4, pero todavía no tienes Esferas de fortuna para activarla."
+        },
+        {
+          "title": "3 Colas de fénix (truco de los legionarios)",
+          "kind": "tip",
+          "reward": "3 Colas de fénix",
+          "steps": [
+            "Acércate a Lord Ochu desde el lado oeste e inicia el combate.",
+            "Selecciona Huir de inmediato.",
+            "La primera vez que huyes, los legionarios te dan 3 Colas de fénix.",
+            "Después puedes guardar y volver a por él de verdad."
+          ]
+        },
+        {
+          "title": "Derrota a Lord Ochu (opcional)",
+          "kind": "boss",
+          "stat": "4.649 HP · débil a FUEGO · roba: —",
+          "reward": "Elixir (Luzzu) + Escudo antifuego",
+          "linkTask": "boss-lord-ochu",
+          "intro": "Opcional, pero en una partida top merece la pena. Antes: habla dos veces con Luzzu para 4 Antídotos, guarda en la entrada y llena el turbo de Valefor.",
+          "steps": [
+            "Lulu lanza Piro/Fuego sin parar (es su debilidad).",
+            "Cura el Veneno de inmediato con Antídotos o Esuna.",
+            "Cuando baje de ~2.000 HP cambia de patrón y empieza a lanzar Terremoto.",
+            "Invoca a Valefor antes de despertarlo: es volador e inmune a Terremoto.",
+            "Usa Ala sónica para retrasar sus turnos.",
+            "Cuando se duerma (verás las Z), despiértalo con un ataque físico para que no se regenere.",
+            "Remátalo con Lluvia de muerte para intentar Exterminio."
+          ],
+          "note": "Tras vencerlo: habla con Luzzu (Elixir) y con la legionaria al oeste (escudo antifuego para Tidus). Puede dejar Esfera de PM y, raramente, Esfera de VIT: no reinicies mucho buscándola."
+        }
+      ]
+    },
+    {
+      "id": "kilika-camino-templo",
+      "area": "Camino del templo · Sinspawn Geneaux",
+      "body": ["Tras la Esfera de suerte, ve al este hasta la orilla y sube al norte, a las escaleras del templo. Guarda antes de subir. En las escaleras ataca Sinspawn Geneaux."],
+      "objectives": [
+        {
+          "title": "Sinspawn Geneaux",
+          "kind": "boss",
+          "stat": "Cuerpo 3.000 · Tentáculos 450 · débil FUEGO (absorbe AGUA)",
+          "linkTask": "boss-sinspawn-geneaux",
+          "steps": [
+            "Empieza destruyendo los DOS tentáculos: mientras existan, absorben la magia dirigida al cuerpo.",
+            "No uses Agua: la absorbe.",
+            "El cuerpo empieza en coraza; solo lo penetra el arma perforante de Kimahri hasta que se abre.",
+            "Con los tentáculos fuera, castiga el cuerpo con Piro/Fuego de Lulu.",
+            "Si Wakka tiene Ataque Silencio, úsalo para que Geneaux no lance Agua.",
+            "Yuna puede usar Antimarea (NulTide) para anular sus ataques de agua.",
+            "Cuando salga de la coraza, ataca con todo."
+          ],
+          "note": "Los tentáculos dan Esferas de habilidad; el cuerpo, Esferas de fuerza."
+        }
+      ]
+    },
+    {
+      "id": "kilika-claustro",
+      "area": "Templo de Kilika · Claustro de los Ritos e Ifrit",
+      "body": ["Guarda dentro del templo, mira las escenas y entra al Claustro. El objetivo doble: conseguir el cofre de destrucción (necesario para Ánima) y obtener a Ifrit."],
+      "objectives": [
+        {
+          "title": "Resolver el Claustro y abrir el cofre de destrucción",
+          "kind": "puzzle",
+          "reward": "Armadura de destrucción (protección elemental) + acceso a Ifrit",
+          "linkTask": "kilika-destruction",
+          "steps": [
+            "Coge la Esfera de Kilika del pedestal de la izquierda.",
+            "Colócala en el hueco junto a la puerta: se incendia. Retírala para apagarla y la puerta se abre. Llévate la esfera.",
+            "En la sala siguiente, inserta la Esfera de Kilika en el hueco de la pared norte: aparece un símbolo sobre la repisa.",
+            "Retira la Esfera de Kilika, ponla en una repisa lateral y toca el símbolo para abrir la pared.",
+            "Retira la Esfera de obstrucción (Glyph) y déjala en una repisa lateral.",
+            "Entra en la sala en llamas, ve a la derecha y pisa el interruptor del suelo: el pedestal se teletransporta desde la sala anterior.",
+            "Coge la Esfera de Kilika de la pared derecha (apaga las llamas) y colócala en el pedestal.",
+            "Vuelve a la sala anterior, coge la Esfera de obstrucción y ponla en el hueco donde estaba la Esfera de Kilika (apaga el fuego): se abre una cámara secreta.",
+            "Empuja el pedestal (con la Esfera de Kilika) hasta el interruptor del suelo: una sección de la plataforma baja.",
+            "Baja, coge la Esfera de Kilika del nuevo hueco y déjala en el hueco junto a la salida.",
+            "Sube a la cámara secreta de la plataforma superior y coge la Esfera de destrucción.",
+            "Bájala y colócala en el nuevo hueco bajo la cornisa: la pared se rompe.",
+            "Abre el cofre para conseguir el tesoro de destrucción (confirma el tesoro necesario para Ánima).",
+            "Recupera la Esfera de Kilika del hueco de la salida y cruza la puerta."
+          ],
+          "note": "Este es el 3.º de los 6 cofres de destrucción necesarios para el eón oculto Ánima."
+        },
+        {
+          "title": "Obtén a Ifrit",
+          "kind": "story",
+          "reward": "Ifrit + turbo Hellfire (Infierno)",
+          "linkTask": "aeon-ifrit",
+          "steps": ["Completa el Claustro y entra en la cámara del eón: Yuna consigue a Ifrit."],
+          "note": "Aprende su turbo desde el menú de eones cuando cargue."
+        }
+      ]
+    }
+  ],
+  "checklistTitle": "CHECKLIST ANTES DE EMBARCAR HACIA LUCA",
+  "checklist": [
+    "Niña de Kilika rescatada",
+    "3 Pociones del pueblo (cabaña noroeste)",
+    "Éter de la taberna (recompensa del rescate)",
+    "Diccionario Al Bhed IV (mostrador de la taberna)",
+    "Cañón de semillas aprendido por Kimahri (Lancet a la Ragora)",
+    "2 Esferas de magia (camino derecho del bosque)",
+    "Cazatalentos para Wakka (sendero oculto oeste)",
+    "Panacea, Ultrapoción y Esfera de suerte (legionarios)",
+    "3 Colas de fénix (truco de huir de Ochu)",
+    "Lord Ochu derrotado + Elixir y escudo antifuego (opcional)",
+    "Cofre de destrucción de Kilika (3.º para Ánima)",
+    "Ifrit conseguido"
+  ],
+  "bosses": [],
+  "farming": [
+    "Cuatro especies capturables (Abeja asesina, Ragora, Dinonix, Elemento amarillo): vuelve con armas de Captura para la Arena.",
+    "El bosque es buen sitio para subir AP antes de Lord Ochu con encuentros de fuego."
+  ],
+  "versionNotes": [
+    "Contenido International/HD idéntico en Switch 2; puedes acelerar los combates guiados.",
+    "El cofre de destrucción y su tesoro son parte del requisito de Ánima en todas las versiones."
+  ],
+  "community": [
+    "El truco de huir de Lord Ochu para las 3 Colas de fénix es un clásico de la comunidad: hazlo antes de combatirlo de verdad.",
+    "Error común: salir al bosque sin el Éter/Primer IV de la taberna, o irse de Kilika sin el cofre de destrucción."
+  ]
+}

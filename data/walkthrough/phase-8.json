@@ -1,0 +1,145 @@
+{
+  "phase": 8,
+  "title": "Llanura de los Rayos",
+  "lead": "Un campo eléctrico eterno donde los rayos caen sin parar. Es un tramo corto pero con dos alicientes: el minijuego de esquivar rayos (con recompensas escalonadas muy jugosas) y las piedras Qactuar, que inician una cadena de secretos para más adelante. También hay que responder bien a Rin para su diccionario. No hay jefe: la fase la definen la exploración y los esquives.",
+  "estimatedTime": "25–45 min",
+  "newMechanics": [
+    "Esquivar rayos (pulsa en el destello para esquivar)",
+    "Recompensas por rachas de esquives (5, 10, 20, 50, 100, 150)",
+    "Piedras Qactuar (inicio de una cadena de secretos)"
+  ],
+  "gridNote": "En estándar no cambia nada aquí: es una fase de exploración. Si vas a por las recompensas de esquives, ten paciencia; las Esferas de fuerza/VIT de las rachas altas son un buen empujón para el tablero.",
+  "sections": [
+    {
+      "id": "thunder-sur",
+      "area": "Zona sur · Cofres bajo la tormenta",
+      "map": "thunder-route",
+      "body": [
+        "Los pararrayos marcan el camino. Ve de torre en torre para reducir los impactos y abre los cofres del tramo sur."
+      ],
+      "objectives": [
+        {
+          "title": "Cofres del tramo sur",
+          "kind": "get",
+          "reward": "Balón de agua · 2 Colas de fénix · 5.000 guiles · 2 Ultrapociones",
+          "linkTask": "route-thunder-5000-gil",
+          "steps": [
+            "Junto al primer pararrayos, abre el cofre del Balón de agua.",
+            "En el desvío oriental, abre el cofre de 2 Colas de fénix.",
+            "En el muro occidental, abre el cofre de 5.000 guiles.",
+            "En el desvío occidental, abre el cofre de 2 Ultrapociones."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "thunder-agencia",
+      "area": "Agencia de Rin · Diccionario XIV",
+      "body": [
+        "En la Agencia puedes descansar, comprar y hablar con Rin, que te hace una pregunta clave para un diccionario. También hay un libro que explica el minijuego de esquivar rayos."
+      ],
+      "objectives": [
+        {
+          "title": "Responde bien a Rin (Diccionario XIV)",
+          "kind": "story",
+          "reward": "Diccionario Al Bhed 14",
+          "linkTask": "route-thunder-rin-primer-choice",
+          "steps": [
+            "Habla con Rin en la Agencia.",
+            "Responde correctamente a su pregunta para conseguir el Diccionario Al Bhed 14.",
+            "Consulta el libro de la Agencia: explica cómo funciona esquivar rayos y sus recompensas."
+          ],
+          "note": "El Diccionario 14 se obtiene aquí; no lo pases por alto."
+        }
+      ]
+    },
+    {
+      "id": "thunder-norte",
+      "area": "Zona norte · Cofres y salida",
+      "body": [
+        "Tras la conversación de Yuna en la zona norte se abren varios cofres. Guarda antes de entrar en Macalania."
+      ],
+      "objectives": [
+        {
+          "title": "Cofres del tramo norte",
+          "kind": "get",
+          "reward": "Poción X · Éter · 2.000 guiles · Escudo amarillo · Panacea",
+          "linkTask": "route-thunder-yellow-shield",
+          "steps": [
+            "En la entrada norte, abre el cofre de Poción X.",
+            "Tras la conversación de Yuna, abre los cofres de Éter y 2.000 guiles.",
+            "Junto al pararrayos, abre el cofre del Escudo amarillo (resistencia al rayo).",
+            "En el desvío occidental del norte, abre el cofre de la Panacea."
+          ]
+        },
+        {
+          "title": "Guarda antes de Macalania",
+          "kind": "save",
+          "linkTask": "route-save-before-macalania",
+          "steps": [
+            "En la salida norte, guarda antes de entrar en el bosque de Macalania."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "thunder-esquives",
+      "area": "Minijuego de esquivar rayos · Recompensas y Qactuar",
+      "body": [
+        "Opcional pero muy rentable: esquiva rayos seguidos para cobrar recompensas escalonadas en la casa del viajero. Las piedras Qactuar inician una cadena de secretos que se completa más adelante."
+      ],
+      "objectives": [
+        {
+          "title": "Cobra las recompensas por rachas de esquives",
+          "kind": "tip",
+          "reward": "Pociones X · Megapociones · Esferas de PM/fuerza/VIT · Omnielixires",
+          "linkTask": "audit-lightning-150",
+          "steps": [
+            "Esquiva pulsando el botón justo cuando el rayo destella (o quédate bajo un pararrayos para posicionarte).",
+            "5 esquives → 2 Pociones X.",
+            "10 esquives → 2 Megapociones.",
+            "20 esquives → 2 Esferas de PM.",
+            "50 esquives → 3 Esferas de fuerza.",
+            "100 esquives → 3 Esferas de VIT.",
+            "150 esquives → 4 Omnielixires.",
+            "Cobra cada recompensa en la casa del viajero."
+          ],
+          "note": "Las rachas altas son duras; para el 100 % te interesan sobre todo las Esferas de fuerza/VIT y los Omnielixires. La marca de 200 esquives (para el Mars Sigil de Lulu, su arma Celestial) se puede rematar más tarde con la nave."
+        },
+        {
+          "title": "Activa las piedras Qactuar",
+          "kind": "tip",
+          "reward": "Inicia la cadena de secretos Qactuar",
+          "linkTask": "qactuar-stones",
+          "steps": [
+            "Localiza y activa las piedras Qactuar repartidas por la llanura.",
+            "Registra que las has activado: la cadena continúa más adelante (Bikanel/desierto)."
+          ],
+          "note": "Las piedras Qactuar llevan a los 10 cactilios del desierto: son el SIGIL de RIKKU (Venus) para su arma Mano de Dios."
+        }
+      ]
+    }
+  ],
+  "checklistTitle": "CHECKLIST ANTES DE ENTRAR EN MACALANIA",
+  "checklist": [
+    "Cofres del tramo sur (Balón de agua, 2 Colas de fénix, 5.000 guiles, 2 Ultrapociones)",
+    "Diccionario Al Bhed 14 (respuesta correcta a Rin)",
+    "Cofres del tramo norte (Poción X, Éter, 2.000 guiles, Escudo amarillo, Panacea)",
+    "Recompensas de esquives que te interesen (Esferas de fuerza/VIT, Omnielixires)",
+    "Piedras Qactuar activadas",
+    "Guardado antes de Macalania"
+  ],
+  "bosses": [],
+  "farming": [
+    "El minijuego de esquives es una de las mejores fuentes tempranas de Esferas de fuerza/VIT y Omnielixires: si tienes paciencia, exprímelo.",
+    "Guarda el Escudo amarillo: la resistencia al rayo ayuda contra enemigos eléctricos cercanos."
+  ],
+  "versionNotes": [
+    "Contenido International/HD idéntico en Switch 2.",
+    "Las piedras Qactuar forman parte del contenido International/HD presente en Switch 2 (cadena de secretos del desierto)."
+  ],
+  "community": [
+    "Truco clásico para esquivar: colócate bajo un pararrayos y pulsa al ritmo del destello; muchos usan una goma/objeto para las rachas larguísimas de 200.",
+    "No te obsesiones con las 200 esquivas ahora: el Mars Sigil (Lulu) se puede rematar con la nave sin bloquear nada."
+  ]
+}

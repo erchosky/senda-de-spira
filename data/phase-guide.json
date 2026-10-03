@@ -1,0 +1,196 @@
+{
+  "_meta": {
+    "title": "Guía paso a paso · síntesis BradyGames",
+    "note": "Resúmenes y estrategias redactados con nuestras propias palabras a partir de la guía oficial BradyGames (FINAL FANTASY X/X-2 HD Remaster) y de las fuentes ya citadas en cada tarea. Solo FFX.",
+    "source": "Final Fantasy X-X2 HD Remaster Official Strategy Guide (BradyGames), sección Walkthrough (FFX)."
+  },
+  "1": {
+    "overview": "Prólogo de Zanarkand y ruinas de Baaj. Es un tramo tutorial: aprende el sistema por turnos, cambia de personaje y encadena Límites. No compres nada; conserva granadas y curativos para el inicio real en Besaid.",
+    "tips": [
+      "Sigue la flecha roja del mapa; abre cada cofre porque aquí no hay nada que se pierda de forma permanente.",
+      "Guarda antes de sumergirte en el templo de Baaj: es el primer punto donde conviene un guardado separado."
+    ],
+    "bosses": [
+      { "name": "Sinh (Sinspawn Ammes)", "tip": "Combate guiado. Carga los Límites de Tidus y Auron y remátalo con ataques normales; su ataque de área baja mucho la vida pero no puede matarte en este punto." },
+      { "name": "Klikk / Tros", "tip": "En Baaj, ataca directo y cura cuando bajen de la mitad. No necesitas estrategia especial; es para familiarizarte con Rikku y el nado." }
+    ]
+  },
+  "2": {
+    "overview": "Besaid presenta al grupo y su primer templo. Aquí empieza la caza de tesoros irreversibles: el cofre de destrucción del templo es NECESARIO para un eón oculto. Consíguelo antes de embarcar en el S.S. Liki.",
+    "tips": [
+      "Abre el cofre de destrucción del templo ANTES de empujar el pedestal final; si no, quedará bloqueado por un Eón Oscuro.",
+      "Habla con todos en el pueblo y reza en el templo para no dejar objetos ni diálogos atrás.",
+      "Guarda por separado antes de subir al barco: no podrás volver libremente por un tiempo."
+    ],
+    "bosses": [
+      { "name": "Kimahri (duelo)", "tip": "Combate de práctica; no necesitas ganar para avanzar, pero pégale con Tidus para ver su patrón." },
+      { "name": "Sinspawn Echuilles", "tip": "Elimina primero los Sinscale que invoca para cortar su acumulación; luego concentra el daño en el cuerpo. Cuidado con Drenaje cuando queden pocos secuaces." }
+    ]
+  },
+  "3": {
+    "overview": "Bosque y templo de Kilika, donde obtienes a Ifrit. El cofre de destrucción de Kilika vuelve a ser obligatorio para el eón oculto. Kimahri con arma de Penetración es clave contra el jefe del claustro.",
+    "tips": [
+      "Consigue el cofre de destrucción de Kilika en el claustro antes de terminar la prueba.",
+      "El opcional Lord Ochu da buena experiencia y objetos; merece la pena si vas sobrado de curación."
+    ],
+    "bosses": [
+      { "name": "Sinspawn Geneaux", "tip": "Rompe primero el caparazón (tentáculos) y luego el cuerpo; usa magia de área. Wakka o Lulu ayudan a limpiar los tentáculos." },
+      { "name": "Lord Ochu (opcional)", "tip": "Débil al fuego. Cura el Veneno constantemente con Esuna o antídotos; cuando se ponga a 'descansar', aprovecha para curarte antes de su siguiente racha." }
+    ]
+  },
+  "4": {
+    "overview": "Luca: torneo de blitzball, muelles y desbloqueo del minijuego. GANAR el torneo otorga recompensas que no se repiten, así que intenta llevarte la copa. Al salir podrás empezar a fichar jugadores.",
+    "tips": [
+      "Intenta ganar el torneo de Luca: la victoria da premios que no vuelven a ofrecerse.",
+      "No renueves contratos de blitzball todavía; ficha a los jugadores clave justo después de salir de Luca."
+    ],
+    "bosses": [
+      { "name": "Oblitzerator", "tip": "Usa el mando de la grúa (Trigger) para arrancarle la parte superior y reducir su vida de golpe; después remata con ataques. La máquina es débil al rayo." },
+      { "name": "Sahagin / máquinas del muelle", "tip": "Combates encadenados: usa a Wakka contra voladores y magia de rayo contra la máquina." }
+    ]
+  },
+  "5": {
+    "overview": "Camino de Mi'ihen: ocho especies capturables y dos rutas (vieja y nueva). Prioriza armas con Penetración para Auron y Kimahri. El Comechocobos es opcional pero da esferas útiles y un chocobo gratis.",
+    "tips": [
+      "Vuelve más tarde con armas de Captura para las ocho especies del camino (necesarias para la Arena).",
+      "Recorre ambas rutas (nueva y vieja) para no dejar cofres ni la posada de Rin sin visitar."
+    ],
+    "bosses": [
+      { "name": "Comechocobos (opcional)", "tip": "Empújalo hacia el borde del acantilado: si cae, te llevas dos Esferas de nivel 1. Ciega con Ataque Oscuro de Wakka y, cuando esté tumbado, castiga con Límites de eón. Si te empuja a ti, caes al fondo del barranco." }
+    ]
+  },
+  "6": {
+    "overview": "Rocas Hongo y Djose: la gran operación contra Sinh y el templo de Ixion. Sinspawn Gui es un combate de varias partes; las protecciones elementales ayudan. Aquí está otro cofre de destrucción obligatorio.",
+    "tips": [
+      "Consigue el cofre de destrucción de Djose en el claustro (obligatorio para el eón oculto).",
+      "Captura las especies de la región Rocas Hongo mientras avanzas."
+    ],
+    "bosses": [
+      { "name": "Sinspawn Gui", "tip": "Destruye los brazos y la cabeza para frenar sus ataques y magia; el cuerpo aguanta mucho, usa a Lulu, Kimahri y Auron. En su segunda aparición vuelve más débil, pero cuidado porque puede recuperarse: mantén la presión." }
+    ]
+  },
+  "7": {
+    "overview": "Río de la Luna y Guadosalam. Cruzas en shoopuf, reúnes al grupo y visitas el Etéreo de los Guado. En el río aparece una máquina Al Bhed. Guadosalam abre camino a la Llanura de los Rayos.",
+    "tips": [
+      "En el shoopuf, cuando roben algo bajo el agua, persíguelo: se puede recuperar.",
+      "Explora Guadosalam a fondo (Etéreo y tiendas) antes de salir hacia los rayos."
+    ],
+    "bosses": [
+      { "name": "Extractor", "tip": "Máquina bajo el agua: si la ralentizas (Slow) o la atacas rápido, tendrás varios turnos por cada uno suyo. Es débil al rayo (Lulu/Wakka con rayo). Prepárate para su gran descarga eléctrica curando antes." }
+    ]
+  },
+  "8": {
+    "overview": "Llanura de los Rayos: campo eléctrico constante y el reto de las torres de pararrayos. Los Primers Al Bhed de esta zona son fáciles de perder. En la frontera con Macalania espera una emboscada de máquinas.",
+    "tips": [
+      "Recoge los Primers Al Bhed de la zona; son de los que más se pierden si avanzas sin buscarlos.",
+      "Si quieres el premio de los rayos, esquiva relámpagos hasta acumular las esquivas que pide el libro de la Agencia."
+    ],
+    "bosses": [
+      { "name": "Crawler + Negator", "tip": "Elimina PRIMERO el Negator: mientras vive, no puedes usar magia ni eones. Después, el Crawler es débil al rayo, pero inicia una cuenta atrás hacia un ataque devastador; hazle mucho daño rápido con magia de rayo y remátalo antes de que termine de cargar." }
+    ]
+  },
+  "9": {
+    "overview": "Macalania: bosque y templo de hielo, y el enfrentamiento decisivo con Seymour, que invoca a Ánima. Es una de las fases más largas y con más cofres. Aquí está el último cofre de destrucción obligatorio. Termina con la huida por el lago hacia el desierto.",
+    "tips": [
+      "Consigue el cofre de destrucción de Macalania: es el sexto y último necesario para el eón oculto Ánima.",
+      "Recoge la Esfera de Jecht que deja el Spherimorph y busca las demás repartidas por Spira.",
+      "El bosque esconde el Buckler con Contraataque mágico: no salgas sin él si buscas el 100 %."
+    ],
+    "bosses": [
+      { "name": "Spherimorph", "tip": "Cambia de elemento tras cada golpe: fíjate en qué elemento absorbe o refleja y atácalo con el OPUESTO (o usa ataques físicos sin elemento). Nunca le pegues con su propio elemento." },
+      { "name": "Seymour + Ánima + Guardianes Guado", "tip": "Convoca a Shiva para tanquear y castigar. Envenena a Seymour con Bio (Lulu), mantén Prisa (Haste) en Yuna y despacha primero a Ánima cuando aparezca en el menú de invocación." },
+      { "name": "Wendigo", "tip": "Débil al fuego. Puede poner Furia (Berserk) a un aliado: quítala y sigue con fuego y ataques fuertes mientras controlas a los Guado que lo acompañan." }
+    ]
+  },
+  "10": {
+    "overview": "Bikanel y Hogar: travesía del desierto y asalto al Hogar de los Al Bhed. Rebusca cofres enterrados en la arena y recoge Primers antes del punto sin retorno del Hogar. Tramo mayormente guionizado, con enemigos de zona (Zu, Sandragora).",
+    "tips": [
+      "Explora la arena de Bikanel buscando cofres antes de entrar al Hogar; algunos objetos no vuelven a estar disponibles.",
+      "Recoge los Primers Al Bhed del desierto y del Hogar: es una de las últimas oportunidades cómodas para varios de ellos."
+    ],
+    "bosses": [
+      { "name": "Enemigos de zona (Zu, Sandragora)", "tip": "No hay un jefe fijo obligatorio complejo: captura especies y no te obsesiones, avanza cuando tengas los Primers y cofres de la zona." }
+    ]
+  },
+  "11": {
+    "overview": "Bevelle: aproximación en la nave, el laberinto del templo y el juicio. Evrae, el dragón guardián, se combate desde la cubierta controlando la distancia. Después hay duelo de eones y otro Seymour. Aquí está un cofre de destrucción crítico.",
+    "tips": [
+      "Consigue el cofre de destrucción de Bevelle en el claustro (crítico para el 100 %).",
+      "Antes de Evrae, prepara Prisa y Lentitud (Haste/Slow) y objetos para curar estados."
+    ],
+    "bosses": [
+      { "name": "Evrae", "tip": "Se lucha a distancia desde la nave: usa el mando de Distancia (Trigger) para alejar el barco y que Cid dispare misiles (hasta tres veces). Ponle Lentitud; cuando se ponga Prisa, aléjate para el disparo de Cid. De cerca usa aliento venenoso, así que alterna la distancia." },
+      { "name": "Isaaru (eones) / Seymour Natus", "tip": "Contra los eones de Isaaru, aguanta y contraataca. Contra Seymour Natus, elimina primero su parte de apoyo (Mortiorchis) que le cura y potencia, y mantén curas de área." }
+    ]
+  },
+  "12": {
+    "overview": "Llanura de la Calma: gran mapa abierto con jefes opcionales muy rentables (Defender X), entrenamiento de chocobos, duelos de eones con Belgemine y accesos a la Caverna del Orador Robado y a Remiem. Ideal para farmear antes del tramo final.",
+    "tips": [
+      "Registra a Durren en el rancho de chocobos y ficha a Wantz/otros vendedores en su momento: se pierden si avanzas.",
+      "Consigue el Buckler con Contraataque mágico si no lo tienes, y empieza a preparar armas Celestiales (espejo, crestas)."
+    ],
+    "bosses": [
+      { "name": "Defender X (opcional)", "tip": "Máquina muy dura pero rentable en AP: protégete de su Ataque de área con Escudo (Protect) y pégale con físicos fuertes. Buen sitio para subir la rejilla." },
+      { "name": "Duelos de Belgemine (opcional)", "tip": "Combate eón contra eón. Usa los Límites de tus eones y las debilidades elementales; ganar da esferas y recompensas." }
+    ]
+  },
+  "13": {
+    "overview": "Caverna del Orador Robado (Cueva Sumergida): mazmorra opcional pero muy valiosa donde se consigue al eón Yojimbo mediante negociación de precio, además de tesoros y enemigos oscuros. No es obligatoria para la historia, pero sí para el 100 %.",
+    "tips": [
+      "Al reclutar a Yojimbo, ofrece un pago razonable (ni tacaño ni excesivo) para conseguirlo por menos gil y subir su afinidad hablando bien.",
+      "Lleva curación abundante: los enemigos elementales oscuros pegan fuerte y hay cofres que conviene no dejar atrás."
+    ],
+    "bosses": [
+      { "name": "Yojimbo (negociación)", "tip": "No es un combate a muerte clásico: se une si la negociación de gil va bien. Un buen primer trato reduce lo que pagarás por sus técnicas (incluida Zanmato) más adelante." }
+    ]
+  },
+  "14": {
+    "overview": "Monte Gagazet: ascenso final antes de Zanarkand, con los Ronso, Seymour de nuevo (más peligroso) y el guardián del santuario. Comprueba a Wantz en la montaña y ten a punto crestas y esferas antes de cruzar el punto de no retorno.",
+    "tips": [
+      "Habla con Wantz en Gagazet para su tienda: si no lo haces aquí, lo pierdes.",
+      "Guarda por separado antes de subir: a partir de Zanarkand la vuelta atrás se complica."
+    ],
+    "bosses": [
+      { "name": "Biran y Yenke (Ronso)", "tip": "Cuanto más los golpee Kimahri, más aprende (Lanza Azul). Reparte daño; si abusas de un solo objetivo, el otro se potencia." },
+      { "name": "Seymour Flux", "tip": "Quita el Zombi que te pone (o úsalo a tu favor). Cuidado con Aniquilación Total y Cruz Cortante: mantén la vida alta y elimina su apéndice de apoyo (Mortibody) que le cura." },
+      { "name": "Guardián del Santuario", "tip": "Reflejo y contraataques: no abuses de magia que pueda rebotar. Usa Prisa y ataques físicos fuertes, y cura los estados que inflige." }
+    ]
+  },
+  "15": {
+    "overview": "Zanarkand (ruinas): revelaciones finales, el Guardián Espectral y Yunalesca en tres formas. Antes de Yunalesca necesitas la Cresta del Sol de Tidus. Es el último gran filtro antes de Sinh: llega con la rejilla y el equipo preparados.",
+    "tips": [
+      "Consigue la Cresta del Sol (Sun Crest) de Tidus: si avanzas sin ella queda bloqueada por un Eón Oscuro.",
+      "Guarda justo después de Yunalesca; a partir de aquí entras en el tramo final."
+    ],
+    "bosses": [
+      { "name": "Guardián Espectral", "tip": "Se mueve por casillas: colócate para que no te alcance su ataque de área. Golpea fuerte entre sus turnos y controla sus contraataques." },
+      { "name": "Yunalesca (3 formas)", "tip": "NO cures el Zombi de tus aliados de forma normal: en la tercera fase usa Megamuerte, que MATA a los vivos y CURA a los zombis. Estrategia clásica: mantén al grupo zombificado para que Megamuerte los cure, y limpia el Zombi solo cuando vayas a curar con objetos. Lleva Prisa y despacha rápido." }
+    ]
+  },
+  "16": {
+    "overview": "Interior de Sinh: recta final encadenada. Varios jefes seguidos (Sinspawn Genais, Sinh en overdrive, Seymour Omnis, el Eón Final de Braska y Yu Yevon). El combate final no se puede perder, pero llega curado y con eones vivos.",
+    "tips": [
+      "Guarda en cada Esfera de guardado del interior: los jefes van encadenados y conviene rehacer solo el último si caes.",
+      "Reserva Límites de eón y objetos de revivir para el Eón Final de Braska."
+    ],
+    "bosses": [
+      { "name": "Sinspawn Genais", "tip": "Absorbe magia dirigida a Sinh: céntrate primero en este secuaz con físicos antes de dañar el cuerpo." },
+      { "name": "Seymour Omnis", "tip": "Cambia de elemento: adapta tus magias al opuesto y mantén Concha/Escudo (Shell/Protect). Poderoso pero vulnerable a Bio y ataques físicos constantes." },
+      { "name": "Eón Final de Braska", "tip": "Dos fases. Evita que use su ataque tras acumular: reparte daño y revive rápido. Los Límites de tus eones y Prisa marcan la diferencia." },
+      { "name": "Yu Yevon", "tip": "No puedes perder: tu grupo es inmortal (Auto-Vida). Elimina sus parásitos y remátalo; es más una cinemática jugable que un reto." }
+    ]
+  },
+  "17": {
+    "overview": "Postgame (225 tareas): el verdadero 100 %. Eones Oscuros, Penance, capturas de la Arena de Monstruos, armas Celestiales completas, rejilla al máximo y superjefes como Nemesis y Omega. Aquí la navegación libre entre secciones es clave: ve a lo que te interese sin orden fijo.",
+    "tips": [
+      "Completa las armas Celestiales (espejo + crestas/sigilos) antes de enfrentar Eones Oscuros y Penance.",
+      "Captura las 10 de cada especie por zona para desbloquear los jefes de la Arena de Monstruos.",
+      "Sube la rejilla y consigue auto-habilidades (Ribbon, Break HP Limit) antes de Nemesis y Penance."
+    ],
+    "bosses": [
+      { "name": "Eones Oscuros", "tip": "Muy duros: muchos requieren romper el límite de daño/HP y llevar Ribbon o inmunidades. Yojimbo con Zanmato es un recurso si vas justo." },
+      { "name": "Penance", "tip": "Superjefe final: necesitas grupo con Break Damage Limit, mucha vida y Auto-Vida. Elimina primero sus brazos, que potencian y curan al cuerpo." },
+      { "name": "Nemesis / Omega", "tip": "Jefes de la Arena/Ruinas de Omega: prepara estadísticas máximas y auto-habilidades defensivas; son la meta de una partida de museo completa." }
+    ]
+  }
+}

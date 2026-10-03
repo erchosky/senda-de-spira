@@ -1,0 +1,264 @@
+{
+  "phase": 11,
+  "title": "Bevelle",
+  "lead": "Bevelle es la capital de Yevon: aproximación en la nave contra Evrae, la boda-trampa, el laberinto del templo y el juicio en la Vía Purificadora. Es una fase con dos perdibles muy sonados: el Diccionario Al Bhed 22, que está en Bevelle y NO se puede recuperar porque no vuelves a la ciudad, y el cofre de destrucción de Bevelle en el Claustro. Encadena varios jefes (Evrae, los eones de Isaaru, Evrae Altana y Seymour Natus), así que llega curado.",
+  "estimatedTime": "60–85 min",
+  "newMechanics": [
+    "Combate a distancia desde la nave (comandos de Distancia/Trigger)",
+    "Combate contra no-muertos (Evrae Altana: usa Vida/Cola de fénix como arma)",
+    "Duelo contra eones enemigos (Isaaru)"
+  ],
+  "gridNote": "Antes de Evrae, prepara Prisa (Haste) y Lentitud (Slow) y objetos para curar estados. En estándar, tener a un personaje con acceso a magia de tiempo o a un accesorio anti-estado marca la diferencia en los combates encadenados de Bevelle.",
+  "sections": [
+    {
+      "id": "bevelle-nave-evrae",
+      "area": "Nave voladora · Evrae y aproximación",
+      "map": "bevelle-route",
+      "body": ["La aproximación a Bevelle se hace por aire, y el dragón guardián sale a recibirte."],
+      "objectives": [
+        {
+          "title": "Antes del combate",
+          "kind": "get",
+          "reward": "4 Pociones Al Bhed",
+          "linkTask": "route-airship-albhed-potions",
+          "steps": [
+            "En la habitación lateral del pasillo, registra si Dona abandona o continúa el peregrinaje.",
+            "En la sala previa a Evrae, recibe las 4 Pociones Al Bhed."
+          ]
+        },
+        {
+          "title": "Evrae",
+          "kind": "boss",
+          "stat": "32.000 HP · sin debilidad · roba: Gema de agua",
+          "linkTask": "boss-evrae",
+          "intro": "Se combate desde la cubierta CONTROLANDO la distancia con el comando Trigger.",
+          "steps": [
+            "Nada más empezar, róbale Gemas de agua con Rikku.",
+            "Ponle Lentitud (Slow) para reducir sus turnos.",
+            "Usa el comando de Distancia (Trigger) para ALEJAR el barco: entonces Cid dispara una andanada de misiles.",
+            "Puedes encadenar el disparo de Cid hasta tres veces.",
+            "Cuando Evrae se ponga Prisa a sí mismo, aléjate de inmediato para el siguiente misil.",
+            "De cerca usa aliento venenoso: alterna la distancia según te convenga."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bevelle-templo",
+      "area": "Templo de Bevelle · Primer 22, destrucción y Bahamut",
+      "body": ["Tras la boda exploras el templo. Aquí están los DOS perdibles serios de Bevelle."],
+      "objectives": [
+        {
+          "title": "Diccionario Al Bhed 22 (¡IRRECUPERABLE!)",
+          "kind": "get",
+          "reward": "Primer 22",
+          "linkTask": "primer-22",
+          "intro": "Está en Bevelle y NO se recupera: no vuelves a la ciudad en toda la partida.",
+          "steps": [
+            "Localiza el Diccionario Al Bhed 22 en Bevelle.",
+            "Verifícalo ANTES de entrar al Claustro de los Ritos.",
+            "Si entras al Claustro y avanzas sin él, lo pierdes para siempre."
+          ],
+          "note": "Perdible permanente citado en todas las guías."
+        },
+        {
+          "title": "Verificación previa al Claustro",
+          "kind": "story",
+          "linkTask": "route-bevelle-primer-check",
+          "steps": ["En el pasadizo sacerdotal, antes del Claustro, confirma que llevas el diccionario XXII."]
+        },
+        {
+          "title": "Cofre de destrucción de Bevelle",
+          "kind": "puzzle",
+          "reward": "Tesoro de destrucción (crítico para el 100 %)",
+          "linkTask": "bevelle-destruction",
+          "steps": [
+            "Entra en el Claustro de los Ritos de Bevelle.",
+            "Completa el recorrido de esferas hasta habilitar la Esfera de destrucción.",
+            "Úsala en su hueco ANTES de completar el recorrido final.",
+            "Abre el cofre revelado."
+          ]
+        },
+        {
+          "title": "Ramal opcional del Claustro",
+          "kind": "get",
+          "reward": "Knight Lance · Esfera de VIT",
+          "linkTask": "route-bevelle-knight-lance",
+          "steps": [
+            "En el ramal opcional del Claustro, abre el cofre de la Knight Lance.",
+            "A la salida del recorrido, abre el cofre de la Esfera de VIT."
+          ],
+          "note": "Merece el rodeo: ambos son muy útiles."
+        },
+        {
+          "title": "Obtén a Bahamut",
+          "kind": "story",
+          "reward": "Bahamut + turbo Mega Flare",
+          "linkTask": "aeon-bahamut",
+          "steps": ["Completa el Claustro y entra en la cámara: Yuna consigue a Bahamut, el eón más potente hasta ahora."]
+        }
+      ],
+      "callouts": [
+        { "type": "missable", "text": "Diccionario 22 y cofre de destrucción: ambos quedan atrás para siempre al avanzar." }
+      ]
+    },
+    {
+      "id": "bevelle-via-purifico",
+      "area": "Vía Purificadora · Juicio, Isaaru, Evrae Altana y Seymour Natus",
+      "body": ["Condenados, caéis al laberinto bajo Bevelle. Está lleno de cofres y encadena tres jefes."],
+      "objectives": [
+        {
+          "title": "Reúne al grupo y saquea el laberinto",
+          "kind": "get",
+          "reward": "Megapoción · Elixir · Esferas de magia negra/blanca · Esfera de habilidad · Anillo lúcido · 10.000 guiles",
+          "linkTask": "route-via-purifico-skill-sphere",
+          "steps": [
+            "Recorre el laberinto reuniendo a Lulu, Kimahri y Auron.",
+            "Sala de Kimahri: cofre de la Megapoción.",
+            "Sala sur: Elixir. Sala nordeste: Esfera de magia negra. Sala lateral: Esfera de magia blanca.",
+            "SALA SECRETA: Esfera de habilidad, Anillo lúcido y 10.000 guiles.",
+            "No salgas sin explorar la sala secreta: concentra los mejores cofres."
+          ]
+        },
+        {
+          "title": "Eones de Isaaru",
+          "kind": "boss",
+          "stat": "Clones de Valefor, Ifrit y Bahamut",
+          "linkTask": "boss-isaaru",
+          "steps": [
+            "Los combates son consecutivos: uno por cada eón de Isaaru.",
+            "Usa tus propios eones y sus turbos.",
+            "Aprovecha las debilidades elementales de cada uno.",
+            "Puedes usar eones 'de sacrificio' para absorber sus turbos."
+          ]
+        },
+        {
+          "title": "Evrae Altana (no-muerto)",
+          "kind": "boss",
+          "stat": "≈3.200 HP · débil a la CURACIÓN",
+          "linkTask": "boss-evrae-altana",
+          "intro": "Es la versión NO-MUERTA de Evrae: la curación le hace daño.",
+          "steps": [
+            "Lánzale Vida (Life) o Colas de fénix: le hacen daño MASIVO.",
+            "NO lo cures con magia de curación normal: lo reanimarías.",
+            "Vas con grupo reducido: usa los objetos de revivir como arma.",
+            "Tras el combate, abre los cofres de Rematch y Avenger del canal."
+          ],
+          "note": "Ve con Colas de fénix de sobra a este combate."
+        },
+        {
+          "title": "Seymour Natus",
+          "kind": "boss",
+          "stat": "Seymour ≈36.000 · Mortibody 4.000",
+          "linkTask": "boss-seymour-natus",
+          "steps": [
+            "Su apéndice Mortibody le CURA y le potencia: elimínalo o contrólalo.",
+            "Cuando el Mortibody se queda sin vida, drena HP del grupo: mantén la vida alta.",
+            "Mantén Concha (Shell) contra sus multi-magias.",
+            "Prisa en tus atacantes y daño constante para no darle tiempo a encadenar."
+          ]
+        },
+        {
+          "title": "Guarda antes de la Llanura de la Calma",
+          "kind": "save",
+          "linkTask": "route-save-before-calm-lands",
+          "steps": ["En la salida hacia la Llanura, guarda antes de continuar."]
+        }
+      ]
+    }
+  ],
+  "checklistTitle": "CHECKLIST ANTES DE LA LLANURA DE LA CALMA",
+  "checklist": [
+    "Decisión de Dona registrada + 4 Pociones Al Bhed",
+    "Gemas de agua robadas a Evrae",
+    "Evrae derrotado (misiles de Cid con el comando de Distancia)",
+    "Diccionario Al Bhed 22 ⚠ IRRECUPERABLE",
+    "Cofre de destrucción de Bevelle ⚠",
+    "Knight Lance y Esfera de VIT del ramal opcional",
+    "Bahamut conseguido",
+    "Laberinto saqueado (¡incluida la sala secreta!)",
+    "Eones de Isaaru derrotados",
+    "Evrae Altana derrotado (Vida/Colas de fénix) + cofres Rematch y Avenger",
+    "Seymour Natus derrotado",
+    "Guardado antes de la Llanura"
+  ],
+  "bosses": [
+    {
+      "name": "Evrae",
+      "taskId": "boss-evrae",
+      "hp": "32.000",
+      "ap": "5.400",
+      "weak": "—",
+      "steal": "Gema de agua",
+      "drop": "—",
+      "overdrive": "Photon Spray / aliento venenoso",
+      "strategy": [
+        "Combate desde la nave: controla la distancia con el comando de Distancia (Trigger).",
+        "Lejos: Cid dispara misiles (hasta 3 veces). Cerca: cuidado con el aliento venenoso.",
+        "Ponle Lentitud; cuando se ponga Prisa, aléjate para el disparo de Cid. Roba Gemas de agua."
+      ]
+    },
+    {
+      "name": "Eones de Isaaru",
+      "taskId": "boss-isaaru",
+      "hp": "Medio por eón",
+      "ap": "—",
+      "weak": "Según el eón",
+      "steal": "—",
+      "drop": "—",
+      "overdrive": "Turbos de eón",
+      "strategy": [
+        "Combate contra clones de Valefor, Ifrit y Bahamut, uno tras otro.",
+        "Usa tus propios eones y sus turbos; aprovecha debilidades elementales.",
+        "Aguanta sus turbos con eones 'de sacrificio' si hace falta."
+      ]
+    },
+    {
+      "name": "Evrae Altana (no-muerto)",
+      "taskId": "boss-evrae-altana",
+      "hp": "≈3.200",
+      "ap": "—",
+      "weak": "Curación (no-muerto)",
+      "steal": "—",
+      "drop": "—",
+      "overdrive": "—",
+      "strategy": [
+        "Es no-muerto: la curación le hace daño. Lánzale Vida (Life) o Colas de fénix para daño masivo.",
+        "NO lo cures con Cura normal: lo reanimas.",
+        "Grupo reducido (Yuna y compañía): usa objetos de revivir como arma."
+      ]
+    },
+    {
+      "name": "Seymour Natus (+ Mortibody)",
+      "taskId": "boss-seymour-natus",
+      "hp": "Seymour ≈36.000 · Mortibody 4.000",
+      "ap": "—",
+      "weak": "—",
+      "steal": "—",
+      "drop": "—",
+      "overdrive": "Multi-magias / Cross Cleave",
+      "strategy": [
+        "Elimina o controla al Mortibody: cura y potencia a Seymour, y le drena vida cuando se queda sin HP.",
+        "Mantén Concha (Shell) y cura de área contra sus multi-magias.",
+        "Prisa en tus atacantes y daño constante; despáchalo antes de que encadene."
+      ]
+    }
+  ],
+  "farming": [
+    "La Vía Purificadora es rica en esferas de tablero (magia negra/blanca, habilidad): buen empujón para el estándar.",
+    "Roba Gemas de agua a Evrae: son munición mágica de agua útil un buen rato.",
+    "Guarda Colas de fénix de sobra para Evrae Altana (las usarás como arma)."
+  ],
+  "altRoutes": [
+    "La sala secreta de la Vía Purificadora concentra varios de los mejores cofres: no salgas sin explorarla.",
+    "No hay ruta alternativa a Bevelle; el único margen es cuánto exploras el laberinto antes de los jefes finales."
+  ],
+  "versionNotes": [
+    "El Diccionario 22 en Bevelle es un perdible clásico citado en todas las guías: no vuelves a la ciudad.",
+    "Contenido y datos de jefes idénticos al International/HD; en Switch 2 puedes acelerar el laberinto."
+  ],
+  "community": [
+    "Perdibles nº1 de Bevelle según la comunidad: el Diccionario 22 y el cofre de destrucción. Ambos quedan atrás para siempre.",
+    "Truco muy repetido: contra Evrae, alterna Distancia para encadenar los misiles de Cid; contra Evrae Altana, ve con Colas de fénix de sobra."
+  ]
+}

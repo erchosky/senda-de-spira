@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 260" role="img" aria-label="Ruta del Interior de Sinh: asalto en la nave, Mar de Pesar y Ciudad de los Sueños con el guardado maestro, y la Torre de los Muertos con Seymour Omnis, Braska y Yu Yevon">
+  <defs>
+    <linearGradient id="sbg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0d2536"/><stop offset="1" stop-color="#071827"/></linearGradient>
+    <marker id="sa" markerWidth="9" markerHeight="9" refX="7" refY="3" orient="auto"><path d="M0,0 L7,3 L0,6 Z" fill="#79d8d7"/></marker>
+    <style>
+      .node{fill:#123048;stroke:#28485b;stroke-width:1.5}
+      .crit{fill:#2c2320;stroke:#8c5947;stroke-width:1.8}
+      .lbl{fill:#e9f4f6;font:600 14px Inter,system-ui,sans-serif}
+      .sub{fill:#9bb0bb;font:11px Inter,system-ui,sans-serif}
+      .warn{fill:#e9a58f;font:11px Inter,system-ui,sans-serif}
+      .path{stroke:#3a6070;stroke-width:2.5;fill:none}
+      .legend{fill:#9bb0bb;font:11px Inter,system-ui,sans-serif}
+      .cap{fill:#d9b36b;font:700 12px Inter,system-ui,sans-serif;letter-spacing:.05em}
+    </style>
+  </defs>
+  <rect x="0" y="0" width="720" height="260" rx="16" fill="url(#sbg)"/>
+  <text x="20" y="30" class="cap">RUTA · INTERIOR DE SINH</text>
+  <path class="path" marker-end="url(#sa)" d="M210,86 L270,86"/>
+  <path class="path" marker-end="url(#sa)" d="M490,86 L560,86"/>
+  <path class="path" marker-end="url(#sa)" d="M390,114 L390,166"/>
+  <rect class="node" x="40" y="60" width="170" height="52" rx="12"/>
+  <text x="56" y="82" class="lbl">1 · Asalto a Sinh</text>
+  <text x="56" y="100" class="sub">▲ aletas · núcleo · overdrive</text>
+  <rect class="crit" x="270" y="60" width="220" height="52" rx="12"/>
+  <text x="286" y="82" class="lbl">2 · Mar / Ciudad</text>
+  <text x="286" y="100" class="warn">◆ Laevatein · ⚠ guardado maestro</text>
+  <rect class="node" x="560" y="60" width="130" height="52" rx="12"/>
+  <text x="576" y="82" class="lbl">Cofres</text>
+  <text x="576" y="100" class="sub">◆ esferas</text>
+  <rect class="node" x="270" y="166" width="330" height="56" rx="12"/>
+  <text x="286" y="188" class="lbl">3 · Torre de los Muertos</text>
+  <text x="286" y="206" class="sub">▲ Seymour Omnis · Braska · Yu Yevon</text>
+  <g transform="translate(40,150)"><text x="0" y="0" class="legend">◆ cofre</text><text x="70" y="0" class="legend">● guardado</text><text x="160" y="0" class="legend">▲ jefe</text><text x="210" y="0" class="warn">⚠ crítico</text></g>
+</svg>

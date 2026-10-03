@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 240" role="img" aria-label="Ruta de la Llanura de la Calma: exploración y perdibles, contenido opcional (Remiem, chocobos, Arena) y Defender X antes de Gagazet">
+  <defs>
+    <linearGradient id="clbg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0d2536"/><stop offset="1" stop-color="#071827"/></linearGradient>
+    <marker id="cla" markerWidth="9" markerHeight="9" refX="7" refY="3" orient="auto"><path d="M0,0 L7,3 L0,6 Z" fill="#79d8d7"/></marker>
+    <style>
+      .node{fill:#123048;stroke:#28485b;stroke-width:1.5}
+      .crit{fill:#2c2320;stroke:#8c5947;stroke-width:1.8}
+      .lbl{fill:#e9f4f6;font:600 14px Inter,system-ui,sans-serif}
+      .sub{fill:#9bb0bb;font:11px Inter,system-ui,sans-serif}
+      .warn{fill:#e9a58f;font:11px Inter,system-ui,sans-serif}
+      .path{stroke:#3a6070;stroke-width:2.5;fill:none}
+      .legend{fill:#9bb0bb;font:11px Inter,system-ui,sans-serif}
+      .cap{fill:#d9b36b;font:700 12px Inter,system-ui,sans-serif;letter-spacing:.05em}
+    </style>
+  </defs>
+  <rect x="0" y="0" width="720" height="240" rx="16" fill="url(#clbg)"/>
+  <text x="20" y="30" class="cap">RUTA · LLANURA DE LA CALMA</text>
+  <path class="path" marker-end="url(#cla)" d="M230,84 L290,84"/>
+  <path class="path" marker-end="url(#cla)" d="M490,84 L540,84"/>
+  <rect class="crit" x="40" y="58" width="190" height="56" rx="12"/>
+  <text x="56" y="80" class="lbl">1 · Exploración</text>
+  <text x="56" y="98" class="warn">⚠ Durren · Buckler · Sable oxidado</text>
+  <rect class="node" x="290" y="58" width="200" height="56" rx="12"/>
+  <text x="306" y="80" class="lbl">2 · Opcionales</text>
+  <text x="306" y="98" class="sub">Remiem · chocobos · Arena</text>
+  <rect class="node" x="540" y="58" width="150" height="56" rx="12"/>
+  <text x="556" y="80" class="lbl">3 · Defender X</text>
+  <text x="556" y="98" class="sub">▲ opcional · ● guardar</text>
+  <g transform="translate(40,150)"><text x="0" y="0" class="legend">◆ cofre</text><text x="70" y="0" class="legend">● guardado</text><text x="160" y="0" class="legend">▲ jefe</text><text x="210" y="0" class="warn">⚠ perdible</text></g>
+</svg>

@@ -1,0 +1,175 @@
+{
+  "phase": 10,
+  "title": "Bikanel y Hogar",
+  "lead": "El desierto de Bikanel y el asalto al Hogar de los Al Bhed son un tramo intenso y CRÍTICO para los perdibles: casi TODO en esta fase es de tipo permanente. El Hogar acaba destruido, así que todo lo que no cojas aquí se pierde para siempre. Los Diccionarios Al Bhed 19, 20 y 21 están dentro del Hogar y son irrecuperables. Rebusca cada cofre del desierto (muchos enterrados) y no entres al punto final sin haber barrido la zona.",
+  "estimatedTime": "50–75 min",
+  "newMechanics": [
+    "Búsqueda en la arena (cofres enterrados y remolinos)",
+    "Salas de puzle del Hogar (contraseña Al Bhed y preguntas)",
+    "Punto de no retorno al confirmar la salida del Hogar"
+  ],
+  "gridNote": "Buen momento para gastar Esferas de nivel acumuladas: los enemigos del desierto (Zu, Sandragora, Barsam) pegan fuerte. En estándar, asegúrate de que Rikku tenga acceso a Robar/Mezclar y que tus atacantes lleguen a sus habilidades de estado.",
+  "sections": [
+    {
+      "id": "bikanel-desierto",
+      "area": "Desierto de Sanubia · Cofres enterrados",
+      "map": "bikanel-route",
+      "body": ["Despiertas separada del grupo. Ve reuniendo a los compañeros y, sobre todo, PEINA la arena: todo aquí es permanente."],
+      "objectives": [
+        {
+          "title": "Reúne al grupo y sus cofres",
+          "kind": "get",
+          "reward": "4 Panaceas · 8 Pociones Al Bhed · 2 Éteres · 8 Pociones Al Bhed",
+          "linkTask": "route-sanubia-remedies",
+          "steps": [
+            "En el agua occidental del oasis, abre el cofre de 4 Panaceas.",
+            "Junto a Wakka (desierto oriental), recoge las 8 Pociones Al Bhed.",
+            "Junto a Rikku, abre los cofres de 2 Éteres y de 8 Pociones Al Bhed."
+          ]
+        },
+        {
+          "title": "Barre el desierto central y occidental",
+          "kind": "get",
+          "reward": "Ultrapociones · Pociones X · Megapociones · Elixir · Esfera llave nv.2 · 10.000 guiles",
+          "linkTask": "route-sanubia-west-10000-gil",
+          "steps": [
+            "Ramal izquierdo del desierto oriental: 4 Ultrapociones.",
+            "Centro del mapa: otro cofre de 4 Ultrapociones.",
+            "Roca suroeste: 2 Pociones X.",
+            "Extremo occidental: 2 Megapociones. Junto a la esfera: 8 Pociones Al Bhed.",
+            "Recinto sur: Elixir. Recinto norte: Esfera llave nv.2 y 10.000 guiles.",
+            "Alcoba occidental: 8 Ultrapociones.",
+            "Coge los Diccionarios Al Bhed 17 y 18 del desierto."
+          ]
+        },
+        {
+          "title": "Remolinos con Barsam (¡no los ignores!)",
+          "kind": "boss",
+          "reward": "3 Omnielixires · 2 Esferas de transporte · 3 Megapociones · 2 Pociones X",
+          "linkTask": "route-sanubia-sand-megalixirs",
+          "steps": [
+            "Acércate al remolino 1 y derrota al Barsam que lo guarda.",
+            "Abre el cofre con los 3 Omnielixires.",
+            "Entre remolinos, abre el cofre de 3 Megapociones y en el tramo norte el de 2 Pociones X.",
+            "Derrota al Barsam del remolino 2 y abre el cofre de 2 Esferas de transporte."
+          ],
+          "note": "Las Esferas de transporte valen oro para moverte por el tablero."
+        }
+      ],
+      "callouts": [
+        { "type": "missable", "text": "TODO el desierto es permanente. Cofres enterrados y remolinos incluidos: si avanzas sin recogerlos, se pierden para siempre." }
+      ]
+    },
+    {
+      "id": "hogar-interior",
+      "area": "Hogar de los Al Bhed · Primers 19-21 y puzles",
+      "body": ["El Hogar está bajo asalto y acabará destruido. Es la última oportunidad para todo lo que hay dentro."],
+      "objectives": [
+        {
+          "title": "Guarda al entrar",
+          "kind": "save",
+          "linkTask": "route-save-home-entry",
+          "steps": ["Antes de la primera puerta del Hogar, crea un guardado."]
+        },
+        {
+          "title": "Diccionarios Al Bhed 19, 20 y 21 (¡IRRECUPERABLES!)",
+          "kind": "get",
+          "reward": "Primers 19, 20 y 21",
+          "linkTask": "primer-19",
+          "intro": "Lo MÁS importante de la fase. El Hogar se destruye: si sales sin ellos, no hay forma de conseguirlos en esta partida.",
+          "steps": [
+            "Recorre las salas y pasillos del Hogar buscando los tres diccionarios.",
+            "Confirma que tienes el 19, el 20 y el 21 antes de avanzar a la sala final.",
+            "Sin ellos no podrás completar el idioma Al Bhed en esta partida."
+          ],
+          "note": "Perdible permanente e irrecuperable. Es el error más caro de esta fase."
+        },
+        {
+          "title": "Resuelve los puzles del Hogar",
+          "kind": "puzzle",
+          "reward": "Esfera especial · Esfera de habilidad · Esfera amiga",
+          "linkTask": "route-home-language-chest-right",
+          "steps": [
+            "Habitación con contraseña: introduce la clave para abrir el cofre de la Esfera especial.",
+            "Habitación de preguntas: responde bien para el cofre de la Esfera de habilidad.",
+            "Habitación de los sueños (izquierda): resuelve el cofre de combate y registra su premio.",
+            "Habitación de los sueños (derecha): resuelve la contraseña Al Bhed para recibir la Esfera amiga."
+          ],
+          "note": "La Esfera amiga y la Esfera de habilidad son permanentes: resuelve ambos puzles."
+        },
+        {
+          "title": "Cofres de pasillos y sala de invocadores",
+          "kind": "get",
+          "reward": "Pociones Al Bhed · Esfera llave nv.4 · Esfera llave nv.2 · 10.000 guiles · 2 Ultrapociones",
+          "linkTask": "route-home-lv4-key",
+          "steps": [
+            "Patio izquierdo: recoge 2 Ultrapociones de los cuerpos.",
+            "Pie de las escaleras: cofre de 4 Pociones Al Bhed. Ramal central: 6 Pociones Al Bhed.",
+            "Desvío oriental del pasillo: cofre de la Esfera llave nv.4.",
+            "Sala de invocadores: Esfera llave nv.2 (pie de la escalera) y 10.000 guiles (lateral izquierdo)."
+          ]
+        },
+        {
+          "title": "Salida definitiva (punto de no retorno)",
+          "kind": "story",
+          "linkTask": "route-save-home-exit",
+          "steps": [
+            "Antes de la puerta final de la sala de invocadores, REPASA la lista completa.",
+            "Comprueba especialmente los Primers 19, 20 y 21.",
+            "Solo entonces confirma la salida: no se vuelve."
+          ]
+        }
+      ],
+      "callouts": [
+        { "type": "missable", "text": "Diccionarios 19, 20 y 21: están en el Hogar y son IRRECUPERABLES. El Hogar se destruye." },
+        { "type": "save", "text": "Guarda al entrar y NO confirmes la salida definitiva hasta haber barrido todo el Hogar." }
+      ]
+    }
+  ],
+  "checklistTitle": "CHECKLIST ANTES DE SALIR DEL HOGAR (¡PUNTO DE NO RETORNO!)",
+  "checklist": [
+    "Cofres del oasis y del reencuentro con Wakka y Rikku",
+    "Desierto central y occidental barrido por completo",
+    "Remolinos con Barsam (Omnielixires + Esferas de transporte)",
+    "Diccionarios Al Bhed 17 y 18 (desierto)",
+    "Diccionarios Al Bhed 19, 20 y 21 ⚠ IRRECUPERABLES",
+    "Puzle de contraseña (Esfera especial)",
+    "Puzle de preguntas (Esfera de habilidad)",
+    "Habitación de los sueños (cofre de combate + Esfera amiga)",
+    "Cofres de pasillos y sala de invocadores (Esferas llave nv.2 y nv.4, 10.000 guiles)",
+    "Guardado creado antes de la puerta final"
+  ],
+  "bosses": [
+    {
+      "name": "Enemigos de zona (Zu, Sandragora, Barsam)",
+      "hp": "Variable",
+      "ap": "Alto",
+      "weak": "Varía",
+      "steal": "Objetos útiles",
+      "drop": "—",
+      "overdrive": "—",
+      "strategy": [
+        "No hay un jefe fijo complejo: la fase la definen la exploración y los enemigos de arena.",
+        "Los Barsam de los remolinos protegen cofres: derrótalos para el botín.",
+        "Zu y Sandragora pegan fuerte; lleva curación de área y no malgastes MP."
+      ]
+    }
+  ],
+  "farming": [
+    "El desierto es una mina de objetos de recuperación (Pociones Al Bhed, Omnielixires): sal de aquí con la reserva llena.",
+    "Buen sitio para capturar especies del desierto si vuelves con armas de Captura.",
+    "Las Esferas de transporte de los remolinos valen oro para moverte por el tablero: no las dejes."
+  ],
+  "altRoutes": [
+    "No hay ruta alternativa real: es un embudo hacia Bevelle. La única 'variación' es cuánto rebuscas en la arena antes de entrar al Hogar.",
+    "Consejo: haz una pasada COMPLETA del desierto antes de tocar el Hogar, porque al salir del Hogar no vuelves al desierto libremente."
+  ],
+  "versionNotes": [
+    "Los Primers del Hogar (19-21) son un perdible clásico señalado en todas las guías (jegged, GameFAQs, eliteguias, guía de Steam).",
+    "Contenido idéntico al International/HD; en Switch 2 puedes acelerar los tramos de arena."
+  ],
+  "community": [
+    "El error más caro de esta fase para el 100 %: salir del Hogar sin los Primers 19-21. No hay recuperación posible.",
+    "Consenso: guarda ANTES de la última puerta del Hogar por si te dejaste algo; una vez confirmas la salida, se acabó."
+  ]
+}

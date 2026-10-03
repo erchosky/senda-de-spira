@@ -1,0 +1,289 @@
+{
+  "phase": 1,
+  "title": "Zanarkand y Ruinas",
+  "lead": "Final Fantasy X arranca por todo lo alto: la gran Zanarkand nocturna, un partido de blitzball y la llegada de Sinh, que lo arrasa todo. Tidus es arrastrado mil años al futuro y despierta, helado y solo, en las ruinas sumergidas del templo de Baaj. Este primer tramo es puro tutorial encadenado: te enseña el combate por turnos (CTB), los Límites (Overdrive), el nado y el robo con Rikku. No hay nada permanentemente perdible por decisión de combate, pero sí varios cofres de una sola vez: ábrelos todos.",
+  "estimatedTime": "40–60 min",
+  "newMechanics": [
+    "Combate por turnos CTB (el orden se ve arriba a la derecha)",
+    "Límites / Overdrive (barra que se llena al recibir y hacer daño)",
+    "Nado y exploración submarina",
+    "Robar con Rikku",
+    "Elegir tablero de esferas: estándar o experto"
+  ],
+  "gridNote": "Vas con esferas básicas = tablero ESTÁNDAR. Es la elección recomendada para una primera partida o para ir con calma: cada personaje empieza en su propia rama y desarrolla su rol natural (Tidus velocidad, Auron fuerza, Lulu magia negra, etc.). El experto da libertad total desde el inicio pero es fácil desperdiciar esferas. Con estándar no te puedes equivocar: sigue tu rama y ábrete a otras cuando tengas Esferas de Nivel de sobra.",
+  "sections": [
+    {
+      "id": "zanarkand-prologo",
+      "area": "Zanarkand · La ciudad de los sueños",
+      "body": [
+        "Tras la escena inicial en la playa, controlas a Tidus por Zanarkand rumbo al estadio. Es un tramo guiado: habla con la gente y con los niños para no perderte diálogo."
+      ],
+      "objectives": [
+        {
+          "title": "2 Pociones de la chica de las entradas",
+          "kind": "get",
+          "reward": "2 Pociones",
+          "linkTask": "route-zanarkand-ticket-potions",
+          "steps": [
+            "Avanza por la avenida hacia el estadio.",
+            "Junto al estadio, una chica te pedirá entradas.",
+            "Respóndele que te sobran para llevarte 2 Pociones gratis."
+          ]
+        },
+        {
+          "title": "Sinspawn Ammes",
+          "kind": "boss",
+          "stat": "Combate guiado · usa Demi (daño porcentual)",
+          "linkTask": "boss-sinspawn-ammes",
+          "intro": "Empieza el partido y, con él, el ataque de Sinh. Avanzas por la avenida en llamas junto a Auron, que te entrega la Longsword.",
+          "steps": [
+            "Ataca normal con Tidus mientras Auron hace el trabajo pesado contra los Sinscale.",
+            "Su Demi baja mucho la vida pero no puede matarte aquí: deja que cargue tus Límites.",
+            "Cuando las barras de Límite de Tidus y Auron estén llenas, úsalas.",
+            "Remátalo con ataques normales."
+          ],
+          "note": "Combate tutorial pensado para enseñarte los Límites: no puedes perder."
+        }
+      ]
+    },
+    {
+      "id": "baaj-despertar",
+      "area": "Ruinas de Baaj · El despertar",
+      "body": ["Mil años después, Tidus despierta flotando en unas ruinas heladas."],
+      "objectives": [
+        {
+          "title": "Geosgaeno (huida)",
+          "kind": "boss",
+          "stat": "32.767 HP · imposible de matar ahora",
+          "linkTask": "boss-geosgaeno-prologue",
+          "intro": "Nada hasta la plataforma y sube; tras la escena, al volver al agua aparece este pez gigante.",
+          "steps": [
+            "No intentes matarlo: basta con hacerle unos 90 de daño para que el guion te saque.",
+            "Ataca y sobrevive; no gastes objetos valiosos.",
+            "Tendrás revancha real en el postgame (da el arma Sin Encuentros)."
+          ]
+        },
+        {
+          "title": "Enciende la hoguera",
+          "kind": "story",
+          "intro": "Ya dentro del templo derruido, la clave es encender la hoguera para calentarte.",
+          "steps": [
+            "Necesitas dos materiales: el Pedernal y el Ramo marchito.",
+            "Ambos están en cofres de las ruinas inundadas (siguiente sección).",
+            "Con la hoguera encendida entras en calor y se abre el paso hacia el generador."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "baaj-ruinas-inundadas",
+      "area": "Ruinas inundadas de Baaj · Cofres",
+      "map": "baaj-ruins",
+      "body": [
+        "Esta es la zona con más cofres del prólogo y TODOS son de una sola vez. Usa el mapa de ruta como guía del orden."
+      ],
+      "objectives": [
+        {
+          "title": "Materiales de la hoguera",
+          "kind": "get",
+          "reward": "Pedernal + Ramo marchito",
+          "linkTask": "route-ruins-flint",
+          "steps": [
+            "En la Habitación suroeste, busca la caja del suelo y recoge el Pedernal.",
+            "Sube la Escalera norte hasta el final y recoge el Ramo marchito.",
+            "Con ambos ya puedes encender la hoguera."
+          ]
+        },
+        {
+          "title": "Esfera recopilatoria Al Bhed",
+          "kind": "story",
+          "linkTask": "route-ruins-compilation-sphere",
+          "steps": [
+            "En la Escalera noroeste, sube a la plataforma superior.",
+            "Examina la Esfera recopilatoria: permite importar diccionarios de otra partida.",
+            "Si no vienes de una partida previa no hace nada, pero examínala igualmente y déjalo registrado."
+          ]
+        },
+        {
+          "title": "Cofres de las ruinas",
+          "kind": "get",
+          "reward": "Pociones · 200 guiles · Ultrapociones · Poción X · Éter",
+          "linkTask": "route-ruins-ether",
+          "steps": [
+            "Escalera noroeste, cofre sur: 2 Pociones (al sur de la Esfera recopilatoria).",
+            "Muro oriental, junto al grafiti: 200 guiles (antes del pasillo submarino).",
+            "Desvío izquierdo de la sala submarina: Ultrapoción (ramal izquierdo antes de Geosgaeno).",
+            "Puerta cerrada oriental de la Gran sala: Poción X (a la derecha de la gran puerta).",
+            "Pasillo norte, nada más entrar: Éter.",
+            "Galería superior: segundo cofre de Ultrapoción."
+          ],
+          "note": "Todos son de una sola vez: al avanzar no se vuelve."
+        }
+      ]
+    },
+    {
+      "id": "baaj-klikk-tros",
+      "area": "El generador · Klikk y Tros",
+      "body": ["Al activar el generador aparecen los Al Bhed y conoces a Rikku, que se une temporalmente y te enseña a Robar."],
+      "objectives": [
+        {
+          "title": "Klikk (roba una Granada)",
+          "kind": "boss",
+          "stat": "1.500 HP · sin debilidad · roba: Granada",
+          "linkTask": "route-klikk-steal-grenade",
+          "steps": [
+            "Usa Robar con Rikku ANTES de derrotarlo para conseguir una Granada.",
+            "Es tu primer robo dirigido de la ruta: las granadas vienen muy bien.",
+            "Remátalo con ataques normales de Tidus y Rikku.",
+            "Tras el combate, guarda en la Esfera de guardado."
+          ]
+        },
+        {
+          "title": "Guarda antes de Tros",
+          "kind": "save",
+          "linkTask": "route-save-before-tros",
+          "steps": ["Usa la esfera de guardado antes de seguir nadando: es el primer punto donde conviene un guardado firme."]
+        },
+        {
+          "title": "Tros",
+          "kind": "boss",
+          "stat": "2.200 HP · se desplaza por la sala",
+          "linkTask": "boss-tros",
+          "steps": [
+            "Tros se aleja de un lado a otro de la sala tras tus turnos.",
+            "Cuando esté lejos, usa a Tidus para acercarte de nuevo.",
+            "Golpea entre sus desplazamientos.",
+            "También puedes robarle con Rikku."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "baaj-barco-salvador",
+      "area": "Barco salvador Al Bhed",
+      "body": ["Tras las ruinas, los Al Bhed te rescatan y te llevan en su barco salvador."],
+      "objectives": [
+        {
+          "title": "3 Pociones del tripulante",
+          "kind": "get",
+          "reward": "3 Pociones",
+          "linkTask": "route-salvage-three-potions",
+          "steps": [
+            "En la cubierta, ve a la proa.",
+            "Habla con el tripulante Al Bhed de la izquierda antes de la misión submarina."
+          ]
+        },
+        {
+          "title": "Diccionario Al Bhed 01",
+          "kind": "get",
+          "reward": "Primer 01",
+          "linkTask": "primer-1",
+          "steps": [
+            "Coge tu primer Diccionario Al Bhed en el barco.",
+            "Empieza a descifrar el idioma cuanto antes: muchos diccionarios se pierden para siempre más adelante (barcos, Hogar, Bevelle)."
+          ]
+        },
+        {
+          "title": "Elige el tablero de esferas",
+          "kind": "story",
+          "reward": "Tablero ESTÁNDAR (recomendado)",
+          "linkTask": "grid",
+          "steps": [
+            "El juego te deja fijar el tablero de esferas.",
+            "Como vas con esferas básicas, quédate en el tablero ESTÁNDAR.",
+            "Cada personaje seguirá su rama natural y es imposible desperdiciar esferas."
+          ],
+          "note": "El experto da libertad total desde el inicio, pero requiere planificar. Con estándar no te puedes equivocar."
+        }
+      ]
+    }
+  ],
+  "checklistTitle": "CHECKLIST ANTES DE LLEGAR A BESAID",
+  "checklist": [
+    "2 Pociones de la chica de las entradas",
+    "Sinspawn Ammes derrotado",
+    "Geosgaeno superado (huida)",
+    "Pedernal y Ramo marchito (hoguera)",
+    "Esfera recopilatoria Al Bhed examinada",
+    "Todos los cofres de las ruinas inundadas",
+    "Granada robada a Klikk",
+    "Guardado antes de Tros",
+    "Tros derrotado",
+    "3 Pociones del tripulante Al Bhed",
+    "Diccionario Al Bhed 01",
+    "Tablero ESTÁNDAR confirmado"
+  ],
+  "bosses": [
+    {
+      "name": "Sinspawn Ammes",
+      "taskId": "boss-sinspawn-ammes",
+      "hp": "Guiado",
+      "ap": "0",
+      "weak": "—",
+      "steal": "—",
+      "drop": "—",
+      "overdrive": "Demi (daño porcentual)",
+      "strategy": [
+        "Combate tutorial: no puedes perder.",
+        "Auron y Tidus cargan Límite rápido al recibir Demi; úsalos en cuanto estén listos.",
+        "Remátalo con ataques normales tras los Límites."
+      ]
+    },
+    {
+      "name": "Geosgaeno (prólogo)",
+      "taskId": "boss-geosgaeno-prologue",
+      "hp": "32.767",
+      "ap": "0",
+      "weak": "—",
+      "steal": "N/A",
+      "drop": "—",
+      "overdrive": "—",
+      "strategy": [
+        "No se puede matar ahora: basta hacerle 90 de daño para que el guion te saque.",
+        "Ataca y sobrevive; no gastes objetos valiosos.",
+        "Revancha real disponible en el postgame."
+      ]
+    },
+    {
+      "name": "Klikk",
+      "taskId": "boss-klikk",
+      "hp": "1.500",
+      "ap": "5",
+      "weak": "—",
+      "steal": "Granada",
+      "drop": "—",
+      "overdrive": "—",
+      "strategy": [
+        "Róbale una Granada con Rikku antes de rematarlo.",
+        "Ataques normales de Tidus y Rikku bastan.",
+        "Cura si baja de la mitad; no tiene ataques peligrosos."
+      ]
+    },
+    {
+      "name": "Tros",
+      "taskId": "boss-tros",
+      "hp": "2.200",
+      "ap": "—",
+      "weak": "—",
+      "steal": "Sí (objetos de nado)",
+      "drop": "—",
+      "overdrive": "—",
+      "strategy": [
+        "Guarda antes del combate.",
+        "Se aleja por la sala tras tus turnos; usa a Tidus para acercarte otra vez.",
+        "Golpea entre sus desplazamientos y roba con Rikku."
+      ]
+    }
+  ],
+  "farming": [
+    "Aún no hay farmeo real: no hay Captura ni tienda útil. Conserva Granadas (robadas a Klikk) y objetos curativos para Besaid."
+  ],
+  "versionNotes": [
+    "En HD/Switch 2 puedes activar alta velocidad y ajustar/anular encuentros desde el menú: acelera este prólogo tan guiado sin afectar a los cofres.",
+    "El contenido es idéntico al International/HD; los datos de jefes no cambian."
+  ],
+  "community": [
+    "Consenso de la comunidad: en el prólogo no te obsesiones con estadísticas; lo único que importa a largo plazo es no dejarte cofres de una sola vez y empezar a leer diccionarios Al Bhed cuanto antes.",
+    "Con tablero estándar, la recomendación general es no cruzar de rama hasta tener Esferas de Nivel de sobra; hasta entonces, avanza recto por tu personaje."
+  ]
+}

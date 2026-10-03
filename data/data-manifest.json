@@ -1,0 +1,40 @@
+{
+  "taskFiles": [
+    "tasks/aeons.json",
+    "tasks/al-bhed-primers.json",
+    "tasks/blitzball.json",
+    "tasks/bosses.json",
+    "tasks/celestial-weapons.json",
+    "tasks/completion-audit.json",
+    "tasks/dark-aeons.json",
+    "tasks/equipment.json",
+    "tasks/farming.json",
+    "tasks/jecht-spheres.json",
+    "tasks/micro-route.json",
+    "tasks/minigames.json",
+    "tasks/monster-arena.json",
+    "tasks/postgame.json",
+    "tasks/sphere-grid.json",
+    "tasks/story.json"
+  ],
+  "catalogs": [
+    "chapters.json",
+    "temples.json",
+    "characters.json",
+    "aeons.json",
+    "weapons.json",
+    "monster-zones.json",
+    "monster-arena.json",
+    "bosses.json",
+    "blitzball.json",
+    "equipment.json",
+    "farming.json",
+    "museum.json",
+    "airship-secrets.json",
+    "yojimbo-professional.json",
+    "sources.json",
+    "coverage.json"
+  ],
+  "audit": "editorial-audit.json",
+  "parity": "parity-map.json"
+}

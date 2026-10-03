@@ -1,0 +1,240 @@
+{
+  "catalog": [
+    [
+      "Seymour",
+      "Media",
+      "Shell y resistencias elementales",
+      "Ataca a los guardias o róbales; usa nul-elementos y un eón con overdrive.",
+      "Turbo Ether raro de Seymour."
+    ],
+    [
+      "Seymour Natus",
+      "Media",
+      "Petrify Grenades/Dispel",
+      "Disipa sus mejoras, elimina Mortibody con daño medido y usa Reflect con cuidado.",
+      "Objetos de Seymour y Mortibody."
+    ],
+    [
+      "Seymour Flux",
+      "Alta",
+      "Zombieproof o Holy Water",
+      "Disipa, protege contra Zombie + Full-Life y guarda overdrives de eones para rematar.",
+      "Lv. 4 Key Sphere con Overkill."
+    ],
+    [
+      "Seymour Omnis",
+      "Media",
+      "Resistencias elementales",
+      "Gira las ruedas para predecir elemento; usa daño no elemental o físico.",
+      "Último Seymour."
+    ],
+    [
+      "Yunalesca",
+      "Alta",
+      "Zombieproof solo con cuidado",
+      "Mantén al menos un personaje en Zombie antes de Mega Death; no cures Zombie a todo el grupo.",
+      "Sun Crest queda en la sala después."
+    ],
+    [
+      "Braska’s Final Aeon",
+      "Media",
+      "Stoneproof y Hastega",
+      "Habla para reducir su overdrive; elimina Yu Pagodas si su curación molesta.",
+      "Final de historia; crea antes guardado postgame."
+    ],
+    [
+      "Ultima Weapon",
+      "Media",
+      "Captura y protección estados",
+      "Roba 10 Doors to Tomorrow; usa Armor Break y daño celestial.",
+      "No abandones Omega antes de capturar su fauna."
+    ],
+    [
+      "Omega Weapon",
+      "Alta",
+      "Confuseproof/Stoneproof",
+      "Kimahri puede aprender Nova con Lanceta; usa celestiales o eones preparados.",
+      "Nova para Kimahri y gran AP."
+    ],
+    [
+      "Dark Valefor",
+      "Alta",
+      "Auto-Phoenix/Stoneproof",
+      "Preparación física media; su overdrive requiere eón escudo o defensa suficiente.",
+      "Bloquea Besaid."
+    ],
+    [
+      "Dark Ifrit",
+      "Alta",
+      "Auto-Haste/Auto-Phoenix",
+      "Controla su contador y usa Quick Hit; invoca antes de Hellfire.",
+      "Bikanel."
+    ],
+    [
+      "Dark Ixion",
+      "Alta",
+      "Stoneproof",
+      "Dos combates; evita perder el segundo por estados y guarda entre fases.",
+      "Llanuras del Rayo."
+    ],
+    [
+      "Dark Shiva",
+      "Alta",
+      "Rapidez y Auto-Phoenix",
+      "Muy rápida; usa precisión/suerte suficiente y Quick Hit.",
+      "Bloquea Macalania."
+    ],
+    [
+      "Dark Bahamut",
+      "Muy alta",
+      "Ribbon/Stoneproof y Auto-Phoenix",
+      "Impulso contraataca tras cinco acciones; cuenta turnos y usa un eón ante Mega Flare.",
+      "Bloquea la sala de Yunalesca."
+    ],
+    [
+      "Dark Yojimbo",
+      "Muy alta",
+      "Ribbon/Stoneproof",
+      "Cinco victorias seguidas; no salgas de la caverna. Daigoro puede petrificar y romper.",
+      "Puede farmear Dark Matter/equipo Ribbon."
+    ],
+    [
+      "Dark Anima",
+      "Muy alta",
+      "Ribbon y estadísticas altas",
+      "Pain y Mega-Graviton castigan; elimina estados y usa Quick Hit.",
+      "Se activa repitiendo la prueba del Gagazet."
+    ],
+    [
+      "Dark Magus Sisters",
+      "Extrema",
+      "Equipo completo de endgame",
+      "Puedes separarlas corriendo; derrotarlas juntas es mucho más difícil.",
+      "Camino de Djose/Rocas Hongo."
+    ],
+    [
+      "Nemesis",
+      "Muy alta",
+      "Auto-Haste/Auto-Phoenix",
+      "Quick Hit y eón como escudo ante Armageddon; se desbloquea al completar la Arena.",
+      "Objetivo final de Arena."
+    ],
+    [
+      "Penance + brazos",
+      "Extrema",
+      "Auto-Haste, Auto-Protect, Auto-Potion, Defense +20%",
+      "Mantén ambos brazos destruidos, usa Quick Hit, dispels y X-Potions; nunca permitas Judgement Day.",
+      "Superjefe final."
+    ]
+  ],
+  "professionalPlans": [
+    {
+      "name": "Ultima Weapon",
+      "stats": "Celestiales activadas; fuerza suficiente para 99.999",
+      "gear": "First Strike y protección de estados",
+      "priority": "Roba 10 Doors to Tomorrow antes del remate; captura la fauna de Omega durante el recorrido.",
+      "mistakes": "Matarlo sin robar o abandonar la zona con capturas pendientes.",
+      "alternative": "Armor Break y overdrives de eones si el daño físico aún no llega.",
+      "zanmato": "Permitido, pero anula la oportunidad táctica y de robo; no recomendado."
+    },
+    {
+      "name": "Omega Weapon",
+      "stats": "Fuerza 170+ o magia/eones preparados",
+      "gear": "Confuseproof, Stoneproof y celestiales",
+      "priority": "Usa Lancet con Kimahri para Nova; Hastega y Quick Hit después.",
+      "mistakes": "Olvidar Nova o entrar sin defensa contra estados.",
+      "alternative": "Anima y Magus Sisters con overdrives cargados.",
+      "zanmato": "Solo como opción posterior a registrar Nova."
+    },
+    {
+      "name": "Dark Valefor",
+      "stats": "Fuerza 170+, Defensa 150+, rapidez alta",
+      "gear": "Auto-Haste, Auto-Phoenix, Stoneproof",
+      "priority": "Cuenta su overdrive y sacrifica un eón ante Energy Ray/Blast si hace falta.",
+      "mistakes": "Intentarlo antes de recoger Energy Blast, tesoro y esfera de Besaid.",
+      "alternative": "Trío físico con Attack Reels para acortar la pelea.",
+      "zanmato": "Opción legítima separada; no sustituye la preparación."
+    },
+    {
+      "name": "Dark Ifrit",
+      "stats": "Fuerza 200+, Defensa 180+, Suerte 85",
+      "gear": "Auto-Haste, Auto-Phoenix, Auto-Protect",
+      "priority": "Quick Hit, Dispel cuando corresponda e invoca antes de Hellfire.",
+      "mistakes": "Dejar que el patrón de contraataques desmonte el turno de curación.",
+      "alternative": "Entrar con los eones en overdrive para cerrar la fase final.",
+      "zanmato": "Solo como recurso opcional."
+    },
+    {
+      "name": "Dark Ixion",
+      "stats": "Fuerza 200+, Defensa 200+, Suerte 85",
+      "gear": "Auto-Haste, Auto-Phoenix, Stoneproof",
+      "priority": "Completa ambos combates y guarda entre fases; controla Aerospark y Thor’s Hammer.",
+      "mistakes": "Confundir la primera victoria con el cierre del objetivo.",
+      "alternative": "Separar la preparación de cada encuentro y recargar overdrives.",
+      "zanmato": "No acredita dominio de las dos fases."
+    },
+    {
+      "name": "Dark Shiva",
+      "stats": "Rapidez 170+, Suerte 85+, Fuerza 220+",
+      "gear": "Auto-Haste, Auto-Phoenix, Stoneproof/Ribbon",
+      "priority": "Mantén la iniciativa y usa Quick Hit; eón antes de Diamond Dust.",
+      "mistakes": "Entrar lento o intentar volver al templo antes de recoger su contenido temprano.",
+      "alternative": "Attack Reels perfecto con Wakka preparado.",
+      "zanmato": "Opción adicional, nunca estrategia principal."
+    },
+    {
+      "name": "Dark Bahamut",
+      "stats": "Fuerza/Defensa 255, Suerte 85+",
+      "gear": "Auto-Haste, Auto-Phoenix, Ribbon o Stoneproof",
+      "priority": "Cuenta cinco acciones para Impulse y protege el grupo con un eón ante Mega Flare.",
+      "mistakes": "Perder la cuenta de Impulse o dejar el Sun Crest para después.",
+      "alternative": "Reduce acciones no esenciales y usa overdrives multiimpacto en ventanas seguras.",
+      "zanmato": "Válido solo como atajo consciente después de entender el contador."
+    },
+    {
+      "name": "Dark Yojimbo",
+      "stats": "Fuerza/Defensa 255, Suerte 85+",
+      "gear": "Auto-Haste, Auto-Phoenix, Ribbon/Stoneproof",
+      "priority": "Cinco victorias sin salir; guarda fuera. Prioriza protección contra petrificación y lleva recursos para toda la secuencia.",
+      "mistakes": "Salir, usar el teletransportador equivocado o contar una batalla repetida como progreso nuevo.",
+      "alternative": "Farméalo antes de la quinta victoria para Dark Matter/equipo y cierra la secuencia solo cuando termines.",
+      "zanmato": "No recomendado: su valor está en dominar y farmear la secuencia."
+    },
+    {
+      "name": "Dark Anima",
+      "stats": "Fuerza/Defensa/MDef 255, Suerte 85+",
+      "gear": "Auto-Haste, Auto-Phoenix y Ribbon",
+      "priority": "Quick Hit, recuperación inmediata tras Mega-Graviton y eón antes de Oblivion.",
+      "mistakes": "Depender de Stoneproof cuando otros estados también son decisivos.",
+      "alternative": "Usa una armadura específica de estados y reserva overdrives para la recta final.",
+      "zanmato": "Opción adicional separada."
+    },
+    {
+      "name": "Dark Magus Sisters",
+      "stats": "Trío principal al máximo profesional",
+      "gear": "Auto-Haste, Auto-Phoenix, Ribbon/Stoneproof, Auto-Protect",
+      "priority": "Para el combate profesional conjunto controla turnos y Delta Attack; para la alternativa legítima sepáralas corriendo.",
+      "mistakes": "Activar a las tres sin guardado o confundir separarlas con un glitch: es comportamiento normal.",
+      "alternative": "Separarlas y derrotarlas individualmente es la vía segura legítima.",
+      "zanmato": "No sustituye el registro de las tres derrotas."
+    },
+    {
+      "name": "Nemesis",
+      "stats": "Fuerza 255, Defensa alta, Rapidez 170+, Suerte 85",
+      "gear": "Auto-Haste, Auto-Phoenix, Auto-Protect",
+      "priority": "Quick Hit; invoca un eón como escudo ante Armageddon y mantén Phoenix Downs.",
+      "mistakes": "Desbloquearlo sin haber verificado las 35 creaciones y 10 capturas.",
+      "alternative": "Attack Reels y overdrives de eones para reducir ciclos.",
+      "zanmato": "Disponible, pero no certifica la victoria profesional."
+    },
+    {
+      "name": "Penance + brazos",
+      "stats": "Fuerza/Defensa/MDef 255, Rapidez 170+, Suerte ~85, 9.999 VIT",
+      "gear": "Auto-Haste, Auto-Protect, Auto-Potion, Defense +20%",
+      "priority": "Destruye brazos al reaparecer; nunca dejes ambos activos. En fase 2 usa Dispel tras Immolation y mantén X-Potions como única poción.",
+      "mistakes": "Permitir Judgment Day, conservar Potions/Hi-Potions o atacar cuerpo ignorando el ciclo de brazos.",
+      "alternative": "BHPL es viable, pero más lento y exige otra armadura; no es superior por defecto.",
+      "zanmato": "Solo como opción separada; la certificación exige una victoria sin Zanmato."
+    }
+  ]
+}

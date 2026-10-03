@@ -1,0 +1,137 @@
+{
+  "abilities": [
+    [
+      "Break Damage Limit",
+      "60 Dark Matter",
+      "Armas celestiales lo incluyen; Dark Matter llega de creaciones/Dark Aeons.",
+      "Solo para armas personalizadas; casi siempre usa celestiales."
+    ],
+    [
+      "Break HP Limit",
+      "30 Wings to Discovery",
+      "Soborno a Malboro y recompensas de Arena.",
+      "Opcional; no es necesario para Penance."
+    ],
+    [
+      "Auto-Haste",
+      "80 Chocobo Wings",
+      "Soborno a Machea o recompensas de Arena.",
+      "Esencial en casi todo el endgame."
+    ],
+    [
+      "Auto-Protect",
+      "70 Light Curtains",
+      "Farmea Fafnir o soborna enemigos apropiados.",
+      "Muy recomendable para Penance y daño físico."
+    ],
+    [
+      "Auto-Phoenix",
+      "20 Mega Phoenix",
+      "Recompensa de Arena; soborno/farmeo posterior.",
+      "Gran configuración general; necesita Phoenix Downs."
+    ],
+    [
+      "Auto-Potion",
+      "4 Stamina Tablets",
+      "Recompensas y soborno; elimina pociones pequeñas del inventario.",
+      "Clave en una estrategia común de Penance con X-Potions."
+    ],
+    [
+      "Ribbon",
+      "99 Dark Matter",
+      "Drops raros de creaciones o Dark Aeons.",
+      "Excelente, pero Stoneproof es alternativa barata."
+    ],
+    [
+      "Stoneproof",
+      "20 Petrify Grenades",
+      "Robos/sobornos y recompensas de capturas.",
+      "Sustituto asequible de Ribbon."
+    ],
+    [
+      "Deathproof",
+      "60 Farplane Winds",
+      "Soborno a Epaaj y recompensas.",
+      "Útil en peleas con muerte instantánea."
+    ],
+    [
+      "Defense +20%",
+      "4 Blessed Gems",
+      "Drops/robos y recompensas de Arena.",
+      "Cuarto hueco habitual contra Penance."
+    ],
+    [
+      "Counterattack",
+      "1 Friend Sphere",
+      "Cofres, soborno o creaciones.",
+      "Situacional; la celestial suele ser mejor."
+    ],
+    [
+      "Evade & Counter",
+      "1 Teleport Sphere",
+      "Cofres, Blitzball o soborno.",
+      "No evita ataques que ignoran evasión."
+    ],
+    [
+      "One MP Cost",
+      "20 Three Stars",
+      "Recompensa de Arena y sobornos.",
+      "Útil para magia; las celestiales de Yuna/Lulu ya lo ofrecen."
+    ],
+    [
+      "Triple Overdrive",
+      "30 Winning Formula",
+      "Soborno a Sand Worm o recompensas.",
+      "Parte del arma para el truco Don Tonberry."
+    ],
+    [
+      "Triple AP",
+      "50 Wings to Discovery",
+      "Soborno a Malboro o recompensa de Shinryu.",
+      "Parte del arma de farmeo de AP."
+    ],
+    [
+      "Overdrive → AP",
+      "10 Door to Tomorrow",
+      "Recompensa al desbloquear Catastrophe o soborno a Mech Leader.",
+      "Núcleo del truco Don Tonberry."
+    ]
+  ],
+  "endgameArmors": [
+    {
+      "id": "general",
+      "name": "Trío general",
+      "abilities": "Auto-Haste · Auto-Phoenix · Auto-Protect · Ribbon o Stoneproof",
+      "use": "Dark Aeons, Nemesis y exploración segura",
+      "materials": "Por personaje: 80 Chocobo Wings, 20 Mega Phoenix, 70 Light Curtains y 99 Dark Matter o 20 Petrify Grenades."
+    },
+    {
+      "id": "penance",
+      "name": "Penance profesional",
+      "abilities": "Auto-Haste · Auto-Protect · Auto-Potion · Defense +20%",
+      "use": "Penance sin Break HP Limit",
+      "materials": "Por personaje: 80 Chocobo Wings, 70 Light Curtains, 4 Stamina Tablets y 4 Blessed Gems. Conserva solo X-Potions para Auto-Potion."
+    },
+    {
+      "id": "status",
+      "name": "Control de estados",
+      "abilities": "Auto-Haste · Ribbon · Auto-Phoenix · Stoneproof/Deathproof",
+      "use": "Dark Anima, Dark Yojimbo y combates con expulsión/petrificación",
+      "materials": "99 Dark Matter, 20 Petrify Grenades o 60 Farplane Winds según la variante."
+    },
+    {
+      "id": "bhpl",
+      "name": "VIT extrema opcional",
+      "abilities": "Break HP Limit · Auto-Haste · Auto-Regen · Ribbon/Auto-Protect",
+      "use": "Maximización de exhibición, no requisito para Penance",
+      "materials": "30 Wings to Discovery para BHPL, 80 Healing Springs para Auto-Regen y materiales del cuarto hueco."
+    },
+    {
+      "id": "farm",
+      "name": "Farmeo y economía",
+      "abilities": "Auto-Haste · Master Thief/Gillionaire · protección situacional",
+      "use": "Robos, sobornos, gil y materiales",
+      "materials": "Mantén esta pieza separada: no sacrifiques una armadura de combate por habilidades económicas."
+    }
+  ]
+}

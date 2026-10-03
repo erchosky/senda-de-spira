@@ -1,0 +1,8 @@
+dist/
+data/
+docs/v9-reference/
+package-lock.json
+AUDITORIAS/
+node_modules/
+evidence/
+INFORMES/MATRIZ_ORIGINAL_VS_CUSTOM.md

@@ -1,0 +1,261 @@
+{
+  "categories": [
+    {
+      "id": "story",
+      "name": "Historia",
+      "categories": [
+        "Historia",
+        "Jefes"
+      ]
+    },
+    {
+      "id": "exploration",
+      "name": "Zonas y exploración",
+      "categories": [
+        "Zonas y exploración",
+        "Puntos de guardado"
+      ]
+    },
+    {
+      "id": "missables",
+      "name": "Objetos perdibles",
+      "categories": [
+        "Objetos perdibles"
+      ]
+    },
+    {
+      "id": "unique",
+      "name": "Objetos únicos",
+      "categories": [
+        "Objetos únicos"
+      ]
+    },
+    {
+      "id": "primers",
+      "name": "Diccionarios Al Bhed",
+      "categories": [
+        "Diccionarios Al Bhed"
+      ]
+    },
+    {
+      "id": "temples",
+      "name": "Templos y esferas de destrucción",
+      "categories": [
+        "Templos"
+      ]
+    },
+    {
+      "id": "jecht",
+      "name": "Jecht Spheres",
+      "categories": [
+        "Esferas de Jecht"
+      ]
+    },
+    {
+      "id": "aeons",
+      "name": "Eones",
+      "categories": [
+        "Eones",
+        "Overdrives de eones"
+      ]
+    },
+    {
+      "id": "overdrives",
+      "name": "Habilidades y Overdrives",
+      "categories": [
+        "Overdrives",
+        "Ronso Rages"
+      ]
+    },
+    {
+      "id": "celestials",
+      "name": "Armas celestiales",
+      "taskIds": [
+        "weapon-tidus",
+        "upgrade1-tidus",
+        "upgrade2-tidus",
+        "weapon-yuna",
+        "upgrade1-yuna",
+        "upgrade2-yuna",
+        "weapon-auron",
+        "upgrade1-auron",
+        "upgrade2-auron",
+        "weapon-wakka",
+        "upgrade1-wakka",
+        "upgrade2-wakka",
+        "weapon-lulu",
+        "upgrade1-lulu",
+        "upgrade2-lulu",
+        "weapon-kimahri",
+        "upgrade1-kimahri",
+        "upgrade2-kimahri",
+        "weapon-rikku",
+        "upgrade1-rikku",
+        "upgrade2-rikku"
+      ]
+    },
+    {
+      "id": "crests",
+      "name": "Símbolos y emblemas",
+      "categories": [
+        "Símbolos y emblemas"
+      ]
+    },
+    {
+      "id": "blitz",
+      "name": "Blitzball",
+      "categories": [
+        "Blitzball"
+      ],
+      "taskIds": [
+        "luca-tournament-win",
+        "sigil-wakka",
+        "jecht-shot"
+      ]
+    },
+    {
+      "id": "minigames",
+      "name": "Minijuegos",
+      "categories": [
+        "Minijuegos"
+      ]
+    },
+    {
+      "id": "arena",
+      "name": "Monster Arena",
+      "categories": [
+        "Arena"
+      ]
+    },
+    {
+      "id": "captures",
+      "name": "Capturas",
+      "capture": true
+    },
+    {
+      "id": "zone-creations",
+      "name": "Creaciones de zona",
+      "categories": [
+        "Creaciones de zona"
+      ]
+    },
+    {
+      "id": "species-creations",
+      "name": "Creaciones de especie",
+      "categories": [
+        "Creaciones de especie"
+      ]
+    },
+    {
+      "id": "original-creations",
+      "name": "Creaciones originales",
+      "categories": [
+        "Creaciones originales"
+      ]
+    },
+    {
+      "id": "optional-bosses",
+      "name": "Jefes opcionales",
+      "categories": [
+        "Jefes opcionales"
+      ]
+    },
+    {
+      "id": "dark-aeons",
+      "name": "Dark Aeons",
+      "categories": [
+        "Dark Aeons"
+      ]
+    },
+    {
+      "id": "nemesis",
+      "name": "Nemesis",
+      "taskIds": [
+        "arena-nemesis"
+      ]
+    },
+    {
+      "id": "penance",
+      "name": "Penance",
+      "taskIds": [
+        "penance"
+      ]
+    },
+    {
+      "id": "grid",
+      "name": "Tablero de esferas",
+      "categories": [
+        "Tablero"
+      ]
+    },
+    {
+      "id": "stats",
+      "name": "Estadísticas finales",
+      "categories": [
+        "Estadísticas"
+      ]
+    },
+    {
+      "id": "endgame-gear",
+      "name": "Armas y armaduras endgame",
+      "categories": [
+        "Equipo endgame"
+      ]
+    },
+    {
+      "id": "farming",
+      "name": "Farmeo y economía",
+      "categories": [
+        "Farmeo",
+        "Materiales"
+      ]
+    },
+    {
+      "id": "airship",
+      "name": "Secretos de la aeronave",
+      "categories": [
+        "Aeronave"
+      ]
+    },
+    {
+      "id": "rewards",
+      "name": "Recompensas y contenido especial",
+      "categories": [
+        "Recompensas"
+      ]
+    },
+    {
+      "id": "final",
+      "name": "Lista final de comprobación",
+      "categories": [
+        "Certificación"
+      ]
+    }
+  ],
+  "rules": [
+    {
+      "title": "Cuenta una sola vez",
+      "body": "Historia, registros permanentes, recompensas únicas, eones, armas celestiales, minijuegos con marca verificable, primeras recompensas y derrotas de jefes cuentan una vez."
+    },
+    {
+      "title": "No cuenta lo infinito",
+      "body": "Drops repetibles, sobornos, ligas, combates de Arena, gil, AP y consumibles no inflan el porcentaje. Se marca el método dominado y una reserva objetivo, no cada repetición."
+    },
+    {
+      "title": "No exige lo incompatible",
+      "body": "El equipo de Blitzball tiene plazas limitadas; basta ganar las recompensas únicas, registrar la estrategia y conservar una plantilla profesional. No se exige fichar a todos a la vez."
+    },
+    {
+      "title": "Equipo aleatorio razonable",
+      "body": "No se coleccionan todas las combinaciones aleatorias de armas y armaduras. Sí se exigen las siete celestiales y al menos una configuración profesional de cada arquetipo endgame."
+    },
+    {
+      "title": "Consumibles y cantidades",
+      "body": "Los consumibles variables solo cuentan cuando son requisito de una personalización o una reserva de combate documentada. Alcanzar 99 de cada objeto no forma parte del 100 %."
+    },
+    {
+      "title": "Sin glitches",
+      "body": "La ruta admite farmeo legítimo, Don Tonberry, guardado/carga normal, manipulación ordinaria de premios de Blitzball y Zanmato opcional; excluye bugs, mods, cheats y edición de guardados."
+    }
+  ]
+}

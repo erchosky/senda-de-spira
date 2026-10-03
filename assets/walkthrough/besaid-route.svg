@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 360" role="img" aria-label="Ruta de Besaid: playa y laguna con cofres, pueblo, templo con Valefor y cofre de destrucción, salida con Kimahri, embarcadero y S.S. Liki">
+  <defs>
+    <linearGradient id="bg2" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#0d2536"/>
+      <stop offset="1" stop-color="#071827"/>
+    </linearGradient>
+    <marker id="arw2" markerWidth="9" markerHeight="9" refX="7" refY="3" orient="auto">
+      <path d="M0,0 L7,3 L0,6 Z" fill="#79d8d7"/>
+    </marker>
+    <style>
+      .node{fill:#123048;stroke:#28485b;stroke-width:1.5}
+      .crit{fill:#2c2320;stroke:#8c5947;stroke-width:1.8}
+      .lbl{fill:#e9f4f6;font:600 14px Inter,system-ui,sans-serif}
+      .sub{fill:#9bb0bb;font:11px Inter,system-ui,sans-serif}
+      .warn{fill:#e9a58f;font:11px Inter,system-ui,sans-serif}
+      .path{stroke:#3a6070;stroke-width:2.5;fill:none}
+      .legend{fill:#9bb0bb;font:11px Inter,system-ui,sans-serif}
+      .cap{fill:#d9b36b;font:700 12px Inter,system-ui,sans-serif;letter-spacing:.05em}
+    </style>
+  </defs>
+  <rect x="0" y="0" width="720" height="360" rx="16" fill="url(#bg2)"/>
+  <text x="20" y="30" class="cap">RUTA · BESAID (riesgo Eón Oscuro)</text>
+
+  <path class="path" marker-end="url(#arw2)" d="M200,80 L300,80"/>
+  <path class="path" marker-end="url(#arw2)" d="M460,80 L560,80"/>
+  <path class="path" marker-end="url(#arw2)" d="M380,108 L380,180"/>
+  <path class="path" marker-end="url(#arw2)" d="M300,208 L200,208"/>
+  <path class="path" marker-end="url(#arw2)" d="M120,236 L120,290"/>
+  <path class="path" marker-end="url(#arw2)" d="M200,318 L560,318"/>
+
+  <!-- playa -->
+  <rect class="node" x="40" y="56" width="160" height="52" rx="12"/>
+  <text x="56" y="78" class="lbl">1 · Playa y laguna</text>
+  <text x="56" y="95" class="sub">◆ 5 cofres · regalos Aurochs</text>
+
+  <!-- pueblo -->
+  <rect class="node" x="300" y="56" width="160" height="52" rx="12"/>
+  <text x="316" y="78" class="lbl">2 · Pueblo</text>
+  <text x="316" y="95" class="sub">◆ 4 cofres · Primer 02</text>
+
+  <!-- templo (critico) -->
+  <rect class="crit" x="300" y="184" width="160" height="60" rx="12"/>
+  <text x="316" y="206" class="lbl">3 · Templo</text>
+  <text x="316" y="222" class="warn">⚠ Cofre destrucción</text>
+  <text x="316" y="237" class="warn">⚠ Valefor + Energy Blast</text>
+
+  <!-- kimahri -->
+  <rect class="node" x="40" y="184" width="160" height="52" rx="12"/>
+  <text x="56" y="206" class="lbl">4 · Salida</text>
+  <text x="56" y="223" class="sub">▲ duelo Kimahri</text>
+
+  <!-- embarcadero -->
+  <rect class="crit" x="40" y="290" width="160" height="52" rx="12"/>
+  <text x="56" y="312" class="lbl">5 · Embarcadero</text>
+  <text x="56" y="329" class="warn">● Guarda · regalos</text>
+
+  <!-- liki -->
+  <rect class="node" x="560" y="56" width="120" height="52" rx="12"/>
+  <text x="576" y="78" class="lbl">S.S. Liki</text>
+  <text x="576" y="95" class="sub">▲ Aleta · Primer 03</text>
+
+  <rect class="node" x="560" y="292" width="120" height="50" rx="12"/>
+  <text x="576" y="313" class="lbl">→ Echuilles</text>
+  <text x="576" y="330" class="sub">▲ → Kilika</text>
+
+  <g transform="translate(300,338)">
+    <text x="0" y="0" class="legend">◆ cofre</text>
+    <text x="70" y="0" class="legend">● guardado</text>
+    <text x="160" y="0" class="legend">▲ jefe</text>
+    <text x="220" y="0" class="warn">⚠ crítico perdible</text>
+  </g>
+</svg>

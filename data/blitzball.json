@@ -1,0 +1,96 @@
+{
+  "sections": [
+    {
+      "title": "Primer partido",
+      "body": "Aprende Jecht Shot en el S.S. Winno. En la primera mitad pasa el balón para ganar experiencia; en la segunda, acerca a Tidus y usa Jecht Shot para eliminar dos defensas. Ganar no es requisito del 100%, pero da una Strength Sphere."
+    },
+    {
+      "title": "Fichajes prácticos",
+      "body": "Brother (nave) es un centrocampista rapidísimo; Wedge (Luca) destaca al principio; Jumal (Luca) es portero inicial; Ropp (agencia de Mi’ihen) es gran defensa; Kyou (Djose) es versátil; Nimrook es el mejor portero, pero hay que esperar a que expire su contrato con los Psyches."
+    },
+    {
+      "title": "Contratos",
+      "body": "Guarda antes de que termine un contrato importante. Si un rival renueva a Nimrook, carga y cambia el resultado jugando/exhibiendo partidos. No reinicies datos después de construir un equipo salvo que aceptes perder niveles y técnicas."
+    },
+    {
+      "title": "Técnicas y formación",
+      "body": "Usa formación Normal al empezar; Mark Mode para aprender técnicas. Tackle Slip, Nap Shot, Wither Tackle y pases con estado son muy útiles. Un centrocampista rápido puede atraer rivales y liberar delanteros."
+    },
+    {
+      "title": "Ruta de Wakka",
+      "body": "Attack Reels aparece como premio de Copa. Status Reels requiere Attack Reels y 250 batallas de Wakka, y aparece en Liga. Aurochs Reels requiere los anteriores y 450 batallas, en Copa. Después, Jupiter Sigil aparece como premio de Liga. La cantidad de partidos varía por premios; espera varias ligas/copas."
+    },
+    {
+      "title": "Manipulación válida",
+      "body": "Termina una competición y guarda antes de abrir el menú de Blitzball: el premio siguiente se decide al entrar. Si no aparece el deseado, carga. Las copas pueden forzarse jugando algunos partidos y saliendo; reiniciar datos borra progreso del equipo."
+    },
+    {
+      "title": "Cómo ganar el primer partido (Luca Goers)",
+      "body": "Primera parte: pasa el balón entre tus jugadores para acumular experiencia y evita perderlo cerca de tu área. Segunda parte: acerca a Tidus a portería y usa el Jecht Shot, que elimina a dos defensas de golpe y deja el disparo casi libre. Si vas por delante al final, quédate con el balón lejos de tu portería y deja correr el reloj. Ganar no es obligatorio para la historia, pero da recompensas que no se repiten."
+    },
+    {
+      "title": "Qué son las 'batallas de Wakka'",
+      "body": "Los requisitos de 250 y 450 batallas NO son partidos de blitzball: son combates normales del juego con Wakka en el grupo activo. Llévalo puesto mientras avanzas la historia y el postgame y subirán solos. Puedes consultar el contador en su ficha de estadísticas."
+    },
+    {
+      "title": "El 50 % del símbolo de Wakka",
+      "body": "El premio del arma Celestial de Wakka solo aparece la MITAD de las veces al ganar una liga teniendo ya Aurochs Reels. La táctica estándar: guarda justo antes de entrar en el menú de premios; si no sale el símbolo, recarga y vuelve a entrar. Es la razón nº1 por la que la gente cree que su partida está 'rota': no lo está, es azar."
+    },
+    {
+      "title": "Orden recomendado",
+      "body": "1) Aprende el Jecht Shot en el Winno. 2) Juega el partido de Luca. 3) Ficha a los jugadores clave nada más salir de Luca. 4) Gana un TORNEO para Attack Reels. 5) Sigue la historia con Wakka en el grupo hasta 250 batallas y gana una LIGA para Status Reels. 6) Llega a 450 batallas y gana otro TORNEO para Aurochs Reels. 7) Gana ligas hasta que salga el símbolo (50 %)."
+    }
+  ],
+  "professional": {
+    "rewardOrder": [
+      "Jecht Shot en S.S. Winno",
+      "Partido inicial de Luca",
+      "Attack Reels en Copa",
+      "250 batallas de Wakka",
+      "Status Reels en Liga",
+      "450 batallas de Wakka",
+      "Aurochs Reels en Copa",
+      "Mercury Sigil en Liga"
+    ],
+    "leagueMethod": "Termina o reinicia una liga solo desde el menú normal. Guarda antes del último partido para revisar el siguiente premio; no uses modificaciones ni edición de guardado.",
+    "cupMethod": "Tras una Copa, juega partidos de Liga y vuelve al menú hasta que reaparezca. Comprueba el primer premio antes de comprometerte.",
+    "finalSquad": "Tidus (delantero), Wedge o Larbeight (delantero), Brother (centro), Ropp (defensa), Kyou o Naida (defensa) y Nimrook (portero). Mantén un hueco flexible para registrar a Durren antes de su desaparición."
+  },
+  "progression": [
+    {
+      "reward": "Jecht Shot",
+      "where": "S.S. Winno (antes de Luca)",
+      "requirement": "Minijuego en cubierta",
+      "chance": "100 %",
+      "note": "No es obligatorio, pero es el tiro más potente del inicio y facilita todo lo demás."
+    },
+    {
+      "reward": "Attack Reels",
+      "where": "1.º en TORNEO (Copa)",
+      "requirement": "Sin requisitos previos",
+      "chance": "100 %",
+      "note": "El turbo más fuerte de Wakka y de los mejores del juego. Consíguelo cuanto antes."
+    },
+    {
+      "reward": "Status Reels",
+      "where": "1.º en LIGA",
+      "requirement": "Tener Attack Reels + 250 batallas de Wakka",
+      "chance": "100 %",
+      "note": "Las 'batallas' son combates normales con Wakka en el grupo, no partidos."
+    },
+    {
+      "reward": "Aurochs Reels",
+      "where": "1.º en TORNEO (Copa)",
+      "requirement": "Tener Status Reels + 450 batallas de Wakka",
+      "chance": "100 %",
+      "note": "Sigue metiendo a Wakka en el grupo mientras juegas la historia para acumular batallas."
+    },
+    {
+      "reward": "Símbolo de Mercurio (arma de Wakka)",
+      "where": "1.º en LIGA",
+      "requirement": "Tener Aurochs Reels",
+      "chance": "50 %",
+      "note": "¡OJO! Solo cae la mitad de las veces. Si no sale, repite ligas (guarda antes de entrar al menú de premios y recarga)."
+    }
+  ]
+}

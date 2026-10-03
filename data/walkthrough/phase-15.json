@@ -1,0 +1,123 @@
+{
+  "phase": 15,
+  "title": "Zanarkand",
+  "lead": "Las ruinas de Zanarkand traen las grandes revelaciones y dos combates decisivos: el Spectral Keeper y Lady Yunalesca en tres formas. Antes de Yunalesca necesitas la Sun Crest de Tidus (perdible: se bloquea por Eón Oscuro si sales sin ella). Llega con la rejilla y el equipo a punto: es el último gran filtro antes de Sinh.",
+  "estimatedTime": "40–60 min",
+  "newMechanics": [
+    "Combate por plataformas (Spectral Keeper)",
+    "Gestión de Zombi/Megamuerte (Yunalesca)",
+    "Perdible de arma Celestial custodiado por Eón Oscuro (Sun Crest)"
+  ],
+  "gridNote": "Contra Yunalesca conviene tener Prisa y Escudo accesibles y, si puedes, algún objeto/arma que quite Zombi (Agua bendita). No necesitas nada raro, pero llega con la vida alta y curación de área de sobra.",
+  "sections": [
+    {
+      "id": "zanarkand-ruinas",
+      "area": "Ruinas de Zanarkand · Cofres",
+      "map": "zanarkand-route",
+      "body": ["Recorre las ruinas y la cúpula recogiendo todos los cofres antes de los jefes. Son de una sola vez."],
+      "objectives": [
+        {
+          "title": "Cofres de las ruinas y la cúpula",
+          "kind": "get",
+          "reward": "Esfera de fortuna · Pelta mental · 10.000 guiles · Esfera amiga · Esfera llave nv.3 · Esfera de suerte",
+          "linkTask": "route-dome-luck-sphere",
+          "steps": [
+            "En el camino inicial de las ruinas, abre los cofres de Esfera de fortuna, Pelta mental y 10.000 guiles.",
+            "En la cúpula, abre el cofre de la Esfera amiga (desvío oriental).",
+            "En el pasillo, abre el cofre de la Esfera llave nv.3.",
+            "En la sala lateral, abre el cofre de la Esfera de suerte."
+          ],
+          "note": "La Esfera de fortuna y la Esfera amiga son objetos de tablero muy valiosos: no los dejes."
+        }
+      ]
+    },
+    {
+      "id": "zanarkand-spectral",
+      "area": "Spectral Keeper",
+      "body": ["El guardián de Zanarkand lucha en un tablero de plataformas: tu posición importa."],
+      "objectives": [
+        {
+          "title": "Spectral Keeper",
+          "kind": "boss",
+          "stat": "≈52.000 HP · débil: — · contraataca según posición",
+          "linkTask": "boss-spectral-keeper",
+          "intro": "El grupo se mueve entre seis plataformas alrededor del jefe. Sus contraataques golpean a quien esté en las plataformas contiguas.",
+          "steps": [
+            "Separa a tus personajes en plataformas NO contiguas para que su contraataque no alcance a varios a la vez.",
+            "Cuando ponga minas de glifo en plataformas al azar, muévete: suele darte un turno antes de que exploten.",
+            "Ataca fuerte entre sus turnos (Auron, Límites de eón) y cura los estados que inflige con la cola.",
+            "Mantén la vida alta: sus contraataques pegan duro."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "zanarkand-yunalesca",
+      "area": "Lady Yunalesca · Sun Crest y las 3 formas",
+      "body": ["Tras el Spectral Keeper puedes guardar y ver escenas. En la arena de Yunalesca está la Sun Crest de Tidus: cógela ANTES de irte."],
+      "objectives": [
+        {
+          "title": "Consigue la Sun Crest de Tidus (perdible)",
+          "kind": "get",
+          "reward": "Sun Crest (arma Celestial de Tidus)",
+          "linkTask": "crest-tidus",
+          "steps": [
+            "En la arena de Yunalesca, recoge la Sun Crest.",
+            "Es uno de los 15 controles críticos: si sales sin ella, queda bloqueada por un Eón Oscuro (Dark Bahamut)."
+          ],
+          "note": "Perdible por Eón Oscuro: hazlo en esta visita."
+        },
+        {
+          "title": "Guarda antes de Yunalesca",
+          "kind": "save",
+          "linkTask": "route-save-before-yunalesca",
+          "steps": ["Guarda en la esfera del vestíbulo antes del combate: es largo y en tres formas."]
+        },
+        {
+          "title": "Yunalesca (3 formas)",
+          "kind": "boss",
+          "stat": "3 formas · débil: — · usa Megamuerte en la 3.ª",
+          "linkTask": "boss-yunalesca",
+          "intro": "El combate clave del final. La estrategia gira en torno al Zombi: en la última forma, su Megamuerte MATA a los vivos y CURA a los zombis.",
+          "steps": [
+            "1.ª forma: es fácil; NO gastes Límites todavía. Ojo: contraataca los golpes físicos con Oscuridad.",
+            "2.ª forma: usa Mordisco Infernal (Hellbiter), que zombifica al grupo. Cura el Zombi con Agua bendita o rota al personaje antes de que la siga con una curación (que dañaría al zombi).",
+            "Llega a la 3.ª forma manteniendo un EQUILIBRIO de zombis y vivos.",
+            "3.ª forma: lanza Prisa y Escudo a todo el grupo.",
+            "Mantén al menos un aliado ZOMBI: cuando use Megamuerte, matará a los vivos (salvo con armadura Deathproof) y CURARÁ a los zombis.",
+            "Estrategia clásica: mantén al grupo zombificado para que Megamuerte los cure, y quita el Zombi solo cuando vayas a curar con objetos.",
+            "Con Prisa y daño constante (Auron, Límites), despáchala antes de que encadene."
+          ]
+        },
+        {
+          "title": "Control de salida (Emblema del Sol)",
+          "kind": "story",
+          "linkTask": "route-save-after-yunalesca",
+          "steps": ["Antes de salir, confirma que has recogido la Sun Crest (Emblema del Sol): es la comprobación anti-Eón-Oscuro de esta fase."]
+        }
+      ]
+    }
+  ],
+  "checklistTitle": "CHECKLIST ANTES DE ENTRAR EN SINH",
+  "checklist": [
+    "Cofres de las ruinas y la cúpula (Esfera de fortuna, Esfera amiga, Esfera llave nv.3, Esfera de suerte...)",
+    "Spectral Keeper derrotado",
+    "Sun Crest de Tidus recogida (perdible por Eón Oscuro)",
+    "Guardado antes de Yunalesca",
+    "Yunalesca (3 formas) derrotada",
+    "Control de salida confirmado (Emblema del Sol)"
+  ],
+  "bosses": [],
+  "farming": [
+    "Último tramo antes de Sinh: si buscas el 100 %, deja aquí la rejilla y las armas Celestiales lo más avanzadas posible.",
+    "La Sun Crest es medio camino del Caladbolg de Tidus (falta el Sun Sigil de la carrera de chocobos)."
+  ],
+  "versionNotes": [
+    "El bloqueo de la Sun Crest por Dark Bahamut es propio de International/HD/Switch 2.",
+    "Datos y estrategia de Yunalesca idénticos entre versiones."
+  ],
+  "community": [
+    "Error clásico: salir de Zanarkand sin la Sun Crest. Queda tras un Eón Oscuro y arruina el Caladbolg si no la recuperas.",
+    "Truco de Yunalesca de toda la vida: quédate zombi a propósito para que su Megamuerte te cure en lugar de matarte."
+  ]
+}

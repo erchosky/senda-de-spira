@@ -1,0 +1,248 @@
+{
+  "phase": 5,
+  "title": "Camino de Mi'ihen",
+  "lead": "El Camino de Mi'ihen es la primera gran zona abierta y de las más lucrativas del inicio: cofres, regalos de viajeros, el primer duelo con Belgemine y el chocobo de Rin. También esconde el error clásico de todo el juego: si no financias a O'aka lo suficiente ANTES de dejar el camino, pierdes para siempre su gran descuento en la tienda. Lleva la lista al día y no salgas de aquí sin haber donado.",
+  "estimatedTime": "45–65 min",
+  "newMechanics": [
+    "Chocobos (montura y minijuego de Rin)",
+    "Duelos de eón contra Belgemine",
+    "O'aka: financiar al mercader para descuentos permanentes",
+    "Menú completo de Blitzball disponible"
+  ],
+  "gridNote": "En estándar, prioriza armas con PENETRACIÓN (Piercing) para Auron y Kimahri: aquí empiezan a salir enemigos con caparazón (Bomba, Dual Horn, Vouivre) a los que conviene atravesar la armadura. Sigue subiendo a cada personaje por su rama.",
+  "sections": [
+    {
+      "id": "miihen-sur",
+      "area": "Camino de Mi'ihen · Tramo sur",
+      "map": "miihen-route",
+      "body": [
+        "Nada más entrar empiezan los regalos y cofres. Todos son de una sola vez."
+      ],
+      "objectives": [
+        {
+          "title": "Regalos y cofres del tramo sur",
+          "kind": "get",
+          "reward": "Lanza de cazador · Ultrapoción · 2 Antídotos · Marca de hielo",
+          "linkTask": "route-miihen-hunter-spear",
+          "steps": [
+            "Al entrar, habla con el cazador para recibir la Lanza de cazador y una Ultrapoción.",
+            "En el arcén, abre el cofre de 2 Antídotos.",
+            "En el desvío, abre el cofre de la Marca de hielo."
+          ]
+        },
+        {
+          "title": "Anillo rojo y Esfera llave nv. 1",
+          "kind": "get",
+          "reward": "Anillo rojo · Esfera llave nv. 1",
+          "linkTask": "route-miihen-lv1-key-npc",
+          "steps": [
+            "En el tramo central recibirás un Anillo rojo.",
+            "En el sendero, habla con el NPC que te da una Esfera llave nv. 1."
+          ],
+          "note": "La Esfera llave nv. 1 abre nodos bloqueados del tablero: guárdala para un atajo útil (fuerza para Tidus/Auron)."
+        }
+      ]
+    },
+    {
+      "id": "miihen-central-oaka-belgemine",
+      "area": "Tramo central · O'aka, Belgemine y Agencia de Rin",
+      "body": [
+        "El tramo central está lleno de regalos y de decisiones importantes. Aquí está el perdible más famoso de la zona."
+      ],
+      "objectives": [
+        {
+          "title": "Financia a O'aka (¡PERDIBLE!)",
+          "kind": "shop",
+          "reward": "Descuento permanente en su tienda",
+          "linkTask": "oaka-discount",
+          "intro": "O'aka es el mercader ambulante. Si le das dinero antes de que se marche del camino, tendrás precios rebajados el resto del juego.",
+          "steps": [
+            "Habla con O'aka cuando lo encuentres en el camino.",
+            "Elige la opción de financiarlo / darle gil.",
+            "Dale idealmente 10.001 gil para desbloquear su mejor descuento.",
+            "Hazlo ANTES de abandonar el Camino de Mi'ihen."
+          ],
+          "note": "Perdible permanente: su rebaja no se recupera si se marcha sin financiación."
+        },
+        {
+          "title": "Primer duelo de Belgemine",
+          "kind": "boss",
+          "reward": "Echo Ring o Seeker's Ring",
+          "linkTask": "belgemine-1",
+          "steps": [
+            "Acepta el reto de Belgemine: es un duelo de eón contra eón.",
+            "Invoca a Valefor y usa su turbo.",
+            "Aprovecha las debilidades de su eón.",
+            "Registra el anillo que te dé como recompensa (Echo Ring o Seeker's Ring)."
+          ]
+        },
+        {
+          "title": "Regalos de los viajeros",
+          "kind": "get",
+          "reward": "Panacea · 2.000 guiles · Antídotos · 600 guiles · Éter · Ultrapociones · 3 Colirios · 3 Agujas de oro",
+          "linkTask": "route-miihen-2000-gil",
+          "steps": [
+            "En las ruinas laterales, abre el cofre de la Panacea.",
+            "En el recodo, abre el cofre de 2.000 guiles y recibe 4 Antídotos y 600 guiles de los viajeros.",
+            "En el carromato, recibe un Éter y una Ultrapoción.",
+            "En el tramo norte, recibe otros 4 Antídotos.",
+            "Habla con el NPC de los 3 Colirios.",
+            "Junto al sendero, el niño del balón te da 3 Agujas de oro."
+          ]
+        },
+        {
+          "title": "Agencia de Rin y diccionarios",
+          "kind": "get",
+          "reward": "Esfera llave nv. 1 · Primers 08 y 09",
+          "linkTask": "route-miihen-agency-lv1-key",
+          "steps": [
+            "En la Agencia de Rin puedes guardar y comprar.",
+            "A la salida, coge otra Esfera llave nv. 1.",
+            "Recoge los Diccionarios Al Bhed 08 y 09 del camino.",
+            "Aprovecha para abrir el menú completo de Blitzball si aún no lo has hecho."
+          ]
+        }
+      ],
+      "callouts": [
+        {
+          "type": "missable",
+          "text": "O'aka: dónale lo suficiente (10.001 gil para el descuento máximo) ANTES de dejar el Camino de Mi'ihen."
+        }
+      ]
+    },
+    {
+      "id": "miihen-nuevo-viejo-chocobo",
+      "area": "Camino nuevo y viejo · Chocobo y Comechocobos",
+      "body": [
+        "El camino se divide en Camino nuevo (chocobo automático) y Camino viejo (a pie). Recórrelos AMBOS para no dejar cofres."
+      ],
+      "objectives": [
+        {
+          "title": "Cofres del camino nuevo",
+          "kind": "get",
+          "reward": "Lanza ardiente · 2 Ultrapociones · Hoja de rayo · Cazatalentos",
+          "linkTask": "route-miihen-thunder-blade",
+          "steps": [
+            "En la primera pluma, abre el cofre de la Lanza ardiente.",
+            "En la pluma 1, abre el cofre de 2 Ultrapociones.",
+            "En la pluma 2, abre el cofre de la Hoja de rayo.",
+            "En el sendero automático, abre el segundo cofre de Cazatalentos."
+          ]
+        },
+        {
+          "title": "Esfera de fortuna (camino viejo)",
+          "kind": "get",
+          "reward": "Esfera de fortuna",
+          "linkTask": "route-miihen-fortune-sphere",
+          "steps": [
+            "Toma el Camino viejo (ruta a pie).",
+            "Ve hasta la pluma del acantilado.",
+            "Abre el cofre con la Esfera de fortuna."
+          ],
+          "note": "Objeto de tablero muy escaso (activa nodos de Suerte). Mucha gente se lo deja por no recorrer el camino viejo."
+        },
+        {
+          "title": "Comechocobos (opcional)",
+          "kind": "boss",
+          "stat": "10.000 HP · débil a FUEGO · roba: —",
+          "linkTask": "boss-chocobo-eater-boss",
+          "intro": "Jefe opcional muy rentable: si lo tiras por el acantilado te llevas 2 Esferas de nivel 1, y Rin te regala un chocobo.",
+          "steps": [
+            "Ciégalo con Ataque Oscuro de Wakka para bajar su precisión.",
+            "Lulu castiga con Piro/Fuego: es su debilidad.",
+            "Cuando quede tumbado pierde la armadura: aprovecha con Límites de eón.",
+            "Empújalo hacia el borde del acantilado para tirarlo (2 Esferas de nivel 1).",
+            "Cuidado: si te empuja él a ti, el grupo cae al fondo del barranco."
+          ],
+          "note": "Derrotarlo hace que Rin te ofrezca un chocobo gratis."
+        },
+        {
+          "title": "Saturn Crest de Auron (arma Celestial)",
+          "kind": "get",
+          "reward": "Saturn Crest",
+          "linkTask": "crest-auron",
+          "steps": [
+            "Tras derrotar al Comechocobos se abre el acceso a un cofre del Camino de Mi'ihen.",
+            "Ábrelo para conseguir el Saturn Crest.",
+            "Es el emblema que mejora el Masamune de Auron en el postgame: guárdalo."
+          ],
+          "note": "Muchas guías lo pasan por alto porque está ligado a un jefe OPCIONAL: si no vences al Comechocobos, no lo coges."
+        }
+      ]
+    },
+    {
+      "id": "miihen-operacion",
+      "area": "Puerta de la Operación · Donación y salida",
+      "body": [
+        "En la puerta norte, antes de la Operación Mi'ihen, hay una última decisión y el guardado de salida."
+      ],
+      "objectives": [
+        {
+          "title": "Donación a la Operación Mi'ihen",
+          "kind": "story",
+          "linkTask": "route-operation-donation",
+          "steps": [
+            "En el control de la Legión te ofrecen hacer una donación.",
+            "Elige lo que te sobre y registra tu elección.",
+            "No cierra nada crítico, pero conviene dejarlo anotado."
+          ]
+        },
+        {
+          "title": "Guarda antes de dejar Mi'ihen",
+          "kind": "save",
+          "linkTask": "route-save-before-mushroom-rock",
+          "steps": [
+            "Antes de la puerta norte hacia Rocas Hongo, guarda.",
+            "La siguiente fase trae combate serio (Sinspawn Gui) y no querrás rehacer el camino."
+          ]
+        }
+      ]
+    }
+  ],
+  "checklistTitle": "CHECKLIST ANTES DE ROCAS HONGO",
+  "checklist": [
+    "Lanza de cazador y cofres del tramo sur",
+    "Anillo rojo y Esferas llave nv. 1",
+    "O'aka financiado (10.001 gil para el descuento máximo) ⚠ PERDIBLE",
+    "Primer duelo de Belgemine + anillo registrado",
+    "Regalos de todos los viajeros del tramo central",
+    "Diccionarios Al Bhed 08 y 09",
+    "Cofres del camino nuevo (Lanza ardiente, Hoja de rayo, Cazatalentos)",
+    "Esfera de fortuna del camino viejo",
+    "Comechocobos derrotado (2 Esferas de nivel 1 + chocobo)",
+    "Saturn Crest de Auron (cofre tras el Comechocobos)",
+    "Donación a la Operación registrada",
+    "Guardado antes de salir"
+  ],
+  "bosses": [
+    {
+      "name": "Comechocobos (opcional)",
+      "taskId": "boss-chocobo-eater-boss",
+      "hp": "10.000",
+      "ap": "90",
+      "weak": "Fuego",
+      "steal": "N/A",
+      "drop": "2 Esferas de nivel 1 (si cae al acantilado)",
+      "overdrive": "—",
+      "strategy": [
+        "Débil al fuego: Lulu con Fire/Fira y magia de eón hacen mucho daño.",
+        "Ciégalo con Ataque Oscuro de Wakka para bajar su precisión.",
+        "Cuando queda tumbado pierde la armadura: castiga con Límites de eón.",
+        "Empújalo hacia el borde para tirarlo (2 Esferas de nivel 1); si te empuja a ti, caes al barranco."
+      ]
+    }
+  ],
+  "farming": [
+    "Aún sin Captura, pero vuelve más tarde con armas de Captura: el camino tiene 8 especies necesarias para la Arena de Monstruos.",
+    "Invertir 10.001 gil en O'aka se amortiza en compras de todo el juego: hazlo si puedes.",
+    "Las Esferas de nivel 1 del Comechocobos aceleran el tablero estándar."
+  ],
+  "versionNotes": [
+    "HD/Switch 2: puedes ajustar/anular encuentros para explorar ambos caminos sin combates constantes.",
+    "Datos de jefes idénticos al International/HD."
+  ],
+  "community": [
+    "El fallo nº1 de la comunidad en Mi'ihen: irse sin financiar a O'aka. Su descuento es permanente y no hay segunda oportunidad limpia.",
+    "Recomendación general: recorre camino nuevo Y viejo; mucha gente se salta la Esfera de fortuna del camino viejo."
+  ]
+}

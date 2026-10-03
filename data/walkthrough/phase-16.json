@@ -1,0 +1,177 @@
+{
+  "phase": 16,
+  "title": "Interior de Sinh",
+  "lead": "La recta final. Desde la nave asaltas a Sinh: aletas, núcleo con Sinspawn Genais y el Sinh en overdrive. Dentro esperan el Mar de Pesar y la Ciudad de los Sueños (con el arma Laevatein y el guardado maestro), Seymour Omnis, el Eón Final de Braska (Jecht) y Yu Yevon. El combate final no se puede perder, pero llega curado, con eones vivos y, si buscas el 100 %, crea el guardado maestro ANTES del punto sin retorno.",
+  "estimatedTime": "60–90 min",
+  "newMechanics": [
+    "Asalto por partes a Sinh (aletas → núcleo → overdrive)",
+    "Guardado maestro antes del punto sin retorno (para el postgame)",
+    "Combate final por fases con grupo inmortal (Yu Yevon)"
+  ],
+  "gridNote": "Llega con Prisa, curación de área abundante y objetos de revivir para el Eón Final de Braska. Si vas a por el 100 %, NO cruces el punto sin retorno sin haber creado el guardado maestro: será tu base para el postgame.",
+  "sections": [
+    {
+      "id": "sin-asalto-nave",
+      "area": "Asalto a Sinh · Aletas, Núcleo y Overdrive",
+      "map": "sin-route",
+      "body": ["Desde la nave atacas a Sinh por partes. Es una cadena de combates: no gastes todos los recursos de golpe."],
+      "objectives": [
+        {
+          "title": "Aletas de Sinh (izquierda y derecha)",
+          "kind": "boss",
+          "stat": "Objetivos con contador · usa magia de área",
+          "linkTask": "boss-sin-left-fin",
+          "steps": [
+            "Destruye las aletas para reducir los ataques de Sinh.",
+            "Lulu con Doblemagia y magia potente rinde mucho aquí.",
+            "Cura entre oleadas; no te precipites con los Límites."
+          ],
+          "note": "También cuenta la aleta derecha (boss-sin-right-fin)."
+        },
+        {
+          "title": "Núcleo de Sinh + Sinspawn Genais",
+          "kind": "boss",
+          "stat": "Sinh 36.000 · Genais 20.000 (débil FUEGO) · roba Genais: Star Curtain",
+          "linkTask": "boss-sin-core",
+          "intro": "Genais absorbe la magia dirigida a Sinh: elimínalo primero.",
+          "steps": [
+            "Céntrate PRIMERO en Sinspawn Genais con físicos (absorbe magia); es débil al fuego.",
+            "Con Genais fuera, ataca el punto débil de Sinh: usa Rotura de armadura y luego Doblemagia de Lulu.",
+            "Róbale a Genais un Star Curtain/Shining Gem si quieres."
+          ]
+        },
+        {
+          "title": "Sinh (Overdrive)",
+          "kind": "boss",
+          "linkTask": "boss-sin-overdrive",
+          "steps": [
+            "Sinh carga su Gravija/overdrive: mantén la vida del grupo alta antes de que lo suelte.",
+            "Rompe su vida con Límites de eón y Doblemagia; cura de área tras cada gran golpe."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sin-mar-ciudad",
+      "area": "Mar de Pesar y Ciudad de los Sueños · Cofres y guardado maestro",
+      "body": ["Dentro de Sinh, explora el Mar de Pesar y la Ciudad de los Sueños recogiendo todos los cofres. Aquí está el arma Laevatein y la última esfera de guardado."],
+      "objectives": [
+        {
+          "title": "Cofres del Mar de Pesar",
+          "kind": "get",
+          "reward": "Anillo fantasma · Esfera especial · Elixir · Lanza de hechicero · Esfera llave nv.3",
+          "linkTask": "route-sin-lv3-key",
+          "steps": [
+            "En los desvíos y cascadas del Mar de Pesar, abre los cofres de Anillo fantasma, Esfera especial, Elixir, Lanza de hechicero y Esfera llave nv.3."
+          ]
+        },
+        {
+          "title": "Cofres de la Ciudad de los Sueños (incl. Laevatein)",
+          "kind": "get",
+          "reward": "Esfera llave nv.4 · Cuatro en uno · Protector defensivo · 20.000 guiles · Esfera de VIT · Esfera de defensa física · Omnielixir · Laevatein",
+          "linkTask": "route-sin-city-laevatein",
+          "steps": [
+            "Recorre muros de enemigos, plataformas y pasarelas abriendo todos los cofres.",
+            "En el tobogán secreto sur, consigue el Laevatein (arma potente).",
+            "No te dejes el Omnielixir de la sala de muros móviles ni las esferas de tablero."
+          ]
+        },
+        {
+          "title": "Crea el guardado MAESTRO",
+          "kind": "save",
+          "reward": "Base para el postgame",
+          "linkTask": "route-sin-final-save-sphere",
+          "steps": [
+            "En la última esfera de la Ciudad de los Sueños, crea un guardado SEPARADO (maestro).",
+            "Este guardado será tu punto de partida para todo el postgame (Eones Oscuros, Penance, Arena...).",
+            "No cruces el punto sin retorno sin él."
+          ],
+          "note": "Crítico para el 100 %: sin guardado maestro, el postgame se complica muchísimo."
+        }
+      ]
+    },
+    {
+      "id": "sin-final",
+      "area": "Torre de los Muertos · Seymour Omnis, Braska y Yu Yevon",
+      "body": ["El tramo final encadena los últimos jefes. Guarda entre ellos si la esfera lo permite."],
+      "objectives": [
+        {
+          "title": "Seymour Omnis",
+          "kind": "boss",
+          "stat": "80.000 HP · débil: VARÍA (cambia de elemento) · roba: Shining/Supreme Gem",
+          "linkTask": "boss-seymour-omnis",
+          "intro": "La forma definitiva de Seymour. Cambia de elemento, así que adapta tu magia.",
+          "steps": [
+            "Ataca con el elemento OPUESTO al que muestre en cada momento (o físicos fuertes).",
+            "Mantén Concha/Escudo (Shell/Protect) contra sus multi-magias.",
+            "Bio (Veneno) y daño constante; róbale una Shining/Supreme Gem si quieres.",
+            "Prisa en tus atacantes y Límites de eón para romperlo rápido."
+          ]
+        },
+        {
+          "title": "Eón Final de Braska (Jecht)",
+          "kind": "boss",
+          "stat": "140.000 HP · se transforma a −60.000 · roba: Éter/Supreme Gem",
+          "linkTask": "boss-braska-final",
+          "intro": "El combate más duro de la historia. Los Yu Pagodas intentan curarlo: no pierdas el tiempo desactivándolos.",
+          "steps": [
+            "Usa Ataque Zombi de Auron sobre Jecht: así las curaciones de los Yu Pagodas le harán DAÑO en vez de curarlo.",
+            "Tras quitarle 60.000 HP, se transforma; aplica Mighty Guard o el Mezcla 'Mega Vitalidad' de Rikku para buffs y prisa de golpe.",
+            "Mantén la vida alta, revive rápido y castiga con Límites de eón.",
+            "Róbale un Supreme Gem si quieres; cuidado con su gran ataque tras cargar."
+          ]
+        },
+        {
+          "title": "Premios del campo de cristales",
+          "kind": "get",
+          "reward": "10 objetos variables",
+          "linkTask": "route-sin-crystal-items",
+          "steps": ["En el campo de cristales de la Torre, recoge los diez premios (variables) y anótalos antes de la batalla final."]
+        },
+        {
+          "title": "Yu Yevon (imperdible)",
+          "kind": "boss",
+          "linkTask": "boss-yu-yevon",
+          "intro": "No puedes perder: tu grupo tiene Auto-Vida permanente.",
+          "steps": [
+            "Elimina los parásitos que posee tus eones y remata a Yu Yevon.",
+            "Es más una cinemática jugable que un reto: disfruta el final."
+          ]
+        },
+        {
+          "title": "Guardado definitivo de postgame",
+          "kind": "save",
+          "linkTask": "final-save",
+          "steps": ["Si no lo hiciste antes, asegura el guardado definitivo para continuar el postgame tras los créditos."]
+        }
+      ]
+    }
+  ],
+  "checklistTitle": "CHECKLIST DEL TRAMO FINAL",
+  "checklist": [
+    "Aletas de Sinh (izquierda y derecha) destruidas",
+    "Núcleo de Sinh + Sinspawn Genais derrotados",
+    "Sinh (Overdrive) derrotado",
+    "Cofres del Mar de Pesar",
+    "Cofres de la Ciudad de los Sueños + Laevatein",
+    "Guardado MAESTRO creado (base del postgame)",
+    "Seymour Omnis derrotado",
+    "Eón Final de Braska derrotado (Ataque Zombi a Jecht)",
+    "Premios del campo de cristales anotados",
+    "Yu Yevon derrotado (final)"
+  ],
+  "bosses": [],
+  "farming": [
+    "El guardado maestro es la clave: desde él atacarás Eones Oscuros, Penance, Nemesis, Omega y las armas Celestiales del postgame.",
+    "El Laevatein y las esferas de la Ciudad de los Sueños son un buen empujón final del tablero.",
+    "Contra Braska, Ataque Zombi + Mighty Guard/Mezcla es la receta estándar para no morir."
+  ],
+  "versionNotes": [
+    "Contenido International/HD idéntico en Switch 2.",
+    "El postgame (Eones Oscuros, Penance) parte de este guardado maestro en todas las versiones."
+  ],
+  "community": [
+    "El consejo más repetido del final: CREA UN GUARDADO SEPARADO antes del punto sin retorno. Es imprescindible para el 100 %.",
+    "Contra el Eón Final de Braska, no toques los Yu Pagodas: usa Ataque Zombi en Jecht para que sus curas le hagan daño."
+  ]
+}

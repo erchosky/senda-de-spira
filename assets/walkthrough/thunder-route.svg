@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 240" role="img" aria-label="Ruta de la Llanura de los Rayos: tramo sur con cofres, Agencia de Rin, tramo norte y el minijuego de esquivar rayos">
+  <defs>
+    <linearGradient id="tbg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0d2536"/><stop offset="1" stop-color="#071827"/></linearGradient>
+    <marker id="ta" markerWidth="9" markerHeight="9" refX="7" refY="3" orient="auto"><path d="M0,0 L7,3 L0,6 Z" fill="#79d8d7"/></marker>
+    <style>
+      .node{fill:#123048;stroke:#28485b;stroke-width:1.5}
+      .lbl{fill:#e9f4f6;font:600 14px Inter,system-ui,sans-serif}
+      .sub{fill:#9bb0bb;font:11px Inter,system-ui,sans-serif}
+      .path{stroke:#3a6070;stroke-width:2.5;fill:none}
+      .legend{fill:#9bb0bb;font:11px Inter,system-ui,sans-serif}
+      .cap{fill:#d9b36b;font:700 12px Inter,system-ui,sans-serif;letter-spacing:.05em}
+    </style>
+  </defs>
+  <rect x="0" y="0" width="720" height="240" rx="16" fill="url(#tbg)"/>
+  <text x="20" y="30" class="cap">RUTA · LLANURA DE LOS RAYOS</text>
+  <path class="path" marker-end="url(#ta)" d="M210,84 L270,84"/>
+  <path class="path" marker-end="url(#ta)" d="M470,84 L530,84"/>
+  <path class="path" marker-end="url(#ta)" d="M600,110 L600,150"/>
+  <rect class="node" x="40" y="58" width="170" height="52" rx="12"/>
+  <text x="56" y="80" class="lbl">1 · Tramo sur</text>
+  <text x="56" y="98" class="sub">◆ cofres · pararrayos</text>
+  <rect class="node" x="270" y="58" width="200" height="52" rx="12"/>
+  <text x="286" y="80" class="lbl">2 · Agencia de Rin</text>
+  <text x="286" y="98" class="sub">Primer 14 · libro de esquives</text>
+  <rect class="node" x="530" y="58" width="160" height="52" rx="12"/>
+  <text x="546" y="80" class="lbl">3 · Tramo norte</text>
+  <text x="546" y="98" class="sub">◆ Escudo amarillo · ● guardar</text>
+  <rect class="node" x="500" y="150" width="190" height="52" rx="12"/>
+  <text x="516" y="172" class="lbl">4 · Esquives + Qactuar</text>
+  <text x="516" y="190" class="sub">recompensas · secretos</text>
+  <g transform="translate(40,150)"><text x="0" y="0" class="legend">◆ cofre</text><text x="70" y="0" class="legend">● guardado</text></g>
+</svg>
