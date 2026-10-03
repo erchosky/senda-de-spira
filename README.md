@@ -1,8 +1,10 @@
 # Senda de Spira · Partida de Museo de Chosky
 
-Guía interactiva y completista de **Final Fantasy X** (edición International/HD, pensada para Nintendo Switch 2). Es una web estática hecha solo con HTML, CSS, JavaScript nativo y JSON: sin frameworks, sin cuentas y sin servidor. Funciona sin conexión después de la primera carga y se puede instalar como PWA.
+Mi guía para hacer una **partida de museo en Final Fantasy X** y no descubrir veinte horas después que me he dejado algo por el camino. Tareas, capturas, colecciones, perdibles y progreso, todo en una web para ir marcando lo que ya está hecho.
 
-> Guía no oficial. No contiene recursos del juego y no está afiliada a Square Enix ni a Nintendo.
+Está pensada para la edición **International/HD** y Nintendo Switch 2. Va con HTML, CSS, JavaScript y JSON; funciona sin conexión después de la primera carga y se puede instalar como PWA. El progreso se queda en tu navegador.
+
+> Guía no oficial, sin recursos del juego y sin afiliación con Square Enix ni Nintendo.
 
 ## Qué incluye
 
@@ -15,7 +17,7 @@ Guía interactiva y completista de **Final Fantasy X** (edición International/H
 - Incluye los **15 controles críticos** del archivo perfecto, como los 12 cofres de Omega.
 - El progreso se guarda **solo en el navegador**. Se puede exportar o restaurar como JSON.
 
-## Usarla
+## Cómo usarla
 
 La web terminada se genera en `dist/`. Hay que servirla desde un alojamiento estático: si abres `index.html` directamente con doble clic, el navegador bloquea la carga de los JSON.
 
@@ -27,7 +29,7 @@ Para llevar la partida a otro dispositivo:
 
 Antes de restaurar, la app guarda automáticamente una copia del progreso anterior.
 
-## Desarrollo
+## Cómo arrancarla en local
 
 Requiere Node.js 22 o posterior.
 
@@ -61,7 +63,7 @@ AUDITORIAS/    Comparativas con la guía BradyGames
 evidence/      Capturas e informes Lighthouse
 ```
 
-## Publicar
+## Subirla para usarla desde cualquier sitio
 
 Publica solo el contenido de `dist/`, conservando las rutas. Para instalarla como PWA se necesita HTTPS (en `localhost` no hace falta).
 
