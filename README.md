@@ -1,6 +1,6 @@
 # Senda de Spira · Partida de Museo de Chosky
 
-Mi guía para hacer una **partida de museo en Final Fantasy X** y no descubrir veinte horas después que me he dejado algo por el camino. Tareas, capturas, colecciones, perdibles y progreso, todo en una web para ir marcando lo que ya está hecho.
+Esta es mi guía para hacer una **partida de museo en Final Fantasy X** sin darte cuenta veinte horas después de que te has dejado algo por el camino. Tareas, capturas, colecciones, perdibles y progreso, todo en una web para ir marcando lo que ya llevas.
 
 Está pensada para la edición **International/HD** y Nintendo Switch 2. Va con HTML, CSS, JavaScript y JSON; funciona sin conexión después de la primera carga y se puede instalar como PWA. El progreso se queda en tu navegador.
 
