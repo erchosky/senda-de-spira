@@ -13,6 +13,15 @@ Pensada para International/HD y Nintendo Switch 2. Funciona como PWA después de
 
 [Qué incluye](#qué-incluye) · [Cómo usarla](#cómo-usarla) · [Cómo arrancarla en local](#cómo-arrancarla-en-local) · [Subirla para usarla desde cualquier sitio](#subirla-para-usarla-desde-cualquier-sitio) · [Cambios de la versión 11.1](#cambios-de-la-versión-111)
 
+
+## Cómo se ve
+
+Un par de pantallazos de la app en escritorio y móvil. Así te haces una idea de cómo se organiza el progreso antes de arrancarla.
+
+![Centro de mando en escritorio](evidence/capturas/escritorio-1440x900.png)
+
+<p align="center"><img src="evidence/capturas/movil-390x844.png" alt="Guía en móvil" width="300"></p>
+
 ---
 
 ## Qué incluye
