@@ -14,6 +14,10 @@ Pensada para International/HD y Nintendo Switch 2. Funciona como PWA después de
 [Qué incluye](#qué-incluye) · [Cómo usarla](#cómo-usarla) · [Cómo arrancarla en local](#cómo-arrancarla-en-local) · [Subirla para usarla desde cualquier sitio](#subirla-para-usarla-desde-cualquier-sitio) · [Cambios de la versión 11.1](#cambios-de-la-versión-111)
 
 
+## Por dónde empezaría
+
+Yo abriría la zona en la que voy jugando, marcaría las tareas y miraría el radar antes de avanzar. Si quiero seguir en otro navegador, guardo una copia JSON del progreso. Dejé las opciones de la guía ordenadas por lo que vas haciendo durante la partida.
+
 ## Cómo se ve
 
 Un par de pantallazos de la app en escritorio y móvil. Así te haces una idea de cómo se organiza el progreso antes de arrancarla.
