@@ -28,6 +28,19 @@ Un par de pantallazos de la app en escritorio y móvil. Así te haces una idea d
 
 ---
 
+### Una partida de prueba en Chrome
+
+| Tema claro | Tema oscuro |
+| --- | --- |
+| ![Inicio claro](docs/demo/senda-01-inicio-claro.webp) | ![Inicio oscuro](docs/demo/senda-02-inicio-oscuro.webp) |
+
+- [Ruta completa](docs/demo/senda-03-ruta.webp)
+- [Radar de perdibles](docs/demo/senda-04-perdibles.webp)
+- [Colecciones](docs/demo/senda-05-colecciones.webp)
+- [Colecciones en móvil emulado](docs/demo/senda-06-movil.webp)
+
+La última captura está hecha con una pantalla de 400 × 864 emulada en Chrome. El progreso de la guía empezó vacío para las pruebas.
+
 ## Qué incluye
 
 - **647 tareas**: 640 cuentan para el porcentaje y 7 son registros opcionales.
