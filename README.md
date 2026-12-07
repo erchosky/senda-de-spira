@@ -1,5 +1,10 @@
 # Senda de Spira
 
+Si te pones a completar Final Fantasy X al máximo hay una barbaridad de cosas que controlar, y algunas como te las saltes ya no tienes vuelta atrás. La idea de Senda de Spira es tener toda la ruta organizada para hacer una partida de museo sin dejarte nada por el camino.
+
+Tiene tareas por zonas, colecciones, capturas de monstruos, radar de perdibles y seguimiento del progreso. Se guarda en el navegador y puedes exportar la partida para seguir desde otro dispositivo.
+
+
 Guía de seguimiento para una partida de museo de Final Fantasy X: tareas, colecciones, capturas, acciones perdibles y progreso por zonas.
 
 Pensada para International/HD y Nintendo Switch 2. Funciona como PWA después de la primera carga y guarda el progreso en el navegador, con exportación e importación de copias JSON.
