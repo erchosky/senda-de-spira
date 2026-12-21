@@ -126,4 +126,3 @@ Correcciones de la auditoría técnica:
 - **Compatibilidad**: se ha retirado `toSorted()`, que exigía Safari 16. Ahora el mínimo es Safari/iPadOS 15.4, por `<dialog>`.
 - **Pruebas**: hay pruebas nuevas para cada corrección.
 
-La certificación de la v11 y sus límites conocidos están en `INFORMES/README_ENTREGA.md` e `INFORMES/LIMITACIONES_CONOCIDAS.md`.
