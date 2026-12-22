@@ -25,5 +25,8 @@
     "lighthouse": "^13.4.1",
     "prettier": "3.8.2",
     "typescript": "^7.0.2"
+  },
+  "overrides": {
+    "ws": "^8.23.0"
   }
 }
