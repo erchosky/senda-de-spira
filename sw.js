@@ -1,6 +1,6 @@
 const CACHE_PREFIX = "senda-spira-vanilla";
 // scripts/build.mjs sustituye este valor por una huella del contenido publicado.
-const CACHE_VERSION = "v11-1";
+const CACHE_VERSION = "v11-2";
 const CACHE_NAME = `${CACHE_PREFIX}-${CACHE_VERSION}`;
 const MANIFEST = "./asset-manifest.json";
 

@@ -130,7 +130,7 @@ function bindEvents() {
 }
 
 function saveImmediately() {
-  storage.saveNow(store.getState());
+  storage.flush();
 }
 
 async function handleClick(event) {

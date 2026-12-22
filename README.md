@@ -4,8 +4,8 @@
 
 ![Centro de mando de Senda de Spira con el radar de perdibles](docs/capturas/inicio-oscuro.webp)
 
-| Estado | Dónde funciona | Hecho con |
-| --- | --- | --- |
+| Estado        | Dónde funciona                                      | Hecho con                             |
+| ------------- | --------------------------------------------------- | ------------------------------------- |
 | 👉🏼👈🏻 A medias | Navegador, escritorio y móvil, también sin conexión | HTML, CSS y JavaScript sin frameworks |
 
 Si te pones a completar Final Fantasy X al máximo hay una barbaridad de cosas que controlar, y algunas como te las saltes ya no tienes vuelta atrás. La idea de Senda de Spira es tener toda la ruta organizada para hacer una partida de museo sin dejarte nada por el camino.
@@ -38,7 +38,7 @@ Tiene tareas por zonas, colecciones, capturas de monstruos, radar de perdibles y
 
 <img src="docs/capturas/movil.webp" alt="Guía paso a paso en un móvil" width="300">
 
-*Capturas con nueve tareas de prueba marcadas. El móvil es una pantalla de 390 × 844 emulada en Chrome.*
+_Capturas con nueve tareas de prueba marcadas. El móvil es una pantalla de 390 × 844 emulada en Chrome._
 
 ## Qué puedes hacer
 

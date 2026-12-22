@@ -147,6 +147,10 @@ test("exportación, importación válida y rechazo seguro de archivo corrupto", 
 
 test("una actualización desde el esquema v4 conserva el progreso existente", async ({ page }) => {
   await page.goto("/#/route");
+  // La sección visitada se guarda con un pequeño retraso: se espera para que no pise los datos de prueba.
+  await expect
+    .poll(() => page.evaluate(() => JSON.parse(localStorage.getItem("senda-spira-vanilla-v4") || "{}").lastRoute))
+    .toBe("route");
   await page.evaluate(() => {
     localStorage.setItem(
       "senda-spira-vanilla-v4",
@@ -172,8 +176,9 @@ test("una actualización desde el esquema v4 conserva el progreso existente", as
   await expect(
     page.locator('article.task-card[data-task-id="route-zanarkand-ticket-potions"] [data-action="task-toggle"]'),
   ).toHaveAttribute("aria-pressed", "true");
-  const migrated = await page.evaluate(() => JSON.parse(localStorage.getItem("senda-spira-vanilla-v4")));
-  expect(migrated.schemaVersion).toBe(5);
+  const leer = () => page.evaluate(() => JSON.parse(localStorage.getItem("senda-spira-vanilla-v4")));
+  await expect.poll(async () => (await leer()).schemaVersion).toBe(5);
+  const migrated = await leer();
   expect(migrated.statuses["route-zanarkand-ticket-potions"]).toBe("done");
   expect(migrated.notes).toBe("Progreso anterior");
 });
@@ -261,4 +266,22 @@ test("los campos táctiles evitan zoom involuntario y el diálogo cabe en pantal
   expect(box.y).toBeGreaterThanOrEqual(0);
   expect(box.y + box.height).toBeLessThanOrEqual(844);
   await page.getByRole("button", { name: "Cancelar", exact: true }).click();
+});
+
+test("cerrar una pestaña antigua no pisa el progreso hecho en otra", async ({ context }) => {
+  const antigua = await context.newPage();
+  await antigua.goto("/#/route");
+  await expect(antigua.locator(".result-count")).toBeVisible();
+  await antigua.waitForTimeout(400);
+
+  const reciente = await context.newPage();
+  await reciente.goto("/#/route");
+  const boton = reciente.locator('article.task-card [data-action="task-toggle"]').first();
+  await boton.click();
+  await expect(boton).toHaveAttribute("aria-pressed", "true");
+  const leer = () => reciente.evaluate(() => JSON.parse(localStorage.getItem("senda-spira-vanilla-v4")).statuses);
+  const antes = await leer();
+
+  await antigua.reload();
+  expect(await leer()).toEqual(antes);
 });

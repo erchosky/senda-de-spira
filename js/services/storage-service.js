@@ -66,6 +66,13 @@ export function createStorageService(content, { onWriteError } = {}) {
         if (next) write(next);
       }, SAVE_DELAY);
     },
+    // Al salir solo se escribe lo que estaba a medias. Guardar siempre haría que una pestaña vieja
+    // pisara, al cerrarse, el progreso hecho en otra.
+    flush() {
+      const next = pendingState;
+      cancelPending();
+      return next ? write(next) : true;
+    },
     saveNow(state) {
       cancelPending();
       return write(state);

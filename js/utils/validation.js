@@ -1,7 +1,6 @@
 import { DEFAULT_ROUTE, ROUTES, SCHEMA_VERSION, TASK_STATES } from "../config.js";
 import { isSafeId } from "./ids.js";
 
-const own = (object, key) => Object.prototype.hasOwnProperty.call(object, key);
 const plainObject = (value) =>
   value !== null &&
   typeof value === "object" &&
@@ -100,12 +99,4 @@ function safeDate(value) {
 function boundedInteger(value, minimum, maximum, fallback) {
   const number = Number(value);
   return Number.isInteger(number) && number >= minimum && number <= maximum ? number : fallback;
-}
-
-export function assertNoPrototypeKeys(value) {
-  if (!plainObject(value)) return;
-  for (const key of Object.keys(value)) {
-    if (["__proto__", "prototype", "constructor"].includes(key) || !own(value, key))
-      throw new Error("Clave no permitida.");
-  }
 }

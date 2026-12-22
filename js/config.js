@@ -1,4 +1,3 @@
-export const APP_NAME = "Senda de Spira";
 export const STORAGE_KEY = "senda-spira-vanilla-v4";
 export const RECOVERY_KEY_PREFIX = `${STORAGE_KEY}-pre-import`;
 export const LEGACY_KEYS = ["senda-spira-v3", "senda-spira-v2", "senda-spira-v1"];
