@@ -1,7 +1,7 @@
 /* Progresión de blitzball: turbos de Wakka y su arma Celestial. */
 .blitz-progression {
-  background: linear-gradient(145deg, #123548, #101d2c);
-  border-color: #3a5f6b;
+  background: linear-gradient(145deg, var(--tint-aqua), var(--panel));
+  border-color: var(--line-aqua);
 }
 .blitz-steps {
   display: grid;
@@ -13,7 +13,7 @@
   grid-template-columns: auto 1fr;
   gap: 0.7rem;
   align-items: start;
-  background: #0a2032;
+  background: var(--sunken);
   border: 1px solid var(--line-soft);
   border-left: 4px solid var(--aqua-deep);
   border-radius: 11px;
@@ -21,7 +21,7 @@
 }
 .blitz-step.chancy {
   border-left-color: var(--red);
-  background: #2a1f1c;
+  background: var(--tint-red);
 }
 .blitz-index {
   width: 26px;
@@ -29,14 +29,14 @@
   border-radius: 50%;
   display: grid;
   place-items: center;
-  background: #123548;
+  background: var(--tint-aqua);
   color: var(--gold);
   font-weight: 800;
   font-size: 0.78rem;
   flex-shrink: 0;
 }
 .blitz-step.chancy .blitz-index {
-  background: #4a2b23;
+  background: var(--tint-red);
   color: var(--red);
 }
 .blitz-body {
@@ -57,17 +57,17 @@
   font-weight: 800;
   padding: 0.1rem 0.45rem;
   border-radius: 999px;
-  background: #17402e;
+  background: var(--tint-green);
   color: var(--green);
 }
 .blitz-chance.warn {
-  background: #4a2b23;
+  background: var(--tint-red);
   color: var(--red);
 }
 .blitz-where {
   margin: 0;
   font-size: 0.8rem;
-  color: #cddae0;
+  color: var(--text-soft);
 }
 .blitz-where b {
   color: var(--aqua);
@@ -76,5 +76,5 @@
   margin: 0.3rem 0 0;
   font-size: 0.76rem;
   font-style: italic;
-  color: #bdd0d8;
+  color: var(--text-soft);
 }

@@ -26,7 +26,7 @@
 }
 .category-card {
   padding: 0.8rem;
-  background: #081b2c;
+  background: var(--sunken);
   border: 1px solid var(--line-soft);
   border-radius: 9px;
 }

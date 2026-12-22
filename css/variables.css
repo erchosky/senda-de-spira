@@ -13,6 +13,19 @@
   --red: #ee9b7e;
   --green: #9fe0bd;
   --violet: #a8a1d6;
+  /* Superficies y tintes por significado: cada tema define los suyos. */
+  --text-soft: #cddae0;
+  --on-accent: #0a1c26;
+  --nav-bg: #071827ee;
+  --sunken: #0a2032;
+  --tint-aqua: #123548;
+  --tint-red: #4a2b23;
+  --tint-gold: #2c291f;
+  --tint-green: #17402e;
+  --line-aqua: #3a5f6b;
+  --line-red: #a15845;
+  --line-gold: #796341;
+  --line-green: #2f6b4f;
   --shadow: 0 24px 70px #02091270;
   --radius: 16px;
   --content: 1180px;

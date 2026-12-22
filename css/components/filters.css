@@ -5,7 +5,7 @@
   align-items: center;
   margin-bottom: 1rem;
   padding: 0.8rem;
-  background: #081b2c;
+  background: var(--sunken);
   border: 1px solid var(--line);
   border-radius: 12px;
 }
@@ -23,9 +23,9 @@
   font-size: 1rem;
 }
 .filter-panel .toggle[aria-pressed="true"] {
-  background: #493329;
-  border-color: #8b5a48;
-  color: #ffd0ba;
+  background: var(--tint-red);
+  border-color: var(--line-red);
+  color: var(--red);
 }
 .result-count {
   color: var(--muted);

@@ -18,6 +18,18 @@ html[data-theme="light"] {
   --red: #8b382c;
   --green: #246b4b;
   --violet: #51498a;
+  --text-soft: #36545f;
+  --on-accent: #ffffff;
+  --nav-bg: #fffffff2;
+  --sunken: #f1f7f8;
+  --tint-aqua: #d3ebee;
+  --tint-red: #fbe6de;
+  --tint-gold: #f8eed8;
+  --tint-green: #dcf1e5;
+  --line-aqua: #8ab3bb;
+  --line-red: #cf9584;
+  --line-gold: #c9ab74;
+  --line-green: #84bb9f;
   --shadow: 0 18px 45px #31505c24;
 }
 
@@ -26,7 +38,6 @@ html[data-theme="light"] body {
     radial-gradient(circle at 80% 0, #c6ebee 0, transparent 32%), linear-gradient(180deg, #f7fbfc, #eaf3f5 65%, #f7fbfc);
 }
 
-html[data-theme="light"] .main-navigation,
 html[data-theme="light"] .progress-panel,
 html[data-theme="light"] .card,
 html[data-theme="light"] .metric,

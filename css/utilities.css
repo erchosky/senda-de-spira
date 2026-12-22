@@ -17,9 +17,9 @@
   min-height: auto;
 }
 .danger {
-  color: #ffd3c6;
-  border-color: #8c5043;
-  background: #39221e;
+  color: var(--red);
+  border-color: var(--line-red);
+  background: var(--tint-red);
 }
 .primary {
   background: var(--aqua);
@@ -33,24 +33,24 @@
   min-height: 24px;
   padding: 0.18rem 0.48rem;
   border-radius: 999px;
-  background: #16384b;
-  color: #bde6e6;
+  background: var(--tint-aqua);
+  color: var(--aqua);
   font-size: 0.64rem;
   font-weight: 800;
   letter-spacing: 0.05em;
   text-transform: uppercase;
 }
 .tag.warning {
-  background: #54362a;
-  color: #ffd0b8;
+  background: var(--tint-red);
+  color: var(--red);
 }
 .tag.done {
-  background: #17483b;
-  color: #bff0d4;
+  background: var(--tint-green);
+  color: var(--green);
 }
 .tag.missed {
-  background: #5a2e2c;
-  color: #ffd0ca;
+  background: var(--tint-red);
+  color: var(--red);
 }
 .empty-state {
   padding: 3rem 1rem;

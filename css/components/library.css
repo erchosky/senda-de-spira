@@ -7,14 +7,14 @@
   padding: 1rem;
   border: 1px solid var(--line);
   border-radius: 12px;
-  background: #0a2032;
+  background: var(--sunken);
 }
 .catalog-card h3 {
   margin: 0.25rem 0 0.7rem;
 }
 .catalog-card p,
 .catalog-card li {
-  color: #bdd0d8;
+  color: var(--text-soft);
   font-size: 0.78rem;
 }
 .catalog-card ol {
@@ -30,7 +30,7 @@ table {
   width: 100%;
   min-width: 900px;
   border-collapse: collapse;
-  background: #0a2032;
+  background: var(--sunken);
   font-size: 0.7rem;
 }
 th,
@@ -43,7 +43,7 @@ td {
 th {
   position: sticky;
   top: 0;
-  background: #123449;
+  background: var(--tint-aqua);
   color: var(--aqua);
   z-index: 1;
   text-transform: uppercase;
@@ -51,7 +51,7 @@ th {
   font-size: 0.58rem;
 }
 td {
-  color: #bed0d8;
+  color: var(--text-soft);
 }
 .source-list {
   display: grid;
@@ -65,7 +65,7 @@ td {
   padding: 1rem;
   border: 1px solid var(--line);
   border-radius: 10px;
-  background: #0a2032;
+  background: var(--sunken);
   text-decoration: none;
   color: var(--text);
 }

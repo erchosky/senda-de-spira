@@ -7,12 +7,12 @@
 
 /* Panel de estado. */
 .missable-summary.danger {
-  background: linear-gradient(145deg, #3a231f, #172532);
-  border-color: #a15845;
+  background: linear-gradient(145deg, var(--tint-red), var(--panel));
+  border-color: var(--line-red);
 }
 .missable-summary.safe {
-  background: linear-gradient(145deg, #123829, #0f2331);
-  border-color: #2f6b4f;
+  background: linear-gradient(145deg, var(--tint-green), var(--panel));
+  border-color: var(--line-green);
 }
 .missable-stats {
   display: grid;
@@ -20,7 +20,7 @@
   gap: 0.6rem;
 }
 .missable-stat {
-  background: #0a2032;
+  background: var(--sunken);
   border: 1px solid var(--line-soft);
   border-radius: 12px;
   padding: 0.7rem 0.8rem;
@@ -44,7 +44,7 @@
   color: var(--gold);
 }
 .missable-stat.missed strong {
-  color: #e07a7a;
+  color: var(--red);
 }
 .missable-stat.done strong {
   color: var(--green);
@@ -57,18 +57,18 @@
   color: var(--text);
 }
 .missable-alert.danger {
-  background: #4a2b23;
-  border: 1px solid #a15845;
+  background: var(--tint-red);
+  border: 1px solid var(--line-red);
   cursor: pointer;
 }
 .missable-alert.safe {
-  background: #17402e;
-  border: 1px solid #2f6b4f;
+  background: var(--tint-green);
+  border: 1px solid var(--line-green);
 }
 .missable-note {
   margin: 0.7rem 0 0;
   font-size: 0.78rem;
-  color: #bdd0d8;
+  color: var(--text-soft);
 }
 .missable-note strong {
   color: var(--aqua);
@@ -85,7 +85,7 @@
   padding: 0.4rem 0.8rem;
   border: 1px solid var(--line);
   border-radius: 999px;
-  background: #0b2235;
+  background: var(--panel);
   color: var(--muted);
   font-size: 0.72rem;
   font-weight: 700;
@@ -96,7 +96,7 @@
   color: var(--text);
 }
 .missable-filters .chip.active {
-  background: linear-gradient(145deg, #123548, #2c291f);
+  background: linear-gradient(145deg, var(--tint-aqua), var(--tint-gold));
   border-color: var(--gold);
   color: var(--gold);
 }
@@ -124,28 +124,28 @@
 /* Colores por severidad. */
 .swatch.risk-permanent,
 .risk-badge.risk-permanent {
-  background: #e07a7a;
-  color: #2a1113;
+  background: var(--red);
+  color: var(--on-accent);
 }
 .swatch.risk-dark,
 .risk-badge.risk-dark {
   background: var(--violet);
-  color: #1a1830;
+  color: var(--on-accent);
 }
 .swatch.risk-oneshot,
 .risk-badge.risk-oneshot {
   background: var(--gold);
-  color: #2a2313;
+  color: var(--on-accent);
 }
 .swatch.risk-decision,
 .risk-badge.risk-decision {
   background: var(--aqua);
-  color: #08231f;
+  color: var(--on-accent);
 }
 .swatch.risk-recoverable,
 .risk-badge.risk-recoverable {
   background: var(--green);
-  color: #0a2417;
+  color: var(--on-accent);
 }
 
 /* Grupo por fase. */
@@ -178,14 +178,14 @@
   grid-template-columns: auto 1fr auto;
   gap: 0.8rem;
   align-items: start;
-  background: #0a2032;
+  background: var(--sunken);
   border: 1px solid var(--line);
   border-left-width: 4px;
   border-radius: 12px;
   padding: 0.8rem;
 }
 .missable-row.risk-permanent {
-  border-left-color: #e07a7a;
+  border-left-color: var(--red);
 }
 .missable-row.risk-dark {
   border-left-color: var(--violet);
@@ -200,7 +200,7 @@
   border-left-color: var(--green);
 }
 .missable-row.done {
-  opacity: 0.62;
+  border-style: dashed;
 }
 .missable-row.done .task-toggle {
   background: var(--green);
@@ -208,7 +208,7 @@
   border-color: var(--green);
 }
 .missable-row.missed {
-  opacity: 0.75;
+  border-style: dashed;
 }
 .missable-row.missed .task-toggle {
   background: #7a2f2f;
@@ -245,12 +245,12 @@
   border-radius: 999px;
 }
 .state-pill.done {
-  background: #17402e;
+  background: var(--tint-green);
   color: var(--green);
 }
 .state-pill.missed {
-  background: #4a2323;
-  color: #e07a7a;
+  background: var(--tint-red);
+  color: var(--red);
 }
 .missable-body h3 {
   margin: 0.1rem 0 0.3rem;
@@ -264,7 +264,7 @@
 .missable-desc {
   margin: 0 0 0.5rem;
   font-size: 0.8rem;
-  color: #bdd0d8;
+  color: var(--text-soft);
 }
 .missable-facts {
   display: grid;
@@ -281,10 +281,10 @@
 .missable-facts dd {
   margin: 0;
   font-size: 0.78rem;
-  color: #cddae0;
+  color: var(--text-soft);
 }
 .missable-row.risk-permanent .missable-facts dt {
-  color: #e9a58f;
+  color: var(--red);
 }
 .missable-actions {
   display: grid;
@@ -315,12 +315,12 @@
   margin-bottom: 0.2rem;
 }
 .missable-radar.danger {
-  background: linear-gradient(145deg, #3a231f, #172532);
-  border-color: #a15845;
+  background: linear-gradient(145deg, var(--tint-red), var(--panel));
+  border-color: var(--line-red);
 }
 .missable-radar.safe {
-  background: linear-gradient(145deg, #123829, #0f2331);
-  border-color: #2f6b4f;
+  background: linear-gradient(145deg, var(--tint-green), var(--panel));
+  border-color: var(--line-green);
 }
 .radar-main {
   display: flex;
@@ -339,11 +339,11 @@
 }
 .missable-radar.danger .radar-figure {
   border-color: var(--red);
-  background: #4a2b23;
+  background: var(--tint-red);
 }
 .missable-radar.safe .radar-figure {
   border-color: var(--green);
-  background: #17402e;
+  background: var(--tint-green);
 }
 .radar-figure strong {
   display: block;
@@ -381,7 +381,7 @@
 }
 .radar-list li {
   font-size: 0.8rem;
-  color: #cddae0;
+  color: var(--text-soft);
 }
 .radar-list strong {
   color: var(--text);

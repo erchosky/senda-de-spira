@@ -1,25 +1,25 @@
 .progress-panel {
   max-width: var(--content);
-  margin: 0.5rem auto 1rem;
-  padding: 1rem 1.75rem;
+  margin: 0 auto 0.7rem;
+  padding: 0.8rem 1.75rem;
   padding-left: max(1.75rem, env(safe-area-inset-left));
   padding-right: max(1.75rem, env(safe-area-inset-right));
   display: grid;
   grid-template-columns: auto 1fr auto;
   gap: 1rem;
   align-items: center;
-  background: linear-gradient(110deg, #12384e, #172d3a 62%, #30271d);
-  border-block: 1px solid #745f3c;
+  background: linear-gradient(110deg, var(--tint-aqua), var(--tint-aqua) 62%, var(--tint-gold));
+  border-block: 1px solid var(--line-gold);
 }
 .progress-ring {
-  width: 84px;
-  height: 84px;
+  width: 72px;
+  height: 72px;
   border-radius: 50%;
   display: grid;
   place-content: center;
   text-align: center;
-  background: #173548;
-  border: 7px solid var(--aqua-deep);
+  background: var(--tint-aqua);
+  border: 6px solid var(--aqua-deep);
   position: relative;
 }
 .progress-ring::before {
@@ -27,7 +27,7 @@
   position: absolute;
   inset: 0;
   border-radius: 50%;
-  background: #0b2235;
+  background: var(--panel);
 }
 .progress-ring strong,
 .progress-ring small {
@@ -37,7 +37,7 @@
   font: 1.45rem var(--font-display);
 }
 .progress-ring small {
-  font-size: 0.75rem;
+  font-size: 0.68rem;
   color: var(--muted);
 }
 .progress-copy h2 {

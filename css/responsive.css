@@ -24,22 +24,26 @@
     flex-direction: column;
   }
   .site-header {
-    padding: 2rem 1rem 1rem;
-    padding-top: max(2rem, calc(env(safe-area-inset-top) + 1rem));
+    padding: 1.25rem 1rem 0.75rem;
+    padding-top: max(1.25rem, calc(env(safe-area-inset-top) + 0.75rem));
     padding-left: max(1rem, env(safe-area-inset-left));
     padding-right: max(1rem, env(safe-area-inset-right));
     grid-template-columns: 1fr;
   }
   .opening-mark {
-    width: 56px;
-    height: 56px;
-    font-size: 2.3rem;
+    display: none;
   }
   .site-header h1 {
-    font-size: 2.7rem;
+    font-size: 2.5rem;
   }
   .header-controls {
     display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 0.7rem;
+    margin-top: 0;
+  }
+  .header-controls .save-indicator {
+    grid-column: 1 / -1;
   }
   .header-controls select {
     min-width: 0;

@@ -8,20 +8,22 @@
   gap: 0.8rem;
   align-items: start;
   padding: 1rem;
-  background: #0a2032;
+  background: var(--sunken);
   border: 1px solid var(--line-soft);
   border-radius: 12px;
 }
 .task-card.recommended {
-  border-color: #8d7045;
-  background: #2a2924;
+  border-color: var(--line-gold);
+  background: var(--tint-gold);
 }
 .task-card.missed {
-  border-color: #8b4d45;
+  border-color: var(--line-red);
 }
 .task-card.blocked,
 .task-card.unavailable {
-  opacity: 0.55;
+  border-style: dashed;
+  background: var(--sunken);
+  box-shadow: none;
 }
 .task-toggle {
   width: 44px;
@@ -35,7 +37,7 @@
 }
 .task-card.done .task-toggle {
   background: var(--green);
-  color: var(--ink);
+  color: var(--on-accent);
   border-color: var(--green);
 }
 .task-copy {
@@ -48,7 +50,7 @@
   margin: 0.25rem 0;
 }
 .task-copy > p {
-  color: #b8cad2;
+  color: var(--text-soft);
   font-size: 0.76rem;
 }
 .task-meta {
@@ -84,7 +86,7 @@
   grid-column: 2/-1;
   border-left: 2px solid var(--aqua);
   padding: 0.7rem 0.9rem;
-  background: #071a2a;
+  background: var(--sunken);
   border-radius: 0 8px 8px 0;
 }
 .task-details dl {
@@ -100,7 +102,7 @@
 }
 .task-details dd {
   margin: 0;
-  color: #c3d3da;
+  color: var(--text-soft);
   font-size: 0.8rem;
 }
 .task-details a {
@@ -112,7 +114,7 @@
 .subzone-group {
   margin: 1rem 0 1.8rem;
   padding: 1rem;
-  background: #081b2c;
+  background: var(--sunken);
   border: 1px solid var(--line);
   border-radius: var(--radius);
 }
@@ -133,7 +135,7 @@
   padding: 1rem;
   border: 1px solid var(--line);
   border-radius: var(--radius);
-  background: #0a2032;
+  background: var(--sunken);
 }
 .capture-zone header {
   display: flex;
@@ -153,7 +155,7 @@
   grid-template-columns: 130px 1fr;
   gap: 0.6rem;
   align-items: center;
-  background: #071a2a;
+  background: var(--sunken);
   padding: 0.6rem;
   border-radius: 8px;
 }
@@ -175,6 +177,6 @@
 }
 .capture-buttons button.is-captured {
   background: var(--green);
-  color: var(--ink);
+  color: var(--on-accent);
   border-color: var(--green);
 }

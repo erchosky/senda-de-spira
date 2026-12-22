@@ -17,7 +17,7 @@ input,
 textarea {
   border: 1px solid var(--line);
   border-radius: 9px;
-  background: #0a2032;
+  background: var(--sunken);
   color: var(--text);
   font-size: 1rem;
 }
@@ -62,7 +62,7 @@ h3 {
   text-transform: uppercase;
 }
 .lede {
-  color: #bfd0d7;
+  color: var(--text-soft);
   max-width: 65ch;
 }
 .muted {

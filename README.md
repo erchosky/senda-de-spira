@@ -1,47 +1,46 @@
 # Senda de Spira
 
+**La libreta para completar Final Fantasy X sin dejarte nada por el camino.**
+
+![Centro de mando de Senda de Spira con el radar de perdibles](docs/capturas/inicio-oscuro.webp)
+
+| Estado | Dónde funciona | Hecho con |
+| --- | --- | --- |
+| 👉🏼👈🏻 A medias | Navegador, escritorio y móvil, también sin conexión | HTML, CSS y JavaScript sin frameworks |
+
 Si te pones a completar Final Fantasy X al máximo hay una barbaridad de cosas que controlar, y algunas como te las saltes ya no tienes vuelta atrás. La idea de Senda de Spira es tener toda la ruta organizada para hacer una partida de museo sin dejarte nada por el camino.
 
-Tiene tareas por zonas, colecciones, capturas de monstruos, radar de perdibles y seguimiento del progreso. Se guarda en el navegador y puedes exportar la partida para seguir desde otro dispositivo.
-
-
-Guía de seguimiento para una partida de museo de Final Fantasy X: tareas, colecciones, capturas, acciones perdibles y progreso por zonas.
-
-Pensada para International/HD y Nintendo Switch 2. Funciona como PWA después de la primera carga y guarda el progreso en el navegador, con exportación e importación de copias JSON.
+Tiene tareas por zonas, colecciones, capturas de monstruos, radar de perdibles y seguimiento del progreso. Se guarda en el navegador y puedes exportar la partida para seguir desde otro dispositivo. Está pensada para International/HD y Nintendo Switch 2.
 
 > Proyecto no oficial, sin afiliación con Square Enix ni Nintendo.
 
-[Qué incluye](#qué-incluye) · [Cómo usarla](#cómo-usarla) · [Cómo arrancarla en local](#cómo-arrancarla-en-local) · [Subirla para usarla desde cualquier sitio](#subirla-para-usarla-desde-cualquier-sitio) · [Cambios de la versión 11.1](#cambios-de-la-versión-111)
+[Así se ve](#así-se-ve) · [Qué puedes hacer](#qué-puedes-hacer) · [Por dónde empezaría](#por-dónde-empezaría) · [Cómo usarla](#cómo-usarla) · [Cómo arrancarla en local](#cómo-arrancarla-en-local) · [Subirla para usarla desde cualquier sitio](#subirla-para-usarla-desde-cualquier-sitio) · [Cambios de la versión 11.1](#cambios-de-la-versión-111)
 
+## Así se ve
 
-## Por dónde empezaría
+**Centro de mando, tema claro**
 
-Yo abriría la zona en la que voy jugando, marcaría las tareas y miraría el radar antes de avanzar. Si quiero seguir en otro navegador, guardo una copia JSON del progreso. Dejé las opciones de la guía ordenadas por lo que vas haciendo durante la partida.
+![Centro de mando en tema claro](docs/capturas/inicio-claro.webp)
 
-## Cómo se ve
+**Radar de perdibles**
 
-Un par de pantallazos de la app en escritorio y móvil. Así te haces una idea de cómo se organiza el progreso antes de arrancarla.
+![Lista de acciones que se pueden perder para siempre](docs/capturas/perdibles.webp)
 
-![Centro de mando en escritorio](evidence/capturas/escritorio-1440x900.png)
+**Ruta completa**
 
-<p align="center"><img src="evidence/capturas/movil-390x844.png" alt="Guía en móvil" width="300"></p>
+![Ruta por zonas con buscador y filtros](docs/capturas/ruta.webp)
 
----
+**Museo**
 
-### Una partida de prueba en Chrome
+![Criterios que cuentan para el porcentaje del museo](docs/capturas/museo.webp)
 
-| Tema claro | Tema oscuro |
-| --- | --- |
-| ![Inicio claro](docs/demo/senda-01-inicio-claro.webp) | ![Inicio oscuro](docs/demo/senda-02-inicio-oscuro.webp) |
+**En el móvil**
 
-- [Ruta completa](docs/demo/senda-03-ruta.webp)
-- [Radar de perdibles](docs/demo/senda-04-perdibles.webp)
-- [Colecciones](docs/demo/senda-05-colecciones.webp)
-- [Colecciones en móvil emulado](docs/demo/senda-06-movil.webp)
+<img src="docs/capturas/movil.webp" alt="Guía paso a paso en un móvil" width="300">
 
-La última captura está hecha con una pantalla de 400 × 864 emulada en Chrome. El progreso de la guía empezó vacío para las pruebas.
+*Capturas con nueve tareas de prueba marcadas. El móvil es una pantalla de 390 × 844 emulada en Chrome.*
 
-## Qué incluye
+## Qué puedes hacer
 
 - **647 tareas**: 640 cuentan para el porcentaje y 7 son registros opcionales.
 - **102 especies** de monstruos con 10 capturas cada una (1.020 capturas).
@@ -51,6 +50,10 @@ La última captura está hecha con una pantalla de 400 × 864 emulada en Chrome.
 - **Secciones** de Museo, Colecciones, Blitzball, Monster Arena, Postgame, Registro y Fuentes.
 - Incluye los **15 controles críticos** del archivo perfecto, como los 12 cofres de Omega.
 - El progreso se guarda **solo en el navegador**. Se puede exportar o restaurar como JSON.
+
+## Por dónde empezaría
+
+Yo abriría la zona en la que voy jugando, marcaría las tareas y miraría el radar antes de avanzar. Si quiero seguir en otro navegador, guardo una copia JSON del progreso. Dejé las opciones de la guía ordenadas por lo que vas haciendo durante la partida.
 
 ## Cómo usarla
 
@@ -125,4 +128,3 @@ Correcciones de la auditoría técnica:
 - **Servidor local**: ya no se cae con una URL mal formada y devuelve 404 para recursos que no existen.
 - **Compatibilidad**: se ha retirado `toSorted()`, que exigía Safari 16. Ahora el mínimo es Safari/iPadOS 15.4, por `<dialog>`.
 - **Pruebas**: hay pruebas nuevas para cada corrección.
-

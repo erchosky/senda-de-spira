@@ -68,3 +68,32 @@
   background: var(--green);
   box-shadow: 0 0 10px var(--green);
 }
+
+/* Escritorio: título a la izquierda y ajustes a la derecha, en una sola franja. */
+@media (min-width: 1000px) {
+  .site-header {
+    grid-template-columns: auto 1fr auto;
+    align-items: center;
+    padding-block: 1.6rem 1.1rem;
+  }
+  .site-header h1 {
+    font-size: 3.1rem;
+  }
+  .site-header .lede {
+    margin-top: 0.35rem;
+  }
+  .header-controls {
+    grid-column: auto;
+    display: grid;
+    grid-template-columns: repeat(2, 220px);
+    margin-top: 0;
+  }
+  .header-controls select {
+    min-width: 0;
+    width: 100%;
+  }
+  .header-controls .save-indicator {
+    grid-column: 1 / -1;
+    justify-content: end;
+  }
+}
